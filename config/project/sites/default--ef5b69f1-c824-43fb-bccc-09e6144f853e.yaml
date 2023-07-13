@@ -1,0 +1,8 @@
+baseUrl: $PRIMARY_SITE_URL
+handle: default
+hasUrls: true
+language: en-US
+name: uplift
+primary: true
+siteGroup: b4c5a98f-88ec-4335-8d29-a0ad499384a7 # uplift
+sortOrder: 1

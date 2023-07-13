@@ -1,0 +1,29 @@
+
+._hireTableBox{
+    display: block;
+}
+._hireTableBoxMobile{
+    display: none;
+}
+
+@media screen and (max-width: 1200px) {
+
+}
+@media screen and (max-width: 900px) {
+    ._hireTableBox{
+        display: none;
+    }
+    ._hireTableBoxMobile{
+        display: block;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+}
+@media screen and (max-width: 440px) {
+
+}
+@media screen and (max-width: 350px) {
+
+}

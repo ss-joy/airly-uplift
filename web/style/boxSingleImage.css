@@ -1,0 +1,25 @@
+.boxSingleImageContainer{
+    background: #fff;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.boxSingleImageButton{
+    width: 100%;
+    display: flex;
+    position: absolute;
+    justify-content: flex-end;
+    z-index: 99;
+    margin-left: -20px;
+    margin-top: -70px;
+}
+
+@media screen and (max-width: 900px) {
+
+}
+@media screen and (max-width: 550px) {
+    .boxSingleImageButton{
+        width: 75%;
+        margin-left: 40px;
+    }
+}

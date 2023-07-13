@@ -1,0 +1,33 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/newsBox.css" type="text/css">
+{% endblock %}
+
+<div class="newsBoxContainer" style="background: {{background}}">
+
+    <div class="newsBoxPadding">
+        <div class="newsLeft" data-aos="fade-down" data-aos-duration="2000">
+            <div class="newsImageContainer">
+                <img src="{{img}}" alt="Impact">
+            </div>
+        </div>
+        <div class="newsRight">
+            <div class="newsInfoContainer">
+                <h1 class="newsBoxTitle">{{title}}</h1>
+                <h1 class="newsBoxRef">{{ref}}</h1>
+                <h1 class="newsBoxInfo">{{info}}</h1>
+            </div>
+
+            <div class="newsButtons">
+                <a href="{{herf}}" style="background: #fff">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button,
+                            buttonWidth: buttonWidth
+                        }
+                    %}
+                </a>
+            </div>
+        </div>
+    </div>
+    
+</div>

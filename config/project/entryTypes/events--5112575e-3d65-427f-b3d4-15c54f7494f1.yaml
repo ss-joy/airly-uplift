@@ -1,0 +1,97 @@
+fieldLayouts:
+  7ef54bf9-dbbf-40b7-9b72-e971e1ed561b:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 30d406ef-47d3-429a-9157-2880f7a457e4
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: bc3d794f-0b8b-4033-93ff-3f520697bda9
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 30fa358b-b5d4-4df2-9d90-870f23c7c62f # Events Image Hero
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2e4d0fd3-d8a0-4122-b092-36b43a3b5e58
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 989b97ad-2fd4-4737-8ef1-dcb714e4adc6 # Events Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1563fad1-0ec4-4536-bfcb-52a3a2596dcb
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8ae88e10-bd7c-4227-beb8-8bab0dc84675 # Events Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e86d2007-68d5-4861-a752-6b9a83b26915
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: dede5404-73b0-4fd3-9c31-e0dc64fa7380 # Events Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bfb5657f-2d13-4ee7-872c-bfa1e9e72189
+            userCondition: null
+            warning: null
+            width: 100
+        name: Boxes
+        uid: ee601e90-6903-4b1a-a990-acf0330f5335
+        userCondition: null
+handle: events
+hasTitleField: false
+name: Events
+section: 614032f4-87ac-4a5c-81dc-5aa40706264e # Events
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

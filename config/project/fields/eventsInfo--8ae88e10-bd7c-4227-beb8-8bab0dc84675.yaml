@@ -1,0 +1,27 @@
+columnSuffix: qgrtxdnp
+contentColumnType: text
+fieldGroup: e4431576-7ac1-44ba-b605-6b5e64ed1908 # Events
+handle: eventsInfo
+instructions: 'Events Info'
+name: 'Events Info'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

@@ -1,0 +1,107 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/commentsSlider.css" type="text/css">
+    <link rel="stylesheet" href="{{siteUrl}}/style/newsSlider.css" type="text/css">
+{% endblock %}
+
+{% set newsList = craft.entries.section('bloglist').all()%}
+
+<div class="commentsSliderContainer">
+    <div class="newsSliderBox">
+        <a id="left" class="prev">&#10094;</a>
+        <a id="right" class="next">&#10095;</a>
+    </div>
+
+    <div class="commentswrapper">
+
+            <div class="newsboxLayout">
+
+            {% for index,news in newsList %}
+                {% set thubmnail = news.newsImage.one()%}
+                    <a href="{{news.url}}"class="newsSliderJS">
+                        {%
+                            include "components/_boxNewsSlider.twig" with {
+                                background: "#FFF",
+                                infoColor: "#000",
+                                img: thubmnail.url,
+                                title: news.newsListTitle,
+                                info: news.newsListInfo,
+                            }
+                        %}
+                    </a>
+                {% endfor %}
+          </div>
+    </div>
+</div>
+    <div class="newsButtonBox">
+        <a href="{{siteUrl}}blogList">
+            {%
+                include "components/_primaryButton.twig" with {
+                    name: "Explore All News",
+                    buttonWidth: ""
+                }
+            %}
+        </a>
+    </div>
+
+<script>
+    const carouselNews = document.querySelector(".newsboxLayout"),
+    firstImgNews = carouselNews.querySelectorAll(".newsSliderJS")[0],
+    arrowIconsNews = document.querySelectorAll(".newsSliderBox a");
+    let isDragStartNews = false, isDraggingNews = false, prevPageXNews, prevScrollLeftNews, positionDiffNews;
+    const showHideIconsNews = () => {
+        // showing and hiding prev/next icon according to carouselNewsNews scroll left value
+        let scrollWidth = carouselNews.scrollWidth - carouselNews.clientWidth; // getting max scrollable width
+        arrowIconsNews[0].style.display = carouselNews.scrollLeft == 0 ? "block" : "block";
+        arrowIconsNews[1].style.display = carouselNews.scrollLeft == scrollWidth ? "block" : "block";
+    }
+    arrowIconsNews.forEach(icon => {
+        icon.addEventListener("click", () => {
+            let firstImgNewsWidth = firstImgNews.clientWidth + 14; // getting first img width & adding 14 margin value
+            // if clicked icon is left, reduce width value from the carouselNews scroll left else add to it
+            carouselNews.scrollLeft += icon.id == "left" ? -firstImgNewsWidth : firstImgNewsWidth;
+            setTimeout(() => showHideIconsNews(), 60); // calling showHideIconsNews after 60ms
+        });
+    });
+    const autoSlideNews = () => {
+        // if there is no image left to scroll then return from here
+        if(carouselNews.scrollLeft - (carouselNews.scrollWidth - carouselNews.clientWidth) > -1 || carouselNews.scrollLeft <= 0) return;
+        positionDiffNews = Math.abs(positionDiffNews); // making positionDiffNews value to positive
+        let firstImgNewsWidth = firstImgNews.clientWidth + 14;
+        // getting difference value that needs to add or reduce from carouselNews left to take middle img center
+        let valDifference = firstImgNewsWidth - positionDiffNews;
+        if(carouselNews.scrollLeft > prevScrollLeftNews) { // if user is scrolling to the right
+            return carouselNews.scrollLeft += positionDiffNews > firstImgNewsWidth / 3 ? valDifference : -positionDiffNews;
+        }
+        // if user is scrolling to the left
+        carouselNews.scrollLeft -= positionDiffNews > firstImgNewsWidth / 3 ? valDifference : -positionDiffNews;
+    }
+    const dragStartNews = (e) => {
+        // updatating global variables value on mouse down event
+        isDragStartNews = true;
+        prevPageXNews = e.pageX || e.touches[0].pageX;
+        prevScrollLeftNews = carouselNews.scrollLeft;
+    }
+    const draggingNews = (e) => {
+        // scrolling images/carouselNews to left according to mouse pointer
+        if(!isDragStartNews) return;
+        e.preventDefault();
+        isdraggingNewsNews = true;
+        carouselNews.classList.add("draggingNews");
+        positionDiffNews = (e.pageX || e.touches[0].pageX) - prevPageXNews;
+        carouselNews.scrollLeft = prevScrollLeftNews - positionDiffNews;
+        showHideIconsNews();
+    }
+    const dragStopNews = () => {
+        isDragStartNews = false;
+        carouselNews.classList.remove("draggingNews");
+        if(!isDraggingNews) return;
+        isDraggingNews = false;
+        autoSlideNews();
+    }
+    carouselNews.addEventListener("mousedown", dragStartNews);
+    carouselNews.addEventListener("touchstart", dragStartNews);
+    document.addEventListener("mousemove", draggingNews);
+    carouselNews.addEventListener("touchmove", draggingNews);
+    document.addEventListener("mouseup", dragStopNews);
+    carouselNews.addEventListener("touchend", dragStopNews);
+</script>

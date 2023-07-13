@@ -1,0 +1,19 @@
+columnSuffix: gwndryle
+contentColumnType: text
+fieldGroup: cc3235b6-cd63-474e-a89b-48d7bd8af0a9 # Common
+handle: socialRectangleBoxButton02
+instructions: 'Social Rectangle Box -> Orange box -> ALmost every page -> Button 02'
+name: 'Social Rectangle Box Button 02'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

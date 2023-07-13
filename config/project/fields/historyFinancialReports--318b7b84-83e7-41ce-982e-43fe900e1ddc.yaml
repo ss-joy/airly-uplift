@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About
+handle: historyFinancialReports
+instructions: 'About Page -> Financial Reports'
+name: 'History Financial Reports '
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_historyfinancialreports}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

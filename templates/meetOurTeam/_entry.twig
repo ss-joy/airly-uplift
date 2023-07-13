@@ -1,0 +1,147 @@
+{% extends "index.twig" %}
+
+{% set teamHeroImage = entry.teamHeroImage.one() %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-team">
+            <div class="homeSLider-team">
+                <div class="leftContainer-team" style="background-image: url('{{siteUrl}}/assets/team/hero1.png');">
+                    <p class="topContainerUpperTitle-team">
+                        {{entry.teamHeroTitle}}
+                    </p>
+                </div>
+
+                <div class="rightContainer-team">
+                    <img src="{{teamHeroImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+            {# <div class="topContainerUpper-team">
+                <p class="topContainerUpperTitle-team" style="color: #fff">
+                    Meet our Team
+                </p>
+            </div> #}
+        </div>
+
+        <div class="teamContainer-team">
+
+            <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.15);">
+                <div>
+                    <p class="leadershipUpperTitle-team">
+                        {{entry.leadershipTeamTitle}}
+                    </p>
+                </div>
+
+                <div class="leadership-team">
+                    {% for member in entry.leadershipMembers.all() %}
+                        {% set leadershipPhoto = member.leadershipPhoto.one() %}
+                        <div class="responsive-team">
+                            <div class="gallery-team">
+                                <img src="{{leadershipPhoto.url}}" alt="{{member.leadershipName}}">
+                                <div class="descContainer-team">
+                                    <div style="padding-top: 10px;">
+                                        <div class="desc-team">{{member.leadershipName}}</div>
+                                        <div class="desc-team2">{{member.leadershipPosition}}</div>
+                                    </div>
+                                    <i class="fa fa-envelope"></i>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            {# our staff #}
+
+            <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.07);">
+                <div>
+                    <p class="leadershipUpperTitle-team">
+                        {{entry.staffTeamTitle}}
+                    </p>
+                </div>
+
+                <div class="leadership-team">
+                    {% for staff in entry.staffMembers.all() %}
+                        {% set staffPhoto = staff.staffPhoto.one() %}
+                        <div class="responsive-team">
+                            <div class="gallery-team">
+                                <img src="{{staffPhoto.url}}" alt="{{staff.staffName}}">
+                                <div class="descContainer-team">
+                                    <div style="padding-top: 10px;">
+                                        <div class="desc-team">{{staff.staffName}}</div>
+                                        <div class="desc-team2">{{staff.staffPosition}}</div>
+                                    </div>
+                                    <i class="fa fa-envelope"></i>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            {# trustees #}
+
+            <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.15);">
+                <div>
+                    <p class="leadershipUpperTitle-team">
+                        {{entry.trusteesTeamTitle}}
+                    </p>
+                </div>
+
+                <div class="leadership-team">
+                    {% for trustee in entry.trustees.all() %}
+                        {% set trusteePhoto = trustee.trusteePhoto.one() %}
+                        <div class="responsive-team">
+                            <div class="gallery-team">
+                                <img src="{{trusteePhoto.url}}" alt="{{trustee.trusteeName}}">
+                                <div class="descContainer-team">
+                                    <div style="padding-top: 10px;">
+                                        <div class="desc-team">{{trustee.trusteeName}}</div>
+                                        <div class="desc-team2">{{trustee.trusteePosition}}</div>
+                                        <div class="desc-team3">{{trustee.trusteeComp}}</div>
+                                    </div>
+                                    <i class="fa fa-envelope"></i>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+        </div>
+
+            {%
+                include "components/_rectangleBox.twig" with {
+                    background: "#124F29",
+                    titleColor: "#FFF",
+                    infoColor: "#FFF",
+                    title: entry.teamrectitle,
+                    info: entry.teamRecInfo,
+                    button: entry.teamRecButton,
+                    button2: entry.teamRecButton2,
+                    width: "100%",
+                    herf: entry.teamRecButtonLink,
+                    herf2: entry.teamRecButton2Link
+                }
+            %}
+
+
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+
+            <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

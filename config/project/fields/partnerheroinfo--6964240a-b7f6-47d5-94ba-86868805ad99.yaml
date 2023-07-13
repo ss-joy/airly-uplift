@@ -1,0 +1,27 @@
+columnSuffix: sgldprzl
+contentColumnType: text
+fieldGroup: 952b050e-0cdd-4794-9c96-03b186a50713 # Partner
+handle: partnerheroinfo
+instructions: 'Partner Page Info'
+name: PartnerHeroInfo
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

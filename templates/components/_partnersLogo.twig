@@ -1,0 +1,19 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/partnersLogo.css" type="text/css">
+{% endblock %}
+
+<div class="partnersLogoContainer">
+    <h1 class="partnersLogoTitle" style="color: {{titleColor}}">{{title}}</h1>
+
+    <div class="partnersLogoList">
+        {% for partner in entry.ourPartners.all() %}
+            {% set partnerPhoto = partner.partnerLogo.one() %}
+            <div class="responsive">
+                <div class="gallery">
+                    <img src="{{partnerPhoto.url}}" alt="{{partnerPhoto.url}}">
+                </div>
+            </div>
+        {% endfor %}
+        
+    </div>
+</div>  

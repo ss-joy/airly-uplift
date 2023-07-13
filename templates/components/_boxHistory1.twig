@@ -1,0 +1,46 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/boxHistory1.css" type="text/css">
+{% endblock %}
+
+<div class="boxHistory1Container" style="background: {{background}}">
+    {% if position == "right" %}
+        <div class="boxHistory1PaddingRight" data-aos="fade-up" data-aos-duration="2000">
+    {% elseif position == "left" %}
+        <div class="boxHistory1PaddingLeft" data-aos="fade-up" data-aos-duration="2000">
+    {% else %}
+        <div class="boxHistory1Padding" data-aos="fade-up" data-aos-duration="2000">
+    {% endif %}
+        <div>
+            <h1 class="boxHistory1Title" style="color: {{titleColor}}">{{title}}</h1>
+            {% for checkList in entry.historyBox02List.all() %}
+                <div class="boxHistory1List">
+                    <img src="{{siteUrl}}assets/logo/check-circle.svg" alt="" class="check-circle">
+                    <p class="boxHistory1Info2" style="color: {{infoColor}}">
+                        {{checkList.checkitem}}
+                    </p>
+                </div>
+            {% endfor %}
+            <div class="boxHistory1Info" style="color: {{infoColor}}">
+                {{info}}
+            </div>
+        </div>
+        <div class="boxHistory1Buttons">
+            <a href="{{button1Des}}">
+                {%
+                    include "components/_primaryButton.twig" with {
+                        name: button1,
+                        buttonWidth: ""
+                    }
+                %}
+            </a>
+            <a href="{{button2Des}}">
+                {%
+                    include "components/_primaryButton.twig" with {
+                        name: button2,
+                        buttonWidth: ""
+                    }
+                %}
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,111 @@
+.finalcialReportsBoxContainer {
+    background: #fff;
+    width: 100%;
+}
+.finalcialReportsBoxPadding{
+    padding: 50px;
+    
+    overflow: hidden;
+}
+.finalcialReportsBoxTitle {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.finalcialReportsBoxTitle2 {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    text-transform: uppercase;
+}
+.finalcialReportsBoxBottomContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: start
+}
+.finalcialReportsBoxLeft{
+    width: 50%;
+}
+.finalcialReportsBoxRight{
+    width: 50%;
+    margin-left: 60px;
+}
+.pdfList{
+    cursor: pointer;
+    text-decoration: none;
+}
+.pdfLogo{
+    width: 15px;
+    height: 20px;
+}
+.pdfName{
+    width: 357px;
+    height: 173px;
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 32px;
+    color: #8BFFAB;
+    padding-left: 10px;
+    cursor: pointer;
+}
+
+.pdf-vl {
+    margin-left: 60px;
+    border-left: 1px solid #22AE49;
+    opacity: 0.2;
+  }
+.pdfMobileHr{
+    display: none;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 900px) {
+
+}
+@media screen and (max-width: 767px) {
+    
+    .pdf-vl {
+        display: none;
+    }
+    .finalcialReportsBoxBottomContainer {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .finalcialReportsBoxLeft{
+        width: 100%;
+    }
+    .finalcialReportsBoxRight{
+        width: 100%;
+        margin-left: 0px;
+    }
+    .pdfMobileHr{
+        display: block;
+    }
+    .finalcialReportsBoxPadding{
+        padding: 0px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 30px;
+    }
+}
+@media screen and (max-width: 550px) {
+    .finalcialReportsBoxTitle {
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 700;
+        font-size: 38.4px;
+        line-height: 55px;
+        letter-spacing: 1.96895px;
+        text-transform: uppercase;
+    }
+}

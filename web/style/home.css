@@ -1,0 +1,133 @@
+.homeSLiderContainer{
+    background: #fff;
+    width: 100%;
+}
+.homeSLider {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.topContainer {
+    width: 510px;
+    height: auto;
+    background: #22AE49;
+    position: absolute;
+    top: 30%;
+    left: 12%;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+.topContainerTitle {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 41px;
+    color: #fff
+}
+.topContainerTitle p{
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+}
+.topContainerButton{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+}
+.leftContainer {
+    width: 35%;
+    height: 650px;
+    /* position: relative; */
+    display: block;
+}
+.rightContainer {
+    width: 65%;
+    height: 650px;
+    /* position: relative; */
+}
+.box3MobileSwap{
+    display: flex;
+    flex-direction: row;
+}
+.box3Swap{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.leftContainer-mobile {
+    display: none;
+}
+
+@media screen and (max-width: 1200px) {
+    .topContainer {
+        width: 450px;
+    }
+}
+@media screen and (max-width: 900px) {
+    .topContainer {
+        width: 350px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .box3MobileSwap{
+        flex-direction: column-reverse;
+    }
+    .box3Swap{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .homeSLider {
+        display: flex;
+        flex-direction: column;
+    }
+    .leftContainer {
+        display: none;
+    }
+    .leftContainer-mobile {
+        display: block;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .rightContainer {
+        width: 100%;
+        height: 100%;
+        /* position: relative; */
+    }
+    .topContainer-mobile {
+        margin-top: 20px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        width: 80%;
+        height: auto;
+        background: #22AE49;
+    }
+    .topContainerButton-mobile{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        padding-right: 0px;
+    }
+    .topContainerTitle-mobile{
+        font-family: var( --font-family-roboto);
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        color: #fff;
+    }
+    .topContainerTitle-mobile p{
+        margin-block-start: 0.5em;
+        margin-block-end: 0.5em;
+    }
+}

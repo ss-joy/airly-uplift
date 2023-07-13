@@ -1,0 +1,158 @@
+{% extends "index.twig" %}
+
+
+{% block content %}
+
+{% set newsList = craft.entries.section('bloglist').all()%}
+
+<div id="content">
+        <div class="homeSLiderContainer-team">
+            <div class="homeSLider-team">
+                <div class="leftContainer-team" style="background-image: url('{{siteUrl}}/assets/team/hero1.png');">
+                    {# <img src="{{siteUrl}}/assets/team/hero1.png" alt="Impact" class="image-team"> #}
+                    <p class="topContainerUpperTitle-team">
+                        Latest News
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div id="paginated-list" data-current-page="1" aria-live="polite">
+            {% for index,news in newsList %}
+                {% set thubmnail = news.newsImage.one()%}
+                <li>
+                    {%
+                        include "components/_newsBox.twig" with {
+                            background: loop.index is odd ? "#F0F9F2" : "#DEF3E4",
+                            title: news.newsListTitle,
+                            ref: news.newsListRef,
+                            info: news.newsListInfo, 
+                            button: news.newsListButton,
+                            herf: news.url,
+                            img: thubmnail.url,
+                            buttonWidth: "240px"
+                        }
+                    %}
+                </li>
+            {% endfor %}
+        </div>
+
+    <nav class="pagination-container">
+        <button class="pagination-button" id="prev-button" aria-label="Previous page" title="Previous page">
+        &#8592;
+        </button>
+
+        <div id="pagination-numbers">
+
+        </div>
+
+        <button class="pagination-button" id="next-button" aria-label="Next page" title="Next page">
+        &#8594;
+        </button>
+    </nav>
+
+    </div>
+
+    <script>
+        const paginationNumbers = document.getElementById("pagination-numbers");
+        const paginatedList = document.getElementById("paginated-list");
+        const listItems = paginatedList.querySelectorAll("li");
+        const nextButton = document.getElementById("next-button");
+        const prevButton = document.getElementById("prev-button");
+
+        const paginationLimit = 3;
+        const pageCount = Math.ceil(listItems.length / paginationLimit);
+        let currentPage = 1;
+
+        const disableButton = (button) => {
+        button.classList.add("disabled");
+        button.setAttribute("disabled", true);
+        };
+
+        const enableButton = (button) => {
+        button.classList.remove("disabled");
+        button.removeAttribute("disabled");
+        };
+
+        const handlePageButtonsStatus = () => {
+        if (currentPage === 1) {
+            disableButton(prevButton);
+        } else {
+            enableButton(prevButton);
+        }
+
+        if (pageCount === currentPage) {
+            disableButton(nextButton);
+        } else {
+            enableButton(nextButton);
+        }
+        };
+
+        const handleActivePageNumber = () => {
+        document.querySelectorAll(".pagination-number").forEach((button) => {
+            button.classList.remove("active");
+            const pageIndex = Number(button.getAttribute("page-index"));
+            if (pageIndex == currentPage) {
+            button.classList.add("active");
+            }
+        });
+        };
+
+        const appendPageNumber = (index) => {
+        const pageNumber = document.createElement("button");
+        pageNumber.className = "pagination-number";
+        pageNumber.innerHTML = index;
+        pageNumber.setAttribute("page-index", index);
+        pageNumber.setAttribute("aria-label", "Page " + index);
+
+        paginationNumbers.appendChild(pageNumber);
+        };
+
+        const getPaginationNumbers = () => {
+        for (let i = 1; i <= pageCount; i++) {
+            appendPageNumber(i);
+        }
+        };
+
+        const setCurrentPage = (pageNum) => {
+        currentPage = pageNum;
+
+        handleActivePageNumber();
+        handlePageButtonsStatus();
+        
+        const prevRange = (pageNum - 1) * paginationLimit;
+        const currRange = pageNum * paginationLimit;
+
+        listItems.forEach((item, index) => {
+            item.classList.add("hidden");
+            if (index >= prevRange && index < currRange) {
+            item.classList.remove("hidden");
+            }
+        });
+        };
+
+        window.addEventListener("load", () => {
+        getPaginationNumbers();
+        setCurrentPage(1);
+
+        prevButton.addEventListener("click", () => {
+            setCurrentPage(currentPage - 1);
+        });
+
+        nextButton.addEventListener("click", () => {
+            setCurrentPage(currentPage + 1);
+        });
+
+        document.querySelectorAll(".pagination-number").forEach((button) => {
+            const pageIndex = Number(button.getAttribute("page-index"));
+
+            if (pageIndex) {
+            button.addEventListener("click", () => {
+                setCurrentPage(pageIndex);
+            });
+            }
+        });
+        });
+
+    </script>
+{% endblock %}

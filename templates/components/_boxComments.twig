@@ -1,0 +1,16 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/box.css" type="text/css">
+{% endblock %}
+
+<div class="boxContainer" style="background: {{background}}">
+    <div class="boxCommentsPadding">
+        <div data-aos="fade-up" data-aos-duration="2000">
+            <p class="boxCommentsInfo" style="color: {{infoColor}}">
+                {{comments}}
+            </p>
+            <p class="boxCommentsOwner" style="color: {{infoColor}};">
+                {{commentsOwner}}
+            </p>
+        </div>
+    </div>
+</div>

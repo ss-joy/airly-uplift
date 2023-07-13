@@ -1,0 +1,43 @@
+fieldLayouts:
+  eccae2a1-ec18-4516-b93d-1e073cedca61:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            uid: 5698c95d-4f1b-4764-97dc-dba87c043ef7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: f946905a-e3a7-413d-9e05-95da9ad7f7e3
+        userCondition: null
+fs: news
+handle: newspost
+name: newspost
+sortOrder: 4
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+transformFs: news
+transformSubpath: ''

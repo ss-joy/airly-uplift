@@ -1,0 +1,33 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/hireTableBox.css" type="text/css">
+{% endblock %}
+
+<div class="hireTableBoxContainer" style="background: {{background}}">
+    <div class="hireTableBoxPadding">
+        <h1 class="hireTableBoxTitle" style="color: {{titleColor}}">{{title}}</h1>
+        <div class="hireTableBoxInfo" style="color: {{titleColor}}">{{info}}</div>
+        {# <hr style="width:100%; border-color: #22AE49; opacity: 0.2;">
+        <div class="pdf-vl"></div>
+        <hr class="pdfMobileHr" style="width:100%; border-color: #22AE49; opacity: 0.2;"> #}
+
+        {% for data in entry.hireTables.all() %}
+            <table class="hireTableTable" data-aos="fade-up" data-aos-duration="2000">
+                <tr>
+                    <th class="hireTableTh1">{{data.tableTitle}}</th>
+                    <th class="hireTableTh2">{{data.rateTitle01}}</th>
+                    <th class="hireTableTh3">{{data.rateTitle02}}</th>
+                </tr>
+
+                {% for dataInside in data.insideTable.all() %}
+                    <tr>
+                        <td>{{dataInside.serviceTable}}</td>
+                        <td>{{dataInside.rate01}}</td>
+                        <td>{{dataInside.rate02}}</td>
+                    </tr>
+                {% endfor %}
+            </table>
+        {% endfor %}
+
+        <div class="hireTableBoxInfo2" data-aos="fade-up" data-aos-duration="2000" style="color: {{titleColor}}">{{info2}}</div>
+    </div>
+</div>

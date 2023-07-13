@@ -1,0 +1,107 @@
+field: 318b7b84-83e7-41ce-982e-43fe900e1ddc # History Financial Reports 
+fieldLayouts:
+  4864ce24-18d7-4d07-a731-bba3a62c8382:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 9a00ee99-5de4-48e5-9b4b-44defd086a59 # ReportTitle
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 904415fa-f302-4ac1-b33b-ff8977fd17f1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e274393d-02f9-41fa-b992-b8abd50c6270 # Report PDF
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fc019f3e-3786-4c34-a30c-358d6ddf9d91
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 185a1f79-3ca0-4dc1-8553-f911e6cbff0d
+        userCondition: null
+fields:
+  9a00ee99-5de4-48e5-9b4b-44defd086a59: # ReportTitle
+    columnSuffix: douguwse
+    contentColumnType: text
+    fieldGroup: null
+    handle: reporttitle
+    instructions: 'About page -> Financial Reports -> Title'
+    name: ReportTitle
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: Title
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  e274393d-02f9-41fa-b992-b8abd50c6270: # Report PDF
+    columnSuffix: saeuaryb
+    contentColumnType: string
+    fieldGroup: null
+    handle: reportPdf
+    instructions: 'About page -> Financial Reports -> PDF'
+    name: 'Report PDF'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds: null
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:1b02c713-b950-48da-9ea9-e8ea7adda560' # pdf
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: false
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Asset
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\assets\AssetCondition
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:1b02c713-b950-48da-9ea9-e8ea7adda560' # pdf
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: FinancialReports
+name: 'Financial Reports'
+sortOrder: 1

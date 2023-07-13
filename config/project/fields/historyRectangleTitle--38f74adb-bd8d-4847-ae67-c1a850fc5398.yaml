@@ -1,0 +1,19 @@
+columnSuffix: dfxpdnez
+contentColumnType: text
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About
+handle: historyRectangleTitle
+instructions: 'History -> Rectangle Box -> Title'
+name: 'History Rectangle Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

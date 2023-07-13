@@ -1,0 +1,220 @@
+{% extends "index.twig" %}
+
+{% set homeBoxImage01 = entry.homeBoxImage01.one() %}
+{% set homeBoxImage02 = entry.homeBoxImage02.one() %}
+{% set homeBoxImage03 = entry.homeBoxImage03.one() %}
+
+{% block content %}
+    <div id="content">
+        <div class="homeSLiderContainer">
+            <div class="homeSLider">
+                <div class="leftContainer">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainer" data-aos="fade-right" data-aos-duration="2000">
+                        <div class="topContainerTitle">
+                            {{entry.homeSliderInfo}}
+                        </div>
+                        <div class="topContainerButton">
+                        {% set primaryButtonDestination = entry.primaryButtonDestination.one() %}
+                            <a 
+                                href="{{ primaryButtonDestination.url }}" 
+                            >
+                                {%
+                                    include "components/_primaryButton.twig" with {
+                                        name: entry.homeSliderPrimaryButton,
+                                        buttonWidth: ""
+                                    }
+                                %}
+                            </a>
+                                {%
+                                    include "components/_transfromButton.twig" with {
+                                        name: entry.homeSliderSecondarybutton
+                                    }
+                                %}
+                        </div>
+                    </div>
+                </div>
+
+                {# mobile #}
+
+                <div class="leftContainer-mobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                    <div class="topContainer-mobile" data-aos="fade-right" data-aos-duration="2000">
+                        <div class="topContainerTitle-mobile">
+                            {{entry.homeSliderInfo}}
+                        </div>
+                        <div class="topContainerButton-mobile">
+                            {%
+                                include "components/_primaryButton.twig" with {
+                                    name: entry.homeSliderPrimaryButton,
+                                    buttonWidth: ""
+                                }
+                            %}
+                            {%
+                                include "components/_transfromButton.twig" with {
+                                    name: entry.homeSliderSecondarybutton
+                                }
+                            %}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rightContainer">
+                    {%
+                        include "components/_imageSlider.twig"
+                    %}
+                </div>
+            </div>
+        </div>
+
+        {# boxes ........... #}
+
+        <div class="boxLayout">
+            {# box01 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#22AE49",
+                    titleColor: "#fff",
+                    infoColor: "#fff",
+                    title: entry.homeBox01Title,
+                    info: entry.homeBox01Info,
+                    button: entry.homeBox01Button,
+                    position: "middle",
+                    herf: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+
+            {# box02 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#fff",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: entry.homeBox02Title,
+                    info: entry.homeBox02Info,
+                    button: entry.homeBox02Button,
+                    position: "middle",
+                    herf: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+        </div>
+
+        <div class="boxLayout">
+            {# box03 #}
+            <div class="box3MobileSwap">
+                {%
+                    include "components/_box.twig" with {
+                        background: "#fff",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.homeBox03Title,
+                        info: entry.homeBox03Info,
+                        button: entry.homeBox03Button,
+                        position: "left",
+                        herf: "",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                {# boxImage01 #}
+                <div class="boxContainer">
+                    <img src="{{homeBoxImage01.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        {# title belt #}
+
+        <div>
+            {%
+                include "components/_titleBelt.twig" with {
+                    title: entry.homeRectangleBox01,
+                }
+            %}
+        </div>
+
+        <div class="boxLayout">
+            {# box04 #}
+            <div class="box3Swap">
+                {%
+                    include "components/_box.twig" with {
+                        background: "#00AAE7",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: entry.homeBox04Tite,
+                        info: entry.homeBox04Info,
+                        button: entry.homeBox04Button,
+                        position: "right",
+                        herf: "",
+                        casing: "",
+                        buttonWidth : "240px"
+                    }
+                %}
+                {# boxImage02 #}
+                 <div class="boxContainer">
+                    <img src="{{homeBoxImage02.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div class="boxLayout">
+            {# box05 #}
+           {%
+                include "components/_boxComments.twig" with {
+                    background: "#fff",
+                    infoColor: "#000",
+                    comments: entry.homeBox05Info,
+                    commentsOwner: entry.homeBox05Name,
+                }
+            %}
+            {# boxImage03 #}
+            <div class="boxContainer">
+                <img src="{{homeBoxImage03.url}}" alt="Impact" class="image">
+            </div>
+        </div>
+
+        <div>
+            {%
+                include "components/_rectangleBox.twig" with {
+                    background: "#00AAE7",
+                    titleColor: "#FFF",
+                    infoColor: "#FFF",
+                    title: entry.homeRectangleBox02Title,
+                    info: entry.homeRectangleBox02Info,
+                    button: entry.homeRectangleBox02Button,
+                    button2: "",
+                    herf: entry.teamRecButtonLink,
+                    herf2 : ""
+                }
+            %}
+        </div>
+        
+        <div>
+            {%
+                include "components/_videoSlider.twig"
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+    </div>
+    
+{% endblock %}

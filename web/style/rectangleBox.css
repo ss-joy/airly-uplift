@@ -1,0 +1,88 @@
+.rectangleBoxContainer {
+    background: #fff;
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.rectangleBoxPadding{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    width: 100%;
+}
+.rectangleBoxTitle {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.rectangleBoxInfo {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.containerButton-rec{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    gap: 1em;
+}
+
+@media screen and (max-width: 900px) {
+}
+@media screen and (max-width: 767px) {
+    .rectangleBoxPadding{
+        width: 100%;
+    }
+}
+@media screen and (max-width: 550px) {
+    .rectangleBoxTitle {
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 700;
+        font-size: 34.4px;
+        line-height: 55px;
+        letter-spacing: 1.96895px;
+        text-transform: uppercase;
+        align-self: stretch;
+
+        padding-left: 10px;
+    }
+    .rectangleBoxPadding{
+        padding: 0px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        width: 100%;
+    }
+
+    .rectangleBoxInfo {
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 160%;
+
+        padding-left: 10px;
+    }
+    .containerButton-rec{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        padding-right: 0px;
+    }
+}

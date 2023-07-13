@@ -1,0 +1,19 @@
+columnSuffix: pbdsarqo
+contentColumnType: text
+fieldGroup: e4431576-7ac1-44ba-b605-6b5e64ed1908 # Events
+handle: eventsButton
+instructions: 'Events -> Button'
+name: 'Events Button'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

@@ -1,0 +1,120 @@
+fieldLayouts:
+  2b59b875-1217-40fd-9592-5ecf02b4a9a2:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: fcd5380c-a280-4c8e-92ba-2a7644678c73 # Footer NavLink
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fff4421a-417d-4e8d-91e7-ac98a66c4e4c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 42844172-897a-442c-a506-f05e0f39f518
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f7af6bcd-32a3-4b52-98e4-47913feb6f47
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8c28acb0-81a6-42d3-811a-f970cf74110b
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6d963c20-3463-416d-9ef4-9eef84eb4b36
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 45f5595f-0d81-45b1-9b7c-ee50caa1e761
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a508338a-d7e1-4ccb-ad00-c2e99bbcc467
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f9d78f2c-2efc-48b3-a092-51a36f873dba
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b5fdca22-4603-496c-8c26-2fe56b8294bf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 68e9faa2-3c03-4572-b40b-52f8494198ee # Footer Copyright Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fb5b7c59-8cc8-4d96-ab14-8f1c15e44827
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: a9f2279f-4db1-4643-b53e-a9c1f379e316 # Footer Email PlaceHolder
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3c3b0fbb-eaae-4e2f-ab94-2076baee5e40
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 853bd307-abbb-4eac-9c46-8f3276b2e671 # Footer Subsricbe Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9e446ffd-9ffa-485e-979a-7f5c432fb42d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f7615d69-6ce2-4dfe-943b-dd9457348c82 # FooterAddress
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b30951b0-909e-4f66-af28-f82ca840299f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Footer
+        uid: b220847f-e26b-45cb-ac42-72c8ae54354f
+        userCondition: null
+handle: footer
+name: Footer
+sortOrder: 2

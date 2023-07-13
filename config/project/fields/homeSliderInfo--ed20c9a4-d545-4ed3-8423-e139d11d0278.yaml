@@ -1,0 +1,27 @@
+columnSuffix: lpgptrap
+contentColumnType: text
+fieldGroup: fc7a10a7-91d9-46ca-84f1-68f13df82034 # Home Hero
+handle: homeSliderInfo
+instructions: 'Home page -> Slider -> Overlay box'
+name: 'Home Slider info'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

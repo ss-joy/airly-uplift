@@ -1,0 +1,28 @@
+columnSuffix: tpibsaii
+contentColumnType: text
+fieldGroup: 24c38f3a-56be-4079-aede-0dbc418d3f1c # BlogList
+handle: newsdescription
+instructions: 'Newsletter -> News description'
+name: newsDescription
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes:
+    - e77f1a07-109b-47ea-abc2-ff7fc0505a16 # newspost
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

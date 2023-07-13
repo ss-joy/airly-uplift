@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta charset="utf-8" />
+    <title>Welcome to Craft CMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="referrer" content="origin-when-cross-origin" />
+
+     {% block stylesheets %}
+        <link rel="stylesheet" href="{{siteUrl}}style/style.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/box.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/home.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/cent.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/hire.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/partner.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/events.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/team.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/blog.css" type="text/css">
+
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    {% endblock %}
+</head>
+<body class="ltr">
+    <div>
+        {%
+            include "header/_entry.twig" with {
+                title: "" 
+            }
+        %}
+    <div>
+
+    {% block content %}
+        
+    {% endblock %}
+
+    
+
+    <div id="footer">
+        {% block footer %}
+            <div>
+                {%
+                    include "footer/_entry.twig" with {
+                        title: "" 
+                    }
+                %}
+            </div>
+        {% endblock %}
+    </div>
+
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

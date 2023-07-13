@@ -1,0 +1,76 @@
+field: 3e0e0007-fdf4-4229-a9ef-a714a57a0e5e # Hero Image Slider
+fieldLayouts:
+  95cef6eb-4f54-48cb-9cd6-7844c98be661:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 4035c2e2-1aed-493a-a0f6-768334e5514a # ImagesSLider
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a0e482b7-6b73-4a1d-853c-9c0fa816b2ff
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d23a023e-7778-4c25-8bec-26b34607be71
+        userCondition: null
+fields:
+  4035c2e2-1aed-493a-a0f6-768334e5514a: # ImagesSLider
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: imagesslider
+    instructions: 'Selete images for hero slider...'
+    name: ImagesSLider
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Asset
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\assets\AssetCondition
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: heroSlider
+name: 'Hero Slider'
+sortOrder: 1

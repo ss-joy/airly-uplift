@@ -1,0 +1,127 @@
+fieldLayouts:
+  b5e92dd3-97d9-454f-9114-39b629263993:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 02722372-687e-4caa-933f-40497ef94b03
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3088393c-e29e-49c6-b805-02f0578d1fbe # News List Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d80b16d3-0903-4f3d-9dd1-d965c300953f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8be74a79-c736-419b-91d4-d7b37db5865c # News Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 02a0040c-afb4-427e-8b63-acf992625e67
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 612822ae-5f53-4c94-a735-d001df742d03 # News List Ref
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0cc63ba5-d584-4cb5-9d27-4c6251270cf7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f8200fe8-ca16-4a95-b935-602eb8773a0f # News List Info 
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 91006aaa-9772-4114-9810-20de0876f1ed
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2a14bfca-1663-49fd-be10-ef76762dece6 # News List Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 256e7034-3026-432f-93e4-9966b25b1dd5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e9c2f08e-f4e2-4704-88d7-d695c1cd0c07
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cdefdf87-1ea3-420c-b518-2df6aa053b52
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9c426ee3-b499-49b6-b873-a10afe01bc0c # newsDescription
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4ff95482-26ee-491c-b6b1-ba898016cacb
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 9e79acd4-8130-432d-b39b-dacb19b000ba
+        userCondition: null
+handle: default
+hasTitleField: true
+name: Default
+section: 242b1b76-b0d7-4ada-88e0-7a6b50bfc5eb # BlogList
+sortOrder: 1
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

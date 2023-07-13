@@ -1,0 +1,190 @@
+{% extends "index.twig" %}
+
+{% set partnerHeroImage = entry.partnerHeroImage.one() %}
+{% set partnerImageBox01 = entry.partnerImageBox01.one() %}
+{% set partnerImageBox02 = entry.partnerImageBox02.one() %}
+{% set partnerImageBox03 = entry.partnerImageBox03.one() %}
+{% set partnerImageBox04 = entry.partnerImageBox04.one() %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-cent">
+            <div class="homeSLider-cent">
+                <div class="leftContainer-cent">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainerUpper-cent" style="width: 281px;">
+                        <p class="topContainerUpperTitle-cent" style="color: #fff">
+                            {{entry.partnerherotitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-cent">
+                        <div class="topContainerTitle-cent" style="color: #fff">
+                            {{entry.partnerheroinfo}}
+                        </div>
+                    </div>
+                </div>
+
+                {# mobile #}
+
+                <div class="leftContainer-centMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                     <div class="topContainerUpper-centMobile">
+                        <p class="topContainerUpperTitle-centMobile" style="color: #fff; padding-right: 120px;">
+                            {{entry.partnerherotitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-centMobile">
+                        <div class="topContainerTitle-centMobile" style="color: #fff">
+                            {{entry.partnerheroinfo}}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rightContainer-cent">
+                    <img src="{{partnerHeroImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        {# boxes ........... #}
+
+        <div class="boxLayout">
+            {# box01 #}
+            {# boxImage01 #}
+            <div class="boxContainer">
+                <img src="{{partnerImageBox01.url}}" alt="Impact" class="image">
+            </div>
+            
+            {%
+                include "components/_box.twig" with {
+                    background: "#fff",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: entry.partnerBox01Title,
+                    info: entry.partnerBox01Info,
+                    button: entry.partnerBox01Button,
+                    position: "right",
+                    herf: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+
+        </div>
+
+        <div class="boxLayout">
+            <div class="box2MobileSwap-partner">
+                {# box02 #}
+                {# boxImage02 #}
+                {%
+                    include "components/_box.twig" with {
+                        background: "#22AE49",
+                        titleColor: "#fff",
+                        infoColor: "#fff",
+                        title: entry.partnerBox02Title,
+                        info: entry.partnerBox02Info,
+                        button: entry.partnerBox02Button,
+                        position: "left",
+                        herf: "",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                <div class="boxContainer">
+                    <img src="{{partnerImageBox02.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div class="boxLayout">
+            {# box03 #}
+            {# boxImage03 #}
+            <div class="boxContainer">
+                <img src="{{partnerImageBox03.url}}" alt="Impact" class="image">
+            </div>
+            {%
+                include "components/_box.twig" with {
+                    background: "#fff",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: entry.partnerBox03Title,
+                    info: entry.partnerBox03Info,
+                    button: entry.partnerBox03Buttom,
+                    position: "right",
+                    herf: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+        </div>
+
+        {# title belt #}
+        <div>
+            {%
+                include "components/_titleBelt.twig" with {
+                    title: entry.partnerTitleBox01,
+                }
+            %}
+        </div>
+
+
+        <div class="boxLayout">
+            {# box04 #}
+            {# boxImage04 #}
+            <div class="box3Swap-partner">
+                {%
+                    include "components/_box.twig" with {
+                        background: "#00AAE7",
+                        titleColor: "#fff",
+                        infoColor: "#fff",
+                        title: "",
+                        info: entry.partnerBox04Info,
+                        button: entry.partnerBox04Button,
+                        position: "right",
+                        herf: "",
+                        casing: "",
+                        buttonWidth : "240px"
+                    }
+                %}
+                <div class="boxContainer">
+                    <img src="{{partnerImageBox04.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div>
+            {%
+                include "components/_partnersLogo.twig" with {
+                    titleColor: "#000",
+                    title: entry.ourPartnersTitle,
+                }
+            %}
+        </div>
+        {# commenst slider #}
+        <div>
+            {%
+                include "components/_commentsSlider.twig"
+            %}
+        </div>
+
+
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

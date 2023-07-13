@@ -1,0 +1,235 @@
+fieldLayouts:
+  6238cbf5-048b-45ef-ad57-d962d0bcb2ae:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 580b33a9-3f23-4098-bd92-3bd7d276f106
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 67a1c5b9-db5a-4d0f-8a83-2834a599d69e # Team Hero Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1887d928-4096-44d1-9dd5-74aa3be0383d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7978122d-f221-4dde-b9eb-ced18612eff7 # Team Hero Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 05092672-84e3-4071-8355-4129680397bf
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3d4aeb8f-b651-4401-933a-e91fb245b589
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 07df8409-5874-4282-a8d1-415f419019cd # Leadership Team Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7464c1d1-b4e6-4cea-bbb1-e3dcc8bc04e8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d9e49ff4-17ff-4faa-bff9-e75e84543f90 # Leadership Members
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fd9ace35-6fb6-4f14-bbf2-ec915dc1290c
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Leadership Team'
+        uid: 456c7bb1-f29c-4dc9-b98c-7ae327d58521
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7bfb0df1-9c31-49c4-a46c-57e9681a8245 # Staff Team Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ad0df81b-32f9-425e-abb1-bcfb7b19e643
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: bfdef1a6-3401-475d-9662-4c1648be29ca # Staff Members
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 82410ab3-3a13-46ed-b43b-4f8b2ced1fa3
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Staff Team'
+        uid: d09d7cca-de71-4e7a-a28d-1aeacffd2b17
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 76d4723f-a761-4a77-a4a8-69ee671c2b36 # Trustees Team Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e6a86c99-339d-4497-b301-2e10904aa659
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c32920ed-c914-4e0c-8fbd-0e346de91b0e # Trustees
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c2ca68ea-67ef-4230-87e1-c7078fcebe4e
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Trustee Team'
+        uid: c6edb0aa-792a-4be1-8c10-e2f5440b9f93
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 1b1122e5-1392-44a0-aa62-d9e6512eca08 # Team Rec Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ab3c53a6-c8eb-45f6-bcd8-ba163034e1f4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 89e74226-43db-4bc5-b599-e4d2d04478a8 # Team Rec Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b50110c6-497b-42fa-b6cf-536d6f962337
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9bbfef22-5c44-4a12-9667-e960ac7b98c0 # Team Rec Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 18313953-65fd-4cef-ab7a-77951965371e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c4974bfe-0e2b-484a-900f-a1b5517a5251 # Team Rec Button Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 431502e9-460d-4bc0-bd80-486140eae644
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c617add3-77fa-4747-af41-77880e7a9b6f # Team Rec Button 2
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9d864f7b-d575-4b63-9a26-ef0c86b6945e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4d8993e8-206c-48cc-80eb-9d3ca18abe21 # Team Rec Button2 Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 185faf7a-f615-4ed3-b855-22aa211b2ea6
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Rectangle Box'
+        uid: e34d0026-6144-4121-8137-7e72e7343cf7
+        userCondition: null
+handle: meetOurTeam
+hasTitleField: false
+name: 'Meet Our Team'
+section: 6b91557a-fe52-4f24-9d9e-0020d7add649 # Meet Our Team
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

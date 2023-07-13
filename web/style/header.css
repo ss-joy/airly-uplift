@@ -1,0 +1,256 @@
+.header-logo img {
+    width: 100%;
+}
+header {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+header .header-left {
+    display: flex;
+    align-items: center;
+}
+header .header-left .logo {
+    width: 80px;
+}
+.nav-bar {
+    margin-left: 50px;
+    height: 80px;
+}
+.nav-bar ul {
+    display: flex;
+    list-style: none;
+}
+.nav-bar ul li {
+    height: 80px;
+    margin-top: -16px;
+    display: flex;
+    align-items: center;
+}
+.nav-bar ul li a {
+    display: block;
+    padding: 5px 10px;
+    border-radius: 50px;
+    transition: 0.2s;
+    margin: 0 5px;
+    
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #000000;
+    text-decoration: none;
+}
+.singleNav{
+    width: 100%;
+}
+.nav-bar ul li:hover {
+    background: rgba(34, 174, 73, 0.209244);
+}
+.nav-bar .login-signup {
+    display: none;
+}
+header .header-right {
+    display: flex;
+    align-items: center;
+}
+header .login-signup {
+    color: #cfd9e0;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+
+}
+header .login-signup a {
+    display: inline-block;
+    color: #0b2239;
+    background: #4ad295;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+header .header-right .hamburger {
+    margin-left: 20px;
+    cursor: pointer;
+    display: none;
+}
+header .header-right .hamburger div {
+    width: 30px;
+    height: 2px;
+    margin: 6px 0;
+    background: #000;
+}
+
+/* dropdown */
+
+.dropdown {
+    overflow: hidden;
+    margin-top: -16px;
+  }
+  
+  .dropdown .dropbtn {
+    font-size: 16px;  
+    border: none;
+    outline: none;
+    color: #000;
+    padding: 14px 16px;
+    background-color: inherit;
+    margin: 0;
+    height: 80px;
+
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #000000;
+    cursor: pointer;
+  }
+  #aboutButton{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  
+  .navbar a:hover, .dropdown:hover .dropbtn {
+    background: rgba(34, 174, 73, 0.209244);
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    float: none;
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #000000;
+  }
+  .dropbtn a{
+    float: none;
+    color: black;
+    padding: 12px 6px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #000000;
+  }
+  
+  .dropdown-content a:hover {
+    background: rgba(34, 174, 73, 0.209244);
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+@media only screen and (max-width: 1140px) {
+    header {
+        padding: 0 20px;
+    }
+    header .header-right .hamburger {
+        display: block;
+    }
+    header .header-left nav {
+        margin: 0;
+        position: absolute;
+        top: -900%;
+        left: 0;
+        width: 100%;
+        height: fit-content;
+        background-color: #fff;
+        /* padding: 30px; */
+        transition: 0.3s;
+        text-align: left;
+        z-index: 99;
+    }
+    header .header-left nav.active {
+        top: 70px;
+    }
+    header .header-left nav ul {
+        display: block;
+    }
+
+    .dropdown .dropbtn {
+        width: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+    .dropdown a {
+        text-decoration: none;
+    }
+    .nav-bar ul {
+        padding-inline-start: 0px;
+    }
+    .dropdown-content {
+        position: relative;
+        background-color: #FFF;
+        min-width: auto;
+        padding-left: 30px;
+    }
+      
+    .dropdown-content a {
+        padding: 16px 16px;
+
+        font-family: var( --font-family-roboto);
+        color: #434343;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 1.867px;
+        text-transform: uppercase;
+    }
+    .dropbtn a{
+        padding: 12px 0px;;
+      }
+}
+@media only screen and (max-width: 560px) {
+    .nav-bar .login-signup {
+        display: block;
+        margin: 20px;
+        display: flex;
+        flex-direction:column;
+    }
+    header .header-right .login-signup {
+        display: none;
+    }
+}

@@ -1,0 +1,76 @@
+field: 51ca75d6-86c9-496f-b4df-c24d69847b04 # Our Partners
+fieldLayouts:
+  20f4d5c0-859c-42ab-9b36-618d29f4bf5a:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: ca2b35be-e0d3-46a5-8945-370f4317984c # Partner Logo
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 25745e34-5a96-4993-b826-b6cddb569dfe
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 9a472270-3fb0-4777-9581-43767aa41c3c
+        userCondition: null
+fields:
+  ca2b35be-e0d3-46a5-8945-370f4317984c: # Partner Logo
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: partnerLogo
+    instructions: null
+    name: 'Partner Logo'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:8657a27e-96f1-4acc-ba52-8e092eaa3722' # partner
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Asset
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\assets\AssetCondition
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:8657a27e-96f1-4acc-ba52-8e092eaa3722' # partner
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: ourPartner
+name: 'Our Partner'
+sortOrder: 1

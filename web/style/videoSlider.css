@@ -1,0 +1,88 @@
+.videoSliderContainer {
+    width: 100%;
+    height: 100%;
+}
+.wrapper{
+    display: flex;
+    width: 100%;
+    height: 518px;
+    position: relative;
+  }
+  .wrapper .carousel{
+    width: 100%;
+    font-size: 0px;
+    cursor: pointer;
+    overflow: hidden;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+  }
+  .carousel.dragging{
+    cursor: grab;
+    scroll-behavior: auto;
+  }
+  .carousel.dragging iframe{
+    pointer-events: none;
+  }
+  .carousel iframe{
+    height: 518px;
+    object-fit: cover;
+    user-select: none;
+
+    width: calc(100% / 2.5);
+  }
+  .carousel img:first-child{
+    margin-left: 0px;
+  }
+
+.videoSliderBox{
+    width: 95%;
+    display: flex;
+    position: absolute;
+    justify-content: flex-end;
+    z-index: 99;
+}
+.videoSliderBox a:hover{
+   text-decoration: none;
+}
+.prev{
+    cursor: pointer;
+    width: auto;
+    padding: 16px;
+    color: white;
+    background: #008CBE;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+.next {
+    cursor: pointer;
+    width: auto;
+    padding: 16px;
+    color: white;
+    background: #59D3FF;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.videoImage{
+    width: 100%;
+}
+
+  @media screen and (max-width: 900px) {
+    .carousel iframe{
+      width: calc(100% / 2);
+    }
+  }
+  @media screen and (max-width: 550px) {
+    .carousel iframe{
+      width: 100%;
+    }
+    .videoSliderBox{
+      width: 100%;
+  }
+  }

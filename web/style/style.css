@@ -1,0 +1,41 @@
+:root {
+    --font-family-roboto: 'Roboto', sans-serif;
+}
+html, body {
+    -webkit-text-size-adjust: 100%;
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    color: hsl(209, 18%, 30%);
+
+    max-width: 95%;
+    margin: auto;
+}
+
+.content {
+    padding: 35px;
+    padding-left: calc(35px + env(safe-area-inset-left));
+    padding-right: calc(35px + env(safe-area-inset-right));
+}
+.boxLayout {
+    flex-grow: 1;
+    background: #fff;
+    display: flex;
+    flex-direction: row;
+}
+
+
+@media screen and (max-width: 900px) {
+
+}
+@media screen and (max-width: 550px) {
+    body {
+        max-width: 100%;
+        margin: auto;
+    }
+}

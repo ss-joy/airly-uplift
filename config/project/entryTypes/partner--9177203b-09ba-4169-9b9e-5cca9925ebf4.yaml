@@ -1,0 +1,325 @@
+fieldLayouts:
+  0df2972d-5ece-4638-beda-e2598ef2aace:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 750dbd92-1395-4088-b949-bcff48d8fca8
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3232d567-02a8-44bf-818c-e36fcbe93484
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 678c450e-560d-4634-8cf5-ba0151cd116f # PartnerHeroTitle
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 874e461f-8ebe-4d80-924f-c2c785864ec1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6964240a-b7f6-47d5-94ba-86868805ad99 # PartnerHeroInfo
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ef0f87b3-1fce-4ae7-b1c4-782140299f9d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c02b2bea-7b6f-4050-a89e-72314f1c5d6c # Partner Hero Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9f5717cb-45c6-43b8-8ad7-40a8439728a6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1ebb3615-0c51-4ba2-81c2-7aea150aea1a # Partner Box01 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e43bb09c-d3a5-49d3-a0ed-673f6a69de0b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ec63fdf8-eeb5-46ca-b09c-8cfd68ea0ecb # Partner Box01 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 51998e48-8a24-458a-8ef4-aea2821ad1e8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d170e843-34ae-4689-8199-0418a60e2244 # Partner Box01 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 40e1d5ae-8217-4a48-889a-4354b58df864
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1942745f-76fd-4b4f-b2d5-a4db533fe625 # Partner Image Box 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b7f1344a-26b1-4cd3-b7f9-bdadd56a888c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e50205cf-5d44-4e15-8bde-aca23ade846b # Partner Box02 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6cb5ea5d-f5c2-4d6d-8316-3c3879387cb5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: a33c0174-5170-4df1-9689-c16d38e88c29 # Partner Box02 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 65c8298b-ad32-430b-8932-38d88613ead1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0fc549d6-175e-4d33-bcbc-10db74d6e737 # Partner Box02 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b182ccb7-e91e-4916-a4a7-1aa661e15d88
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 00ae3258-798b-4afc-b690-207f0a6f9078 # Partner Image Box 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 445c1733-03b5-4559-9ea9-32b7f1952a8b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 26a44034-dd22-4634-b75a-ceea01a733be # Partner Box03 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bb954ee3-9445-4a28-b1be-ead61ddbc5f1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9f597737-cb2f-46b1-b5e8-4fbfdcecf412 # Partner Box03 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 44a77ff0-d0d2-4934-98dd-4af3a29a6d81
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c0407ec1-92b4-4c7f-98dd-290c00381058 # Partner Box03 Buttom
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9110d48f-33f5-4b31-a527-6ebb32070542
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 63f42e3b-b1c2-439e-bbc4-fc3779649df6 # Partner Image Box 03
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0435a9d2-3559-45e4-b839-d5cf52c2f27e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d0c3c124-665b-43d3-8440-54170983c962 # Partner Box 04 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f64ed2d6-b7b7-49c1-af5a-a9e73e85ec8c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 851c5dec-c92a-4cd9-bcb2-97a0bd895821 # Partner Box 04 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d89219df-8295-4586-8b6a-0d67124abe93
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 34739c2f-b761-4831-85f8-618436a6dfe7 # Partner Image Box 04
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17488f2d-6c32-490c-898d-b5aa2efc704e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1b11611e-64df-48e1-94f9-7f6346011a76 # Partner Title Box 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 261e17d1-524f-4ae4-bc50-e4133676eff0
+            userCondition: null
+            warning: null
+            width: 100
+        name: Boxes
+        uid: 89e60658-24a8-4db4-90a0-ae1c8049797b
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: d344e85b-e4b7-4523-be45-8ca0f203a011 # Our Partners Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a4f60c40-b142-4f71-8874-53bee7b17a62
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 51ca75d6-86c9-496f-b4df-c24d69847b04 # Our Partners
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 79e2256b-0eab-4b45-8539-81b2410646c7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Partners
+        uid: 8c720e16-ece9-4faa-85a8-948ff15d5a61
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: bec4d43b-c1dd-4116-82e0-c82e261605f1 # Partner Comments Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 81ba437e-c1a3-49a3-839b-450fee9a6196
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Comments Slider'
+        uid: d14eb5ce-1529-49cb-8c7d-4cd50ef8df3a
+        userCondition: null
+handle: partner
+hasTitleField: false
+name: Partner
+section: 3a6b7d03-c738-4e97-8010-6cf977200f16 # Partner
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

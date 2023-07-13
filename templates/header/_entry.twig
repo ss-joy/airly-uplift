@@ -1,0 +1,102 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/header.css" type="text/css">
+{% endblock %}
+
+<header>
+    <div class="header-left" data-aos="fade-right" data-aos-once="true">
+        <div class="header-logo">
+            <a href="{{siteUrl}}">
+                <img src="{{siteUrl}}/assets/logo/Uplift-logo.svg" alt="">
+            </a>
+        </div>
+        <nav class="nav-bar">
+            <div>
+                <ul>
+                    <li>
+                        <a href="" class="singleNav">{{header.headerNavigationItem01}}</a>
+                    </li>
+
+                    <div class="dropdown">
+                            <button class="dropbtn" id="aboutButton">
+                                <a href="{{siteUrl}}about_us">  
+                                    {{header.headerNavigationItem02}}
+                                </a>
+                                <i class="fa fa-angle-down"></i>
+                            </button>
+                        
+                        <div class="dropdown-content">
+                            <a href="{{siteUrl}}about_us/centennial">{{header.headerNavigationItem02SubItem01}}</a>
+                            {# <a href="{{siteUrl}}about_us/history">{{entry.headerNavigationItem02SubItem02}}</a> #}
+                            <a href="{{siteUrl}}meetOurTeam">{{header.headerNavigationItem02SubItem03}}</a>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <button class="dropbtn">
+                            {{header.headerNavigationItem03}} 
+                            <i class="fa fa-angle-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="{{siteUrl}}partner">{{header.headerNavigationItem03SubItem01}}</a>
+                            <a href="{{siteUrl}}partner">{{header.headerNavigationItem03SubItem02}}</a>
+                            <a href="{{siteUrl}}partner">{{header.headerNavigationItem03SubItem03}}</a>
+                        </div>
+                    </div>
+
+                    <li>
+                        <a href="{{siteUrl}}events" class="singleNav">{{header.headerNavigationItem04}}</a>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="login-signup">
+                <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+                    {%
+                        include "components/_greenButton.twig" with {
+                            name: header.headerButton01
+                        }
+                    %}
+                </a>
+                <a href="" style="background: #fff; padding-top: 10px">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: header.headerButtons02,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div class="header-right" data-aos="fade-left" data-aos-once="true">
+        <div class="login-signup">
+            <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+                {%
+                    include "components/_greenButton.twig" with {
+                        name: header.headerButton01
+                    }
+                %}
+            </a>
+            <a style="background: #fff">
+                {%
+                    include "components/_primaryButton.twig" with {
+                        name: header.headerButtons02,
+                        buttonWidth: ""
+                    }
+                %}
+            </a>
+        </div>
+        <div class="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</header>
+<script>
+    hamburger = document.querySelector(".hamburger");
+    nav = document.querySelector("nav");
+    hamburger.onclick = function() {
+        nav.classList.toggle("active");
+    }
+</script>

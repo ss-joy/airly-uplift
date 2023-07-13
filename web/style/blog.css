@@ -1,0 +1,146 @@
+
+.pagination-container {
+  width: calc(100% - 2rem);
+  display: flex;
+  align-items: center;
+  bottom: 0;
+  padding: 1rem 0;
+  justify-content: center;
+}
+.hidden {
+  display: none;
+}
+.pagination-number,
+.pagination-button{
+  font-size: 1.1rem;
+  background-color: transparent;
+  border: none;
+  margin: 0.25rem 0.25rem;
+  cursor: pointer;
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: .2rem;
+}
+.pagination-button:first-child {
+  background: #F15927;
+  color: #fff;
+}
+.pagination-button:last-child {
+  background: #FFA74D;
+  color: #fff;
+}
+
+.pagination-button:not(.disabled):last-child:hover {
+  background: #F15927;
+  color: #fff;
+}
+
+.pagination-button:not(.disabled):hover {
+  background: #FFA74D;
+}
+.pagination-button:not(.disabled):hover:first-child {
+  color: #FFF;
+}
+.pagination-button:not(.disabled):hover:last-child {
+  color: #FFF;
+}
+
+.pagination-number:hover{
+  color: #F15927;
+}
+
+.pagination-number.active {
+  color: #FF8201;
+}
+
+#paginated-list li {
+  list-style-type: none;
+}
+
+.blogPostNewsContainer{
+  padding: 10px;
+  padding-left: 150px;
+  padding-right: 150px;
+
+  color: #000;
+  font-family: var( --font-family-roboto);
+  font-size: 18px;
+  font-style: normal;
+  line-height: 26px;
+
+  object-fit: fill;
+
+}
+
+.blogPostNewsContainer .newsBoxTitle{
+  display: flex;
+  flex-direction: column;
+  padding-left: 15%;
+  padding-right: 15%;
+  justify-content: center;
+  align-items: center;
+
+  color: #000;
+  text-align: center;
+  font-family: var( --font-family-roboto);
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 2px;
+}
+.blogPostNewsContainer img{
+  max-width: 100%; height: auto;
+}
+  
+
+@media only screen and (max-width: 1200px) {
+
+}
+
+@media only screen and (max-width: 700px) {
+
+}
+
+@media screen and (max-width: 1200px) {
+}
+@media screen and (max-width: 900px) {
+  .blogPostNewsContainer{
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+  
+  .blogPostNewsContainer .newsBoxTitle{
+
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .blogPostNewsContainer{
+    padding-left: 20px;
+    padding-right: 20px;
+
+    font-size: 16px;
+    font-style: normal;
+    line-height: 160%;
+  }
+  
+  .blogPostNewsContainer .newsBoxTitle{
+
+    padding-left: 5%;
+    padding-right: 5%;
+
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+  }
+}
+@media screen and (max-width: 440px) {
+
+}
+@media screen and (max-width: 350px) {
+
+}

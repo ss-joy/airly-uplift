@@ -1,0 +1,17 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/boxSingleImage.css" type="text/css">
+{% endblock %}
+
+<div class="boxSingleImageContainer">
+    <div>
+        <img src="{{img}}" alt="Impact" class="image">
+    </div>
+    <div class="boxSingleImageButton" data-aos="fade-up" data-aos-duration="2000">
+        {%
+            include "components/_primaryButton.twig" with {
+                name: button,
+                buttonWidth: ""
+            }
+        %}
+    </div>
+</div>

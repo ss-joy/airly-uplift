@@ -1,0 +1,40 @@
+.titleBelt {
+    width: 100%;
+    height: 166px;
+    background: #008CBE;
+    padding: 20px;
+    border: 1px solid #008CBE;
+}
+.titleBelt a{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    /* identical to box height, or 117% */
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+@media screen and (max-width: 900px) {
+
+}
+@media screen and (max-width: 767px) {
+
+}
+@media screen and (max-width: 550px) {
+    .titleBelt a {
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 700;
+        font-size: 38.4px;
+        line-height: 55px;
+        letter-spacing: 1.96895px;
+        text-transform: uppercase;
+    }
+    .titleBelt {
+        height: auto;
+    }
+}
