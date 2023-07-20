@@ -6,6 +6,48 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
+            fieldUid: 1044e65d-7c92-441b-b37c-f10f4dbb9807 # Head Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6f216f00-4205-4847-aad9-c9e7cc558911
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e5046308-9bee-472e-bb11-75bee242633b # Header Logo
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 37e5fc03-f1f6-46d2-9411-0af4486024a6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1b7f48e5-8cf0-45a8-8df0-6d5fbdbee524 # Favicon
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a5660e69-e5d4-425c-84f8-528a4e6d7eda
+            userCondition: null
+            warning: null
+            width: 100
+        name: Logo
+        uid: eae35e96-2e50-4ae6-b39e-9def04db039f
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
             fieldUid: 1ebc43e6-b56e-41c6-937c-7eae55082731 # Header Navigation Item 01
             instructions: null
             label: null
@@ -124,6 +166,12 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+        name: Header
+        uid: de966ad2-680a-4108-a247-d85d04666afa
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
           -
             elementCondition: null
             fieldUid: 8b75e1f7-014a-4d5a-a67f-cf65a40ad934 # Header Button 01
@@ -148,8 +196,8 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: Header
-        uid: de966ad2-680a-4108-a247-d85d04666afa
+        name: Buttons
+        uid: 91323afb-31af-4a91-8948-0d26f308ca6e
         userCondition: null
 handle: header
 name: Header

@@ -10,8 +10,15 @@
 <div id="content">
         <div class="homeSLiderContainer-cent">
             <div class="homeSLider-cent">
-                <div class="leftContainer-cent">
-                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                <div class="leftContainer-cent"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                >
                     <div class="topContainerUpper-cent" style="width: 281px;">
                         <p class="topContainerUpperTitle-cent" style="color: #fff">
                             {{entry.partnerherotitle}}
@@ -23,6 +30,20 @@
                         </div>
                     </div>
                 </div>
+
+                {# <div class="leftContainer-cent">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainerUpper-cent" style="width: 281px;">
+                        <p class="topContainerUpperTitle-cent" style="color: #fff">
+                            {{entry.partnerherotitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-cent">
+                        <div class="topContainerTitle-cent" style="color: #fff">
+                            {{entry.partnerheroinfo}}
+                        </div>
+                    </div>
+                </div> #}
 
                 {# mobile #}
 
@@ -142,7 +163,7 @@
                         position: "right",
                         herf: "",
                         casing: "",
-                        buttonWidth : "240px"
+                        buttonWidth : ""
                     }
                 %}
                 <div class="boxContainer">

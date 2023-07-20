@@ -2,14 +2,20 @@
 
 {% set homeBoxImage01 = entry.homeBoxImage01.one() %}
 {% set homeBoxImage02 = entry.homeBoxImage02.one() %}
-{% set homeBoxImage03 = entry.homeBoxImage03.one() %}
 
 {% block content %}
     <div id="content">
         <div class="homeSLiderContainer">
             <div class="homeSLider">
-                <div class="leftContainer">
-                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                <div class="leftContainer" 
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                >
                     <div class="topContainer" data-aos="fade-right" data-aos-duration="2000">
                         <div class="topContainerTitle">
                             {{entry.homeSliderInfo}}
@@ -34,6 +40,33 @@
                         </div>
                     </div>
                 </div>
+
+                {# <div class="leftContainer">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainer" data-aos="fade-right" data-aos-duration="2000">
+                        <div class="topContainerTitle">
+                            {{entry.homeSliderInfo}}
+                        </div>
+                        <div class="topContainerButton">
+                        {% set primaryButtonDestination = entry.primaryButtonDestination.one() %}
+                            <a 
+                                href="{{ primaryButtonDestination.url }}" 
+                            >
+                                {%
+                                    include "components/_primaryButton.twig" with {
+                                        name: entry.homeSliderPrimaryButton,
+                                        buttonWidth: ""
+                                    }
+                                %}
+                            </a>
+                                {%
+                                    include "components/_transfromButton.twig" with {
+                                        name: entry.homeSliderSecondarybutton
+                                    }
+                                %}
+                        </div>
+                    </div>
+                </div> #}
 
                 {# mobile #}
 
@@ -160,8 +193,9 @@
             </div>
         </div>
 
-        <div class="boxLayout">
-            {# box05 #}
+        {# box05 #}
+        {# boxImage03 #}
+        {# <div class="boxLayout">
            {%
                 include "components/_boxComments.twig" with {
                     background: "#fff",
@@ -170,10 +204,15 @@
                     commentsOwner: entry.homeBox05Name,
                 }
             %}
-            {# boxImage03 #}
             <div class="boxContainer">
                 <img src="{{homeBoxImage03.url}}" alt="Impact" class="image">
             </div>
+        </div> #}
+
+        <div>
+            {%
+                include "components/_homeCommentsSlider.twig"
+            %}
         </div>
 
         <div>

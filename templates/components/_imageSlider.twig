@@ -8,12 +8,14 @@
     <a class="imageNext" onclick="plusSlides(1)">&#10095;</a>
   </div>
 
-  {% for heroSlider in entry.heroImageSlider.all() %}
-      {% set heroImage = heroSlider.imagesslider.one() %}
-      <div class="imageSlides">
-        <img src="{{heroImage.url}}" alt="{{heroImage.url}}" class="imageImage">
-      </div>
-  {% endfor %}
+  <div>
+    {% for heroSlider in entry.heroImageSlider.all() %}
+        {% set heroImage = heroSlider.imagesslider.one() %}
+        <div class="imageSlides">
+          <img src="{{heroImage.url}}" alt="{{heroImage.url}}" class="imageImage">
+        </div>
+    {% endfor %}
+  </div>
 </div>
 
 <script>

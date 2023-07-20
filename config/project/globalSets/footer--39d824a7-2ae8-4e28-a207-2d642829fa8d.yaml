@@ -6,6 +6,24 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
+            fieldUid: 25b58eba-72ff-4559-97f6-adc1f53c4693 # Footer Logo
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1c535d1f-28b6-4e90-b379-f6b7c9ce48c9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Logo
+        uid: eeecfbc5-ccf4-40e6-90b9-251f01229222
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
             fieldUid: fcd5380c-a280-4c8e-92ba-2a7644678c73 # Footer NavLink
             instructions: null
             label: null
@@ -16,54 +34,12 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-          -
-            elementCondition: null
-            fieldUid: 42844172-897a-442c-a506-f05e0f39f518
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: f7af6bcd-32a3-4b52-98e4-47913feb6f47
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 8c28acb0-81a6-42d3-811a-f970cf74110b
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 6d963c20-3463-416d-9ef4-9eef84eb4b36
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 45f5595f-0d81-45b1-9b7c-ee50caa1e761
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: a508338a-d7e1-4ccb-ad00-c2e99bbcc467
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: f9d78f2c-2efc-48b3-a092-51a36f873dba
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: b5fdca22-4603-496c-8c26-2fe56b8294bf
-            userCondition: null
-            warning: null
-            width: 100
+        name: 'Nav link'
+        uid: 072c6806-9703-4ca9-95de-be8f45d5baee
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
           -
             elementCondition: null
             fieldUid: 68e9faa2-3c03-4572-b40b-52f8494198ee # Footer Copyright Text

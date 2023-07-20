@@ -139,7 +139,14 @@
 @media screen and (max-width: 900px) {
     .hireTableBoxMobileInfo {
         width: 100%;
+        font-size: 16px;
     }
+    .hireTableBoxMobileInfo2 {
+      font-size: 16px;
+  }
+    .hireTableBoxMobileTitle {
+      font-size: 38.4px;
+  }
 }
 @media screen and (max-width: 767px) {
     

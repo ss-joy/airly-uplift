@@ -1,19 +1,15 @@
 {% block stylesheets %}
-    <link rel="stylesheet" href="{{siteUrl}}/style/hireSlider.css" type="text/css">
+    <link rel="stylesheet" href="{{siteUrl}}style/hireSlider.css" type="text/css">
 {% endblock %}
 
 <div class="hireSliderContainer">
 
     <div class="wrapper">
         <div class="carousel">
-            <img src="{{siteUrl}}assets/logo/HireBallard.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/HireCatholic.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/HireKing.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/Hireseattle.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/HireBallard.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/HireCatholic.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/HireKing.svg" alt="img" draggable="false">
-            <img src="{{siteUrl}}assets/logo/Hireseattle.svg" alt="img" draggable="false">
+            {% for brand in entry.hireBrands.all() %}
+                {% set brandPhoto = brand.brandPhoto.one() %}
+                <img src="{{brandPhoto.url}}" alt="img" draggable="false">
+            {% endfor %}
         </div>
     </div>
     <div class="hireSliderBox">

@@ -237,6 +237,24 @@ fieldLayouts:
         name: Boxes
         uid: 7d2ddc98-fd63-4160-8b73-00fb36394994
         userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 306351ab-7b1d-43d4-8c69-6c1160fdd986 # Hire Brands
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 68be3d8e-24a5-4a14-b0f5-d5b83eef3c95
+            userCondition: null
+            warning: null
+            width: 100
+        name: Slider
+        uid: fb1c17fa-31c5-4fb8-8bd1-0cd202360025
+        userCondition: null
 handle: hire
 hasTitleField: false
 name: Hire

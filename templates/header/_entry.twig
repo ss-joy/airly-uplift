@@ -1,12 +1,16 @@
 {% block stylesheets %}
     <link rel="stylesheet" href="{{siteUrl}}style/header.css" type="text/css">
+    <link rel="stylesheet" href="{{siteUrl}}style/primaryButton.css" type="text/css">
 {% endblock %}
+
+{% set headerLogo = header.headerLogo.one() %}
 
 <header>
     <div class="header-left" data-aos="fade-right" data-aos-once="true">
         <div class="header-logo">
             <a href="{{siteUrl}}">
-                <img src="{{siteUrl}}/assets/logo/Uplift-logo.svg" alt="">
+                {# <img src="{{siteUrl}}/assets/logo/Uplift-logo.svg" alt=""> #}
+                <img src="{{headerLogo.url}}" alt="Impact">
             </a>
         </div>
         <nav class="nav-bar">
@@ -57,13 +61,30 @@
                         }
                     %}
                 </a>
-                <a href="" style="background: #fff; padding-top: 10px">
-                    {%
+                <a class="boxButtonDonate donateModal" 
+                    style="
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        padding: 12px 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    ">
+                    {# {%
                         include "components/_primaryButton.twig" with {
                             name: header.headerButtons02,
                             buttonWidth: ""
                         }
-                    %}
+                    %} #}
+                    Donate
                 </a>
             </div>
         </nav>
@@ -77,13 +98,29 @@
                     }
                 %}
             </a>
-            <a style="background: #fff">
-                {%
+            <a class="boxButtonDonate donateModal"
+                style="
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    "
+                >
+                {# {%
                     include "components/_primaryButton.twig" with {
                         name: header.headerButtons02,
                         buttonWidth: ""
                     }
-                %}
+                %} #}
+                Donate
             </a>
         </div>
         <div class="hamburger">

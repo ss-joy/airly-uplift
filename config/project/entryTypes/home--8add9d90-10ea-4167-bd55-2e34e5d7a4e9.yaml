@@ -248,7 +248,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: ad623dac-34a0-4772-be2c-522232b2311c # Home Box Image 03
+            fieldUid: ad623dac-34a0-4772-be2c-522232b2311c
             instructions: null
             label: null
             required: false
@@ -296,7 +296,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 57c28dea-9aed-47fa-ab5b-c1131a881323 # Home Box 05 Info 
+            fieldUid: 57c28dea-9aed-47fa-ab5b-c1131a881323
             instructions: null
             label: null
             required: false
@@ -308,7 +308,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 0efc95ff-3420-43a0-bbdf-6e8446ab3cd7 # Home box 05 Name
+            fieldUid: 0efc95ff-3420-43a0-bbdf-6e8446ab3cd7
             instructions: null
             label: null
             required: false
@@ -386,6 +386,24 @@ fieldLayouts:
             width: 100
         name: 'Rectangle Boxes'
         uid: 506dc79c-a098-46e4-927a-ffde62abf352
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: b89189e0-9de4-463a-8ed2-df91b55a4ee1 # Home Comments Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 28357c5a-ee83-45bd-a276-88e0e1afa3a8
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Comments Slider'
+        uid: fa7fc136-5c7b-4070-abda-a4eed743eb35
         userCondition: null
 handle: home
 hasTitleField: false

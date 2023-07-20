@@ -1,0 +1,60 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/homeCommentsSlider.css" type="text/css">
+{% endblock %}
+
+<div class="homeCommentsContainer">
+  <div class="homeCommentsBox">
+    <a class="homeCommentsPrev" onclick="homeCommentsPlusSlides(-1)">&#10094;</a>
+    <a class="homeCommentsNext" onclick="homeCommentsPlusSlides(1)">&#10095;</a>
+  </div>
+
+  <div>
+    {% for homeCommentsSlider in entry.homeCommentsSlider.all() %}
+        {% set commentssliderphoto = homeCommentsSlider.commentssliderphoto.one() %}
+        <div class="homeCommentsImageSlides">
+          <div class="homeCommentsboxLayout">
+              {# box05 #}
+              {%
+                  include "components/_boxComments.twig" with {
+                      background: "#fff",
+                      infoColor: "#000",
+                      comments: homeCommentsSlider.commentsslidertext,
+                      commentsOwner: homeCommentsSlider.commentssliderref,
+                  }
+              %}
+              {# boxImage03 #}
+              <div class="boxContainer">
+                  <img src="{{commentssliderphoto.url}}" alt="Impact" class="image">
+              </div>
+              
+          </div>
+        </div>
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+  let slideIndexComments = 1;
+  (slideIndexComments);
+
+  // Next/previous controls
+  function homeCommentsPlusSlides(n) {
+    showSlidesComments(slideIndexComments += n);
+  }
+
+  // Thumbnail image controls
+  function currentSlide(n) {
+    showSlidesComments(slideIndexComments = n);
+  }
+
+  function showSlidesComments(n) {
+    let i;
+    let homeCommentsSlides = document.getElementsByClassName("homeCommentsImageSlides");
+    if (n > homeCommentsSlides.length) {slideIndexComments = 1}
+    if (n < 1) {slideIndexComments = homeCommentsSlides.length}
+    for (i = 0; i < homeCommentsSlides.length; i++) {
+      homeCommentsSlides[i].style.display = "none";
+    }
+    homeCommentsSlides[slideIndexComments-1].style.display = "block";
+  }
+</script>

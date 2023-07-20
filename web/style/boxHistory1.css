@@ -29,7 +29,7 @@
     width: 100%;
     padding-left: 80px;
     padding-right: 80px;
-    padding-top: 40px;
+    padding-top: 30px;
     padding-bottom: 40px;
     display: flex;
     flex-direction: column;
@@ -113,6 +113,8 @@
     .boxHistory1PaddingLeft{
         padding-left: 20px;
         padding-right: 20px;
+        padding-top: 10px;
+        padding-bottom: 30px;
     }
     .boxHistory1PaddingRight{
         padding-right: 20px;
@@ -133,9 +135,8 @@
         font-size: 24px;
         font-style: normal;
         font-weight: 700;
-        line-height: 32px;
+        line-height: 32px; /* 133.333% */
 
-        letter-spacing: 1.96895px;
         word-wrap: break-word;
     }
     .boxHistory1Buttons{

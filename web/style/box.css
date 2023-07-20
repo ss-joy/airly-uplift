@@ -91,6 +91,7 @@
 .image{
     width: 100%;
     height: 100%;
+    object-fit: cover;
 }
 .boxTitle {
     font-family: var( --font-family-roboto);
@@ -143,6 +144,17 @@
     text-align: end;
 }
 
+@media screen and (min-width: 1700px) {
+
+    .image{
+        width: 100%;
+        height: 100%;
+    
+        max-height: 880px; 
+        object-fit: cover;
+    }
+}
+
 @media screen and (min-width: 1440px) {
     .boxPaddingLeft{
         padding-left: 80px;
@@ -164,6 +176,8 @@
     .boxPaddingLeft{
         padding-left: 20px;
         padding-right: 20px;
+        padding-top: 0px;
+        padding-bottom: 30px;
     }
     .boxPaddingRight{
         padding-right: 20px;
@@ -187,8 +201,10 @@
         padding-bottom: 20px;
     }
     .boxPaddingrightHero{
-        padding-left: 20px;
-        padding-right: 20px;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 5px;
+        padding-bottom: 30px;
     }
     .boxLayout {
         flex-direction: column;
@@ -201,14 +217,25 @@
     }
     .boxTitle {
         font-family: var( --font-family-roboto);
+        font-size: 38.4px;
         font-style: normal;
         font-weight: 700;
-        font-size: 38.4px;
-        line-height: 55px;
-
-        letter-spacing: 1.96895px;
+        line-height: 144.444%; /* 55.467px */
+        letter-spacing: 2px;
         text-transform: uppercase;
         word-wrap: break-word;
+
+        margin-block-end: 0.2em;
+    }
+    .boxInfo {
+        font-family: var( --font-family-roboto);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+    }
+    .boxInfo p{
+        margin-block-start: 0em;
     }
     .boxTitleLow {
         font-family: var( --font-family-roboto);

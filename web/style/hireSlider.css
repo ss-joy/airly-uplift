@@ -32,7 +32,7 @@
 
     width: auto;
     padding: 40px;
-    margin-bottom: 40px;
+    margin-bottom: 80px;
   }
   .carousel img:first-child{
     margin-left: 0px;
@@ -44,34 +44,42 @@
     position: absolute;
     justify-content: center;
     z-index: 99;
-    margin-top: -55px;
+    margin-top: -91px;
 }
 .hireSliderBox a:hover{
    text-decoration: none;
 }
-.prev{
-    cursor: pointer;
-    width: auto;
-    padding: 16px;
-    color: white;
-    background: #F15927;
-    font-weight: bold;
-    font-size: 18px;
-    transition: 0.6s ease;
-    border-radius: 0 3px 3px 0;
-    user-select: none;
+.hireSliderBox .prev{
+  background: #F15927;
+
+  cursor: pointer;
+  width: auto;
+  padding: 28px 38px;
+  color: white;
+
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+  transition: 0.6s ease;
+  user-select: none;
 }
-.next {
-    cursor: pointer;
-    width: auto;
-    padding: 16px;
-    color: white;
-    background: #FFA74D;
-    font-weight: bold;
-    font-size: 18px;
-    transition: 0.6s ease;
-    border-radius: 0 3px 3px 0;
-    user-select: none;
+.hireSliderBox .next {
+  background: #FFA74D;
+
+  cursor: pointer;
+  width: auto;
+  padding: 28px 38px;
+  color: white;
+
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+  transition: 0.6s ease;
+  user-select: none;
 }
 
 .videoImage{
@@ -90,4 +98,15 @@
     .hireSliderBox{
       width: 100%;
   }
+  .hireSliderBox .prev{
+    padding: 25px 26px;
+    font-size: 20px; 
+  }
+  .hireSliderBox .next {
+    padding: 25px 26px;
+    font-size: 20px;
+  }
+  .hireSliderBox{
+    margin-top: -77.6px;
+}
   }

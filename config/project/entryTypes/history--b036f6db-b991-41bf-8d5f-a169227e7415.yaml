@@ -5,6 +5,54 @@ fieldLayouts:
         elementCondition: null
         elements:
           -
+            elementCondition: null
+            fieldUid: 9d49baae-3461-4746-8728-cdddd4c35363 # History Box Image 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 466b3fb3-6421-4fb0-91d1-897ae6b51479
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9633efa6-7728-4061-b2c9-2a72c9938e7e # History Box 01 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c6271a5d-d375-42fb-a841-daa36895d931
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 648249e0-ce41-4cf4-a801-740d94150b2a # History Box 01 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c0098829-bf2d-43ea-a5ed-390fcfc95bc5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f1062769-23d3-49db-b696-eed61c371d8b # History Box 01 Button Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 76872428-1eb2-49bb-ba99-9f25ad8ecdf6
+            userCondition: null
+            warning: null
+            width: 100
+          -
             autocapitalize: true
             autocomplete: false
             autocorrect: true
@@ -30,7 +78,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: Content
+        name: Hero
         uid: a3c02119-6e89-45de-8fd2-f2aad883f9ac
         userCondition: null
       -
@@ -78,42 +126,6 @@ fieldLayouts:
       -
         elementCondition: null
         elements:
-          -
-            elementCondition: null
-            fieldUid: 9633efa6-7728-4061-b2c9-2a72c9938e7e # History Box 01 Info
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: c6271a5d-d375-42fb-a841-daa36895d931
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 648249e0-ce41-4cf4-a801-740d94150b2a # History Box 01 Button
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: c0098829-bf2d-43ea-a5ed-390fcfc95bc5
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 9d49baae-3461-4746-8728-cdddd4c35363 # History Box Image 01
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 466b3fb3-6421-4fb0-91d1-897ae6b51479
-            userCondition: null
-            warning: null
-            width: 100
           -
             elementCondition: null
             fieldUid: 6013367d-c48a-47f7-bfd4-0051c64da8a4 # History Box 02 Title
@@ -305,8 +317,8 @@ fieldLayouts:
         userCondition: null
 handle: history
 hasTitleField: false
-name: History
-section: 17a0c17b-9e31-43f3-a355-f69c4bc4af3e # History
+name: 'About us'
+section: 17a0c17b-9e31-43f3-a355-f69c4bc4af3e # About us
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

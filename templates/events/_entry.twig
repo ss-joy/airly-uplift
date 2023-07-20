@@ -7,8 +7,15 @@
         <div class="homeSLiderContainer-events">
             <div class="homeSLider-events">
 
-                <div class="leftContainer-events">
-                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                >
                     <div class="topContainerUpper-events">
                         <p class="topContainerUpperTitle-events" style="color: #fff">
                             {{entry.eventsTitle}}
@@ -26,6 +33,26 @@
                         %}
                     </div>
                 </div>
+
+                {# <div class="leftContainer-events">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainerUpper-events">
+                        <p class="topContainerUpperTitle-events" style="color: #fff">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-events">
+                        <div class="topContainerTitle-events" style="color: #fff">
+                            {{entry.eventsInfo}}
+                        </div>
+                        {%
+                            include "components/_primaryButton.twig" with {
+                                name: entry.eventsButton,
+                                buttonWidth: ""
+                            }
+                        %}
+                    </div>
+                </div> #}
 
                 {# mobile #}
 

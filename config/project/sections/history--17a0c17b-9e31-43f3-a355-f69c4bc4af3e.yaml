@@ -1,7 +1,7 @@
 defaultPlacement: end
 enableVersioning: true
 handle: history
-name: History
+name: 'About us'
 propagationMethod: all
 siteSettings:
   ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift

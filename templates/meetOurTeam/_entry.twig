@@ -32,7 +32,7 @@
                     </p>
                 </div>
 
-                <div class="leadership-team">
+                <div class="leadership-team" id="leadership-team-leader">
                     {% for member in entry.leadershipMembers.all() %}
                         {% set leadershipPhoto = member.leadershipPhoto.one() %}
                         <div class="responsive-team">
@@ -107,9 +107,8 @@
                     {% endfor %}
                 </div>
             </div>
-
         </div>
-
+        <div id="carrer-opp">
             {%
                 include "components/_rectangleBox.twig" with {
                     background: "#124F29",
@@ -124,6 +123,7 @@
                     herf2: entry.teamRecButton2Link
                 }
             %}
+        </div>
 
 
             {%

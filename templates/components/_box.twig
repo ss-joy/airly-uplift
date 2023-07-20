@@ -19,6 +19,8 @@
                 <h1 class="boxTitleSmall" style="color: {{titleColor}}">{{titleSmall}}</h1>
             {% elseif casing == "low" %}
                 <h1 class="boxTitleLow" style="color: {{titleColor}}">{{title}}</h1>
+            {% elseif title == "" %}
+                <h1 style="margin-bottom: 0px;">{{title}}</h1>
             {% else %}
                 <h1 class="boxTitle" style="color: {{titleColor}}">{{title}}</h1>
             {% endif %}
