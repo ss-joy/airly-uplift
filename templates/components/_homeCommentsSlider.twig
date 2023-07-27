@@ -9,7 +9,7 @@
   </div>
 
   <div>
-    {% for homeCommentsSlider in entry.homeCommentsSlider.all() %}
+    {% for homeCommentsSlider in commenstSlider.homeCommentsSlider.all() %}
         {% set commentssliderphoto = homeCommentsSlider.commentssliderphoto.one() %}
         <div class="homeCommentsImageSlides">
           <div class="homeCommentsboxLayout">
@@ -18,6 +18,7 @@
                   include "components/_boxComments.twig" with {
                       background: "#fff",
                       infoColor: "#000",
+                      title: title,
                       comments: homeCommentsSlider.commentsslidertext,
                       commentsOwner: homeCommentsSlider.commentssliderref,
                   }

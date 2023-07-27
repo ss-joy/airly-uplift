@@ -11,10 +11,23 @@
         <div class="boxHistory1Padding" data-aos="fade-up" data-aos-duration="2000">
     {% endif %}
         <div>
-            <h1 class="boxHistory1Title" style="color: {{titleColor}}">{{title}}</h1>
+            {% if button1 != "" %}
+                <h1 class="boxHistory1Title" style="color: {{titleColor}}">{{title}}</h1>
+            {% else %}
+                <h1 class="boxHistory1Title" style="color: {{titleColor}}; font-size: 34px;">{{title}}</h1>
+            {% endif %}
+            {% if info2 != "" %}
+                <div class="boxHistory1Info" style="color: {{infoColor}}">
+                    {{info2}}
+                </div>
+            {% endif %}
             {% for checkList in entry.historyBox02List.all() %}
                 <div class="boxHistory1List">
-                    <img src="{{siteUrl}}assets/logo/check-circle.svg" alt="" class="check-circle">
+                    {% if button1 != "" %}
+                        <img src="{{siteUrl}}assets/logo/check-circle.svg" alt="" class="check-circle">
+                    {% else %}
+                        <img src="{{siteUrl}}assets/logo/check-circle-white.svg" alt="" class="check-circle">
+                    {% endif %}
                     <p class="boxHistory1Info2" style="color: {{infoColor}}">
                         {{checkList.checkitem}}
                     </p>
@@ -24,23 +37,25 @@
                 {{info}}
             </div>
         </div>
-        <div class="boxHistory1Buttons">
-            <a href="{{button1Des}}">
-                {%
-                    include "components/_primaryButton.twig" with {
-                        name: button1,
-                        buttonWidth: ""
-                    }
-                %}
-            </a>
-            <a href="{{button2Des}}">
-                {%
-                    include "components/_primaryButton.twig" with {
-                        name: button2,
-                        buttonWidth: ""
-                    }
-                %}
-            </a>
-        </div>
+        {% if button1 != "" %}
+            <div class="boxHistory1Buttons">
+                <a href="{{button1Des}}">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button1,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+                <a href="{{button2Des}}">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button2,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+            </div>
+        {% endif %}
     </div>
 </div>

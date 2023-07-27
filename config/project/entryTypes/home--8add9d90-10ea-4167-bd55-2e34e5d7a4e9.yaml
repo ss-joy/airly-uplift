@@ -86,18 +86,6 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 80f304eb-6fe3-4920-b98c-65a0e4cb1323 # Secondary Button Destination
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 8da20a14-701d-40b8-a910-cc3245ef02c0
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
             fieldUid: 3e0e0007-fdf4-4229-a9ef-a714a57a0e5e # Hero Image Slider
             instructions: null
             label: null
@@ -248,18 +236,6 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: ad623dac-34a0-4772-be2c-522232b2311c
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: e6df3987-eb31-4b2f-91e8-4a5bcd1f48ec
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
             fieldUid: 357cbb68-4456-49ce-8cfe-33e1b4360a31 # Home Box 04 Tite
             instructions: null
             label: null
@@ -291,30 +267,6 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 14966202-37af-4ab7-a91b-d7b4b620c306
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 57c28dea-9aed-47fa-ab5b-c1131a881323
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 4341096d-48e5-4ad8-acd1-3dcdfbfe2dd4
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 0efc95ff-3420-43a0-bbdf-6e8446ab3cd7
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 5052ca7d-2d3e-403b-911c-8972b2f9f690
             userCondition: null
             warning: null
             width: 100
@@ -386,24 +338,6 @@ fieldLayouts:
             width: 100
         name: 'Rectangle Boxes'
         uid: 506dc79c-a098-46e4-927a-ffde62abf352
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
-            fieldUid: b89189e0-9de4-463a-8ed2-df91b55a4ee1 # Home Comments Slider
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 28357c5a-ee83-45bd-a276-88e0e1afa3a8
-            userCondition: null
-            warning: null
-            width: 100
-        name: 'Comments Slider'
-        uid: fa7fc136-5c7b-4070-abda-a4eed743eb35
         userCondition: null
 handle: home
 hasTitleField: false

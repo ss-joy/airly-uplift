@@ -21,6 +21,8 @@
         <link rel="stylesheet" href="{{siteUrl}}style/events.css" type="text/css">
         <link rel="stylesheet" href="{{siteUrl}}style/team.css" type="text/css">
         <link rel="stylesheet" href="{{siteUrl}}style/blog.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/contact.css" type="text/css">
+        <link rel="stylesheet" href="{{siteUrl}}style/seekers.css" type="text/css">
 
         <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -63,10 +65,85 @@
             let meethash = window.location.hash;
             if( $(meethash).length ) {
                 $('html, body').animate({
-                    scrollTop: $(meethash).offset().top - 300
-                }, 900, '');
+                    scrollTop: $(meethash).offset().top - 80
+                }, 1000, '');
             }
         }
+    </script>
+    {# <script>
+        const learnMore = document.querySelector(".learn-more");
+
+        document.querySelector(".learn-more-scroll").addEventListener("click", () => {
+            learnMore.scrollIntoView({ behavior: "smooth" });
+        });
+    </script> #}
+
+    <script>
+        $(function() {
+        $('.careerSmoothScroll').click(function() {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+            var target = $(this.hash);
+            target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+            if (target.length) {
+                $('html,body').animate({
+                scrollTop: target.offset().top - 100
+                }, 1000); // The number here represents the speed of the scroll in milliseconds
+                return false;
+            }
+            }
+        });
+        });
+    </script>
+
+    <script>
+        $(function() {
+        $('.learnMoreSmoothScroll').click(function() {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+            var target = $(this.hash);
+            target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+            if (target.length) {
+                $('html,body').animate({
+                scrollTop: target.offset().top - 80
+                }, 1000); // The number here represents the speed of the scroll in milliseconds
+                return false;
+            }
+            }
+        });
+        });
+    </script>
+
+    <script>
+        $(function() {
+        $('.EandPSmoothScroll').click(function() {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+            var target = $(this.hash);
+            target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+            if (target.length) {
+                $('html,body').animate({
+                scrollTop: target.offset().top - 230
+                }, 1000); // The number here represents the speed of the scroll in milliseconds
+                return false;
+            }
+            }
+        });
+        });
+    </script>
+
+    <script>
+        $(function() {
+        $('.PartnesSmoothScroll').click(function() {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+            var target = $(this.hash);
+            target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+            if (target.length) {
+                $('html,body').animate({
+                scrollTop: target.offset().top - 70
+                }, 1000); // The number here represents the speed of the scroll in milliseconds
+                return false;
+            }
+            }
+        });
+        });
     </script>
 </body>
 </html>

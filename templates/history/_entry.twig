@@ -23,11 +23,15 @@
                     infoColor: "#fff",
                     title: "",
                     info: entry.historyBox01Info,
+                    info2: "",
                     button: entry.historyBox01Button,
                     position: "rightHero",
-                    herf: entry.historyBox01ButtonLink,
+                    herf: common.impactReportUrl,
+                    hash: "",
+                    makeGift: "",
+                    target: "blank",
                     casing: "",
-                    buttonWidth : ""
+                    buttonWidth: ""
                 }
             %}
         </div>
@@ -44,6 +48,7 @@
                         infoColor: "#000",
                         title: entry.historyBox02Title,
                         info: entry.historyBox02Info,
+                        info2: "",
                         button1: entry.historyBox02Button01,
                         button2: entry.historyBox02Button02,
                         button1Des: box02Button01Destination.url,
@@ -75,13 +80,15 @@
                     button: "",
                     position: "right",
                     herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
                     casing: "",
                     buttonWidth : ""
                 }
             %}
         </div>
 
-        <div>
             {# boxImage04 #}
            {%
                 include "components/_boxSingleImage.twig" with {
@@ -92,7 +99,6 @@
                     img: historyBoxImage04.url
                 }
             %}
-        </div>
 
         <div>
             {%

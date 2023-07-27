@@ -1,6 +1,10 @@
+/* html{
+    scroll-behavior: smooth;
+} */
 .homeSLiderContainer{
     background: #fff;
     width: 100%;
+    scroll-behavior: smooth;
 }
 .homeSLider {
     display: flex;
@@ -115,8 +119,7 @@
     .topContainerButton-mobile{
         display: flex;
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
+        
         gap: 1rem;
         padding-right: 0px;
     }

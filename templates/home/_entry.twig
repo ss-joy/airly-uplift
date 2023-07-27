@@ -32,41 +32,18 @@
                                     }
                                 %}
                             </a>
+                            <a 
+                                href="{{ common.impactReportUrl }}" target="_blank"
+                            >
                                 {%
                                     include "components/_transfromButton.twig" with {
                                         name: entry.homeSliderSecondarybutton
-                                    }
-                                %}
-                        </div>
-                    </div>
-                </div>
-
-                {# <div class="leftContainer">
-                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
-                    <div class="topContainer" data-aos="fade-right" data-aos-duration="2000">
-                        <div class="topContainerTitle">
-                            {{entry.homeSliderInfo}}
-                        </div>
-                        <div class="topContainerButton">
-                        {% set primaryButtonDestination = entry.primaryButtonDestination.one() %}
-                            <a 
-                                href="{{ primaryButtonDestination.url }}" 
-                            >
-                                {%
-                                    include "components/_primaryButton.twig" with {
-                                        name: entry.homeSliderPrimaryButton,
-                                        buttonWidth: ""
                                     }
                                 %}
                             </a>
-                                {%
-                                    include "components/_transfromButton.twig" with {
-                                        name: entry.homeSliderSecondarybutton
-                                    }
-                                %}
                         </div>
                     </div>
-                </div> #}
+                </div>
 
                 {# mobile #}
 
@@ -76,17 +53,21 @@
                             {{entry.homeSliderInfo}}
                         </div>
                         <div class="topContainerButton-mobile">
-                            {%
-                                include "components/_primaryButton.twig" with {
-                                    name: entry.homeSliderPrimaryButton,
-                                    buttonWidth: ""
-                                }
-                            %}
-                            {%
-                                include "components/_transfromButton.twig" with {
-                                    name: entry.homeSliderSecondarybutton
-                                }
-                            %}
+                            <a href={{primaryButtonDestination.url}}>
+                                {%
+                                    include "components/_primaryButton.twig" with {
+                                        name: entry.homeSliderPrimaryButton,
+                                        buttonWidth: ""
+                                    }
+                                %}
+                            </a>
+                            <a href={{common.impactReportUrl}} target="_blank">
+                                {%
+                                    include "components/_transfromButton.twig" with {
+                                        name: entry.homeSliderSecondarybutton
+                                    }
+                                %}
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -113,6 +94,10 @@
                     button: entry.homeBox01Button,
                     position: "middle",
                     herf: "",
+                    makeGift: "learnMoreSmoothScroll",
+                    hash: "#learn-more",
+                    makeGift: "",
+                    target: "",
                     casing: "",
                     buttonWidth : ""
                 }
@@ -129,6 +114,9 @@
                     button: entry.homeBox02Button,
                     position: "middle",
                     herf: "",
+                    hash: "#learn-more",
+                    makeGift: "",
+                    target: "",
                     casing: "",
                     buttonWidth : ""
                 }
@@ -147,7 +135,10 @@
                         info: entry.homeBox03Info,
                         button: entry.homeBox03Button,
                         position: "left",
-                        herf: "",
+                        herf: common.impactReportUrl,
+                        hash: "",
+                        makeGift: "",
+                        target: "blank",
                         casing: "",
                         buttonWidth : ""
                     }
@@ -182,6 +173,9 @@
                         button: entry.homeBox04Button,
                         position: "right",
                         herf: "",
+                        hash: "#learn-more",
+                        makeGift: "",
+                        target: "",
                         casing: "",
                         buttonWidth : "240px"
                     }
@@ -211,11 +205,13 @@
 
         <div>
             {%
-                include "components/_homeCommentsSlider.twig"
+                include "components/_homeCommentsSlider.twig" with {
+                    title: ""
+                }
             %}
         </div>
 
-        <div>
+        <div id="learn-more">
             {%
                 include "components/_rectangleBox.twig" with {
                     background: "#00AAE7",
@@ -225,7 +221,7 @@
                     info: entry.homeRectangleBox02Info,
                     button: entry.homeRectangleBox02Button,
                     button2: "",
-                    herf: entry.teamRecButtonLink,
+                    herf: common.empowermentLink,
                     herf2 : ""
                 }
             %}

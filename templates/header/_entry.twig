@@ -17,17 +17,16 @@
             <div>
                 <ul>
                     <li>
-                        <a href="" class="singleNav">{{header.headerNavigationItem01}}</a>
+                        <a href="{{siteUrl}}job-seeker" class="singleNav">{{header.headerNavigationItem01}}</a>
                     </li>
 
                     <div class="dropdown">
-                            <button class="dropbtn" id="aboutButton">
-                                <a href="{{siteUrl}}about_us">  
-                                    {{header.headerNavigationItem02}}
-                                </a>
-                                <i class="fa fa-angle-down"></i>
-                            </button>
-                        
+                        <button class="dropbtn" id="aboutButton">
+                            <a href="{{siteUrl}}about_us">  
+                                {{header.headerNavigationItem02}}
+                            </a>
+                            <i class="fa fa-angle-down"></i>
+                        </button>
                         <div class="dropdown-content">
                             <a href="{{siteUrl}}about_us/centennial">{{header.headerNavigationItem02SubItem01}}</a>
                             {# <a href="{{siteUrl}}about_us/history">{{entry.headerNavigationItem02SubItem02}}</a> #}
@@ -36,14 +35,16 @@
                     </div>
 
                     <div class="dropdown">
-                        <button class="dropbtn">
-                            {{header.headerNavigationItem03}} 
+                        <button class="dropbtn" id="aboutButton">
+                            <a href="{{siteUrl}}partner">  
+                                {{header.headerNavigationItem03}} 
+                            </a>
                             <i class="fa fa-angle-down"></i>
                         </button>
                         <div class="dropdown-content">
-                            <a href="{{siteUrl}}partner">{{header.headerNavigationItem03SubItem01}}</a>
-                            <a href="{{siteUrl}}partner">{{header.headerNavigationItem03SubItem02}}</a>
-                            <a href="{{siteUrl}}partner">{{header.headerNavigationItem03SubItem03}}</a>
+                            <a href="{{siteUrl}}partner#Corporate" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem01}}</a>
+                            <a href="{{siteUrl}}partner#SupportService" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem02}}</a>
+                            <a href="{{siteUrl}}partner#Volunteers" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem03}}</a>
                         </div>
                     </div>
 
@@ -84,7 +85,7 @@
                             buttonWidth: ""
                         }
                     %} #}
-                    Donate
+                    {{header.headerButtons02}}
                 </a>
             </div>
         </nav>
@@ -120,7 +121,7 @@
                         buttonWidth: ""
                     }
                 %} #}
-                Donate
+                {{header.headerButtons02}}
             </a>
         </div>
         <div class="hamburger">

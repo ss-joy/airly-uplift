@@ -84,6 +84,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: 00d0c20a-fdf9-45b7-86d3-8bbbb6885353 # Events Button Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 290abe05-621e-4d0d-a801-4b2d18096874
+            userCondition: null
+            warning: null
+            width: 100
         name: Boxes
         uid: ee601e90-6903-4b1a-a990-acf0330f5335
         userCondition: null

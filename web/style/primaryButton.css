@@ -162,5 +162,9 @@
         letter-spacing: 1.531px;
         text-transform: uppercase;
     }
+
+    .singleImageButtonPadding{
+        width: 100%;
+    }
 }
 

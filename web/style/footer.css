@@ -1,5 +1,5 @@
 footer {
-    height: 307px;
+    height: auto;
     background: #005E2C;
     padding: 20px;
 }
@@ -33,6 +33,10 @@ footer {
 
 .footer-logo{
     width: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .footer-logo img{
     width: 100%;
@@ -48,14 +52,19 @@ footer {
     display: flex;
     flex-direction: row;
 }
-.footer-right{
+/* .footer-right{
     width: 50%
-}
+} */
 .footer-vl {
     margin-left: 20px;
     margin-right: 20px;
     border-left: 1px solid #979797;
   }
+.footer-address{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 .footer-address a{
     font-family: var( --font-family-roboto);
     font-style: normal;
@@ -89,6 +98,18 @@ footer {
 
     text-decoration: none;
 }
+.footer-right p{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    /* or 144% */
+    color: #FFFFFF;
+
+    text-decoration: none;
+    text-align: left;
+}
 .footer-right input{
     font-family: var( --font-family-roboto);
     font-style: normal;
@@ -99,6 +120,8 @@ footer {
     color: #000;
     padding-left: 10px;
     padding-right: 10px;
+
+    border-width: 0px;
 }
 .mobileHr{
     display: none;
@@ -106,7 +129,47 @@ footer {
 .copyrightMobile{
     display: none;
 }
+.footerSubmitButton {
+    width: 40px;
+    height: 42px;
+    background: #FFA74D;
+    cursor: pointer;
+    color: white;
+  
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
 
+    border-width: 0px;
+}
+.footerFromBothContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.footerSubmitButtonContainer p{
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+}
+.errors{
+    color:#FF8201;
+}
+.fieldInput-footer{
+    display: flex;
+    padding: 8px 8px;
+    align-items: center;
+    gap: 2px;
+    align-self: stretch;
+
+    color: #111;
+    font-family: var( --font-family-roboto);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
 
 @media screen and (max-width: 1200px) {
 .topFooter nav ul{
@@ -115,7 +178,7 @@ footer {
         align-items: center;
     }
 }
-@media screen and (max-width: 550px) {
+@media screen and (max-width: 767px) {
     .topFooter nav ul{
         flex-direction: column;
         margin-left: 0%;
@@ -127,11 +190,13 @@ footer {
     }
     .bottomFooter{
         flex-direction: column-reverse;
+        padding-left: 5%;
+        padding-right: 5%;
     }
     .footer-right{
         width: auto;
         display: flex;
-        align-items: center;
+        align-items: flex-end;
         justify-content: center;
         gap: 1em;
     }
@@ -163,6 +228,12 @@ footer {
     .footer-address a{
         text-align: center;
         text-decoration: none;
+    }
+    .footerSubmitButtonContainer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: end;
     }
 
 }

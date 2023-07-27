@@ -68,7 +68,7 @@
 
         {# boxes ........... #}
 
-        <div class="boxLayout">
+        <div class="boxLayout" id="Volunteers">
             {# box01 #}
             {# boxImage01 #}
             <div class="boxContainer">
@@ -85,6 +85,9 @@
                     button: entry.partnerBox01Button,
                     position: "right",
                     herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
                     casing: "",
                     buttonWidth : ""
                 }
@@ -92,7 +95,7 @@
 
         </div>
 
-        <div class="boxLayout">
+        <div class="boxLayout" id="Corporate">
             <div class="box2MobileSwap-partner">
                 {# box02 #}
                 {# boxImage02 #}
@@ -106,6 +109,9 @@
                         button: entry.partnerBox02Button,
                         position: "left",
                         herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
                         casing: "",
                         buttonWidth : ""
                     }
@@ -116,7 +122,7 @@
             </div>
         </div>
 
-        <div class="boxLayout">
+        <div class="boxLayout" id="SupportService">
             {# box03 #}
             {# boxImage03 #}
             <div class="boxContainer">
@@ -132,6 +138,9 @@
                     button: entry.partnerBox03Buttom,
                     position: "right",
                     herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
                     casing: "",
                     buttonWidth : ""
                 }
@@ -139,7 +148,7 @@
         </div>
 
         {# title belt #}
-        <div>
+        <div id="Our-PandE">
             {%
                 include "components/_titleBelt.twig" with {
                     title: entry.partnerTitleBox01,
@@ -161,7 +170,10 @@
                         info: entry.partnerBox04Info,
                         button: entry.partnerBox04Button,
                         position: "right",
-                        herf: "",
+                        herf: siteUrl,
+                        hash: "#learn-more",
+                        makeGift: "",
+                        target: "",
                         casing: "",
                         buttonWidth : ""
                     }

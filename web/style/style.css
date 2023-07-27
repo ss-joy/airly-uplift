@@ -18,7 +18,10 @@ body {
     max-width: 95%;
     margin: auto;
 }
-
+/* ul{
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+} */
 .content {
     padding: 35px;
     padding-left: calc(35px + env(safe-area-inset-left));
