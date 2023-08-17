@@ -1,0 +1,181 @@
+{% extends "index.twig" %}
+
+{% set hireHeroImage = entry.hireHeroImage.one() %}
+{% set hireImageBox01 = entry.hireImageBox01.one() %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-cent">
+            <div class="homeSLider-cent">
+                <div class="leftContainer-hire" 
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                    <div class="topContainerUpper-hire">
+                        <p class="topContainerUpperTitle-hire" style="color: #fff;">
+                            {{entry.hirePageTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-hire">
+                        <p class="topContainerTitle-hire" style="color: #fff">
+                            {{entry.hirePageInfo}}
+                        </p>
+                    </div>
+                </div>
+
+                {# <div class="leftContainer-cent">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainerUpper-hire">
+                        <p class="topContainerUpperTitle-hire" style="color: #fff;">
+                            {{entry.hirePageTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-hire">
+                        <p class="topContainerTitle-hire" style="color: #fff">
+                            {{entry.hirePageInfo}}
+                        </p>
+                    </div>
+                </div> #}
+
+                {# mobile #}
+
+                <div class="leftContainer-centMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                    <div class="topContainerUpper-centMobile">
+                        <p class="topContainerUpperTitle-centMobile" style="color: #fff;">
+                            {{entry.hirePageTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-centMobile" style="padding-top: 20px; padding-bottom: 20px;">
+                        <div class="topContainerTitle-centMobile" style="color: #fff">
+                            {{entry.hirePageInfo}}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rightContainer-hire">
+                    <img src="{{hireHeroImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        {# boxes ........... #}
+
+        <div class="boxLayout">
+            {# box01 #}
+            <div class="boxContainer">
+                <img src="{{hireImageBox01.url}}" alt="Impact" class="image">
+            </div>
+            {%
+                include "components/_box.twig" with {
+                    background: "#22AE49",
+                    titleColor: "#fff",
+                    infoColor: "#fff",
+                    title: entry.hirePageBox01Title,
+                    info: entry.hirePageBox01Info,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+
+            {# box02 #}
+        </div>
+        <div>
+            {%
+                include "components/_hireSlider.twig"
+            %}
+        </div>
+
+         <div class="_hireTableBox">
+            {%
+                include "components/_hireTableBox.twig" with {
+                    background: "#124F29",
+                    titleColor: "#FFF",
+                    title: entry.hirePageTableTitle,
+                    info: entry.hirePageTableInfo,
+                    info2: entry.hirePageTableInfo02
+                }
+            %}
+        </div>
+
+         <div class="_hireTableBoxMobile">
+            {%
+                include "components/_hireTableBoxMobile.twig" with {
+                    background: "#124F29",
+                    titleColor: "#FFF",
+                    title: entry.hirePageTableTitle,
+                    info: entry.hirePageTableInfo,
+                    info2: entry.hirePageTableInfo02
+                }
+            %}
+        </div>
+
+        <div class="boxLayout">
+            {# box03 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#22AE49",
+                    titleColor: "#fff",
+                    infoColor: "#fff",
+                    title: entry.hirePageBox02Title,
+                    info: entry.hirePageBox02Info,
+                    button: "",
+                    position: "middle",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "low",
+                    buttonWidth : ""
+                }
+            %}
+
+            {# box04 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#fff",
+                    titleColor: "#005E2C",
+                    infoColor: "#007D3E",
+                    title: entry.hirePageBox03Title,
+                    info: entry.hirePageBox03Info,
+                    button: entry.hirePageBox03Button,
+                    position: "middle",
+                    herf: entry.hirePageBox03Buttonlink,
+                    hash: "",
+                    makeGift: "",
+                    target: "blank",
+                    casing: "low",
+                    buttonWidth : ""
+                }
+            %}
+        </div>
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

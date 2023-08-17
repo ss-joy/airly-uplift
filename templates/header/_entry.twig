@@ -1,0 +1,140 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/header.css" type="text/css">
+    <link rel="stylesheet" href="{{siteUrl}}style/primaryButton.css" type="text/css">
+{% endblock %}
+
+{% set headerLogo = header.headerLogo.one() %}
+
+<header>
+    <div class="header-left" data-aos="fade-right" data-aos-once="true">
+        <div class="header-logo">
+            <a href="{{siteUrl}}">
+                {# <img src="{{siteUrl}}/assets/logo/Uplift-logo.svg" alt=""> #}
+                <img src="{{headerLogo.url}}" alt="Impact">
+            </a>
+        </div>
+        <nav class="nav-bar">
+            <div>
+                <ul>
+                    <li>
+                        <a href="{{siteUrl}}job-seeker" class="singleNav">{{header.headerNavigationItem01}}</a>
+                    </li>
+
+                    <div class="dropdown">
+                        <button class="dropbtn" id="aboutButton">
+                            <a href="{{siteUrl}}about_us">  
+                                {{header.headerNavigationItem02}}
+                            </a>
+                            <i class="fa fa-angle-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="{{siteUrl}}about_us/centennial">{{header.headerNavigationItem02SubItem01}}</a>
+                            {# <a href="{{siteUrl}}about_us/history">{{entry.headerNavigationItem02SubItem02}}</a> #}
+                            <a href="{{siteUrl}}meetOurTeam">{{header.headerNavigationItem02SubItem03}}</a>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <button class="dropbtn" id="aboutButton">
+                            <a href="{{siteUrl}}partner">  
+                                {{header.headerNavigationItem03}} 
+                            </a>
+                            <i class="fa fa-angle-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="{{siteUrl}}partner#Corporate" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem01}}</a>
+                            <a href="{{siteUrl}}partner#SupportService" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem02}}</a>
+                            <a href="{{siteUrl}}partner#Volunteers" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem03}}</a>
+                        </div>
+                    </div>
+
+                    <li>
+                        <a href="{{siteUrl}}events" class="singleNav">{{header.headerNavigationItem04}}</a>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="login-signup">
+                <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+                    {%
+                        include "components/_greenButton.twig" with {
+                            name: header.headerButton01
+                        }
+                    %}
+                </a>
+                <a class="boxButtonDonate donateModal" 
+                    style="
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        padding: 12px 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    ">
+                    {# {%
+                        include "components/_primaryButton.twig" with {
+                            name: header.headerButtons02,
+                            buttonWidth: ""
+                        }
+                    %} #}
+                    {{header.headerButtons02}}
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div class="header-right" data-aos="fade-left" data-aos-once="true">
+        <div class="login-signup">
+            <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+                {%
+                    include "components/_greenButton.twig" with {
+                        name: header.headerButton01
+                    }
+                %}
+            </a>
+            <a class="boxButtonDonate donateModal"
+                style="
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    "
+                >
+                {# {%
+                    include "components/_primaryButton.twig" with {
+                        name: header.headerButtons02,
+                        buttonWidth: ""
+                    }
+                %} #}
+                {{header.headerButtons02}}
+            </a>
+        </div>
+        <div class="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</header>
+<script>
+    hamburger = document.querySelector(".hamburger");
+    nav = document.querySelector("nav");
+    hamburger.onclick = function() {
+        nav.classList.toggle("active");
+    }
+</script>

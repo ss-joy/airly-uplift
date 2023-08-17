@@ -1,0 +1,93 @@
+field: fcd5380c-a280-4c8e-92ba-2a7644678c73 # Footer NavLink
+fieldLayouts:
+  9c48a585-11e3-4493-b44c-c03d701f5415:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 309f1cca-c760-4311-a8fe-4e5ab035719b # Nav Text
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 73a8e9eb-3388-4b65-8d6c-7e43b17e7e33
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3584a3ea-3d56-496d-9077-ee9eaceed1c7 # Nav Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 063bb935-f16b-44be-a7b7-5126947e4fda
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 2be8d7e5-5596-48ea-9fcc-1d18718a026e
+        userCondition: null
+fields:
+  309f1cca-c760-4311-a8fe-4e5ab035719b: # Nav Text
+    columnSuffix: onxqvzpn
+    contentColumnType: text
+    fieldGroup: null
+    handle: navText
+    instructions: 'Nav Link Text'
+    name: 'Nav Text'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: Text
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  3584a3ea-3d56-496d-9077-ee9eaceed1c7: # Nav Destination
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: navDestination
+    instructions: 'Nav Link Destination'
+    name: 'Nav Destination'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      branchLimit: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Entry
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\entries\EntryCondition
+      selectionLabel: 'Select an entry'
+      showSiteMenu: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+handle: footernavlink
+name: FooterNavLink
+sortOrder: 1

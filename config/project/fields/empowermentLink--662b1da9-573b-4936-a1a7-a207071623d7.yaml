@@ -1,0 +1,14 @@
+columnSuffix: qnjmljhw
+contentColumnType: string(255)
+fieldGroup: cc3235b6-cd63-474e-a89b-48d7bd8af0a9 # Common
+handle: empowermentLink
+instructions: 'Youtube link of Empowerment series'
+name: 'Empowerment Link'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

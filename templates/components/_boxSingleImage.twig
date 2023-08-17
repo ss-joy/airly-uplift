@@ -1,0 +1,19 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/boxSingleImage.css" type="text/css">
+{% endblock %}
+
+<div class="boxSingleImageContainer">
+    <div style="margin-bottom: -5px;">
+        <img src="{{img}}" alt="Impact" class="imageSingle">
+    </div>
+    <div class="boxSingleImageButton" data-aos="fade-up" data-aos-duration="2000">
+        <a href={{common.impactReportUrl}} target="_blank" class="singleImageButtonPadding">
+            {%
+                include "components/_primaryButton.twig" with {
+                    name: button,
+                    buttonWidth: ""
+                }
+            %}
+        </a>
+    </div>
+</div>

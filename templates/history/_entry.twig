@@ -1,0 +1,136 @@
+{% extends "index.twig" %}
+
+{% set historyBoxImage01 = entry.historyBoxImage01.one() %}
+{% set historyBoxImage02 = entry.historyBoxImage02.one() %}
+{% set historyBoxImage03 = entry.historyBoxImage03.one() %}
+{% set historyBoxImage04 = entry.historyBoxImage04.one() %}
+
+{% block content %}
+<div id="content">
+
+        {# boxes ........... #}
+
+        <div class="boxLayout">
+            {# boxImage01 #}
+            <div class="boxContainer">
+                <img src="{{historyBoxImage01.url}}" alt="Impact" class="image">
+            </div>
+            {# box01 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#00AAE7",
+                    titleColor: "#fff",
+                    infoColor: "#fff",
+                    title: "",
+                    info: entry.historyBox01Info,
+                    info2: "",
+                    button: entry.historyBox01Button,
+                    position: "rightHero",
+                    herf: common.impactReportUrl,
+                    hash: "",
+                    makeGift: "",
+                    target: "blank",
+                    casing: "",
+                    buttonWidth: ""
+                }
+            %}
+        </div>
+
+        <div class="boxLayout">
+            {# box02 #}
+            <div class="box3MobileSwap-history">
+            {% set box02Button01Destination = entry.box02Button01Destination.one() %}
+            {% set box02Button02Destination = entry.box02Button02Destination.one() %}
+                {%
+                    include "components/_boxHistory1.twig" with {
+                        background: "#fff",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.historyBox02Title,
+                        info: entry.historyBox02Info,
+                        info2: "",
+                        button1: entry.historyBox02Button01,
+                        button2: entry.historyBox02Button02,
+                        button1Des: box02Button01Destination.url,
+                        button2Des: box02Button02Destination.url,
+                        position: "left"
+                    }
+                %}
+                {# boxImage02 #}
+                <div class="boxContainer">
+                    <img src="{{historyBoxImage02.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div class="boxLayout">
+            {# boxImage03 #}
+            <div class="boxContainer">
+                <img src="{{historyBoxImage03.url}}" alt="Impact" class="image">
+            </div>
+            {# box03 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#22AE49",
+                    titleColor: "#fff",
+                    infoColor: "#fff",
+                    title: "null",
+                    titleSmall: entry.historyBox03Title,
+                    info: entry.historyBox03Info,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+        </div>
+
+            {# boxImage04 #}
+           {%
+                include "components/_boxSingleImage.twig" with {
+                    background: "#22AE49",
+                    titleColor: "#fff",
+                    infoColor: "#fff",
+                    button: entry.historySingleImageButton,
+                    img: historyBoxImage04.url
+                }
+            %}
+
+        <div>
+            {%
+                include "components/_finalcialReportsBox.twig" with {
+                    background: "#124F29",
+                    titleColor: "#FFF",
+                    title: entry.historyRectangleTitle,
+                    subTitle1: entry.historyRectangleSubTitle01,
+                    subTitle2: entry.historyRectangleSubTitle02
+                }
+            %}
+        </div>
+
+
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+        
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

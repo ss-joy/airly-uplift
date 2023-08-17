@@ -1,0 +1,157 @@
+.hireTableBoxMobileContainer {
+    background: #fff;
+    width: 100%;
+}
+.hireTableBoxMobilePadding{
+    padding-left: 20px;
+    padding-right: 20px;
+    
+    overflow: hidden;
+}
+.hireTableBoxMobileTitle {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.hireTableBoxMobileInfo {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    width: 50%;
+}
+.hireTableBoxMobileInfo2 {
+    font-family: var( --font-family-roboto);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+}
+.hireTableBoxMobileTH {
+    font-family: var( --font-family-roboto);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+}
+
+/* mobile */
+
+.collapsible {
+    background-color: #124F29;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+
+    color: #FFF;
+    /* Body Regular */
+    font-size: 16px;
+    font-family: var( --font-family-roboto);
+    line-height: 160%;
+  }
+  
+  .active, .collapsible:hover {
+    background-color: #124F29;
+  }
+  
+  .collapsible:after {
+    content: '\002B';
+    color: white;
+    font-weight: bold;
+    float: right;
+    margin-left: 5px;
+  }
+  
+  .active:after {
+    content: "\2212";
+  }
+  
+  .content {
+    padding: 0 10px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    background-color: #124F29;
+    color: #fff;
+  }
+
+  .hireTableBoxMobileTable{
+    padding-top: 20px;
+}
+  .hireTableBoxMobileTD{
+    font-size: 16px;
+    font-family: var( --font-family-roboto);
+    line-height: 160%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid;
+    border-color: rgba(34, 174, 73, 0.2);
+}
+
+  .hireTableBoxMobileTH {
+    font-family: var( --font-family-roboto);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+}
+
+
+  .hireTableBoxMobileRateContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hireTableBoxMobileTitleRate{
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+
+    color: #FFF;
+    /* Body Bold */
+    font-size: 16px;
+    font-family: var( --font-family-roboto);
+    font-weight: 700;
+    line-height: 160%;
+  }
+
+  .hireTableBoxMobileRate{
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+
+    color: #FFF;
+    /* Body Regular */
+    font-size: 16px;
+    font-family: var( --font-family-roboto);
+    line-height: 160%;
+  }
+
+@media screen and (max-width: 900px) {
+    .hireTableBoxMobileInfo {
+        width: 100%;
+        font-size: 16px;
+    }
+    .hireTableBoxMobileInfo2 {
+      font-size: 16px;
+  }
+    .hireTableBoxMobileTitle {
+      font-size: 38.4px;
+  }
+}
+@media screen and (max-width: 767px) {
+    
+
+}
+@media screen and (max-width: 550px) {
+
+}

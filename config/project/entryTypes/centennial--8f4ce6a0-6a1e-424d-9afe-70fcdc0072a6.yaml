@@ -1,0 +1,187 @@
+fieldLayouts:
+  aa4276c3-d163-4dca-b700-ffa04a6b0f7c:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: e5822f82-5ed9-4200-bc79-df75fd58ed24
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: a15774c0-ed03-4819-8694-8b7970a6a8cc
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 1e842a8e-6192-4b6d-a4c5-36d1b493472b # Centennial Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8b45f8b6-03da-4b1c-b7e9-47c8fe2a0ba2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 31acd6c7-3f2e-43d3-9967-ef43fb823ab4 # Centennial Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: eb7f9e67-652e-4841-a61a-4151a293fec5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 15716787-f9fa-4ff2-ac27-f7effcf98344 # Centennial Hero Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 649b01bf-60d1-4d7f-84ff-fbf77cfe91a5
+            userCondition: null
+            warning: null
+            width: 100
+        name: '1st Section'
+        uid: a3c58988-da10-4d5d-b55a-3dfbbb50ef73
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 5a718796-1959-4c09-9963-a7706bffce76 # Centennial Box 01 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a197e2eb-94cc-400d-aa1a-6a2e85cedded
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9c818102-bcf4-4bce-acb5-c60090aea66c # Centennial Box 01 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 99774419-09d2-4196-9d5f-fa90659997cd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e392db99-d0a8-47ee-aaef-f2b174300176 # Centennial Box 01 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 24a99f3d-4244-4f90-94be-dfb82554d994
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0ea6a112-be90-4efb-a7f6-69823bc9f8c7 # Centennial Box Image 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 35bae622-520b-4dfd-aa0c-1b759a75fe0a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8807fadf-3ee3-4d5f-a2ba-89cfe5148cbb # Centennial Box 02 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f0eb42c5-fcaa-409a-b770-1a167ddf5272
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4c965511-7ca0-4f9c-83eb-2b8a7623f624 # Centennial Box 02 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fe9b8bb6-6746-4a2e-84fb-4c512c1e458e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 68c9648c-9e29-4f4d-a478-8ab1c584b082 # Centennial Box 02 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2e1e5ed0-51bc-41c1-a319-3ecb2c41efe6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5580a503-907e-4800-93e1-07dcdfcab41e # Centennial Box Image 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 89bc9e82-6b7f-4f28-999c-c9d58271bf2c
+            userCondition: null
+            warning: null
+            width: 100
+        name: Boxes
+        uid: 0d6a3521-a98f-4c5c-bd36-102332694b6a
+        userCondition: null
+handle: centennial
+hasTitleField: false
+name: Centennial
+section: 97a04d13-c65f-40dc-a670-0e66f14a3661 # Centennial
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

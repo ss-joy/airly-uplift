@@ -1,0 +1,294 @@
+.boxLayout {
+    flex-grow: 1;
+    background: #fff;
+    display: flex;
+    flex-direction: row;
+}
+
+.boxContainer {
+    background: #fff;
+    width: 50%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.boxPadding{
+    width: 100%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    overflow: hidden;
+}
+.boxPaddingLow{
+    width: 100%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1em;
+    overflow: hidden;
+}
+.boxCommentsPadding{
+    width: 100%;
+    padding-left: 20%; 
+    padding-right: 20%;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    overflow: hidden;
+}
+.boxPaddingLeft{
+    width: 100%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    overflow: hidden;
+}
+.boxPaddingrightHero{
+    width: 100%;
+    padding-left: 80px;
+    padding-right: 80px;
+    margin-top: -60px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    overflow: hidden;
+}
+.boxPaddingRight{
+    width: 100%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    overflow: hidden;
+}
+.imageContainer{
+    width: 50%;
+}
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.imageSingle{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.boxTitle {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.boxTitleLow {
+    font-family: var( --font-family-roboto);
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+}
+.boxTitleSmall {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 40px;
+    text-decoration: none;
+}
+
+.boxInfo {
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+}
+.boxCommentsTitle{
+    font-family: var( --font-family-roboto);
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.boxCommentsInfo{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 36px;
+}
+.boxCommentsOwner{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 900;
+    font-size: 26px;
+    line-height: 30px;
+
+    text-align: end;
+}
+
+@media screen and (min-width: 1700px) {
+
+    .image{
+        width: 100%;
+        height: 100%;
+    
+        max-height: 880px; 
+        object-fit: cover;
+    }
+
+    .imageSingle{
+        width: 100%;
+        height: 100%;
+    
+        max-height: 880px; 
+        object-fit: cover;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .boxPaddingLeft{
+        padding-left: 80px;
+    }
+    .boxPaddingRight{
+        padding-right: 120px;
+    }
+}
+@media screen and (max-width: 1200px) {
+    .boxPaddingrightHero{
+        margin-top: 0px;
+        padding-top: 40px;
+    }
+}
+@media screen and (max-width: 900px) {
+
+}
+@media screen and (max-width: 767px) {
+    .boxPaddingLeft{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 0px;
+        padding-bottom: 30px;
+    }
+    .boxPaddingRight{
+        padding-right: 20px;
+        padding-left: 20px;
+        padding-top: 0px;
+        padding-bottom: 30px;
+    }
+    .boxPadding{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .boxPaddingLow{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 20px;
+    }
+    .boxCommentsPadding{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .boxPaddingrightHero{
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 5px;
+        padding-bottom: 30px;
+    }
+    .boxLayout {
+        flex-direction: column;
+    }
+    .imageContainer{
+        width: auto;
+    }
+    .boxContainer {
+        width: auto;
+    }
+    .boxTitle {
+        font-family: var( --font-family-roboto);
+        font-size: 38.4px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 144.444%; /* 55.467px */
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        word-wrap: break-word;
+
+        margin-block-end: 0.2em;
+    }
+    .boxInfo {
+        font-family: var( --font-family-roboto);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+    }
+    .boxInfo p{
+        margin-block-start: 0em;
+    }
+    .boxTitleLow {
+        font-family: var( --font-family-roboto);
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+
+        word-wrap: break-word;
+    }
+    .boxTitleSmall {
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 700;
+        font-size: 28px;
+        line-height: 33px;
+    }
+    .boxCommentsInfo{
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 400;
+        font-size: 20.8px;
+        line-height: 160%;
+        /* or 33px */
+
+        text-align: center;
+    }
+    .boxCommentsOwner{
+        text-align: center;
+    }
+    .imageSingle{
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+    }
+}

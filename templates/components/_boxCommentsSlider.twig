@@ -1,0 +1,19 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/boxCommentsSlider.css" type="text/css">
+{% endblock %}
+
+<div class="boxCommentsContainer" style="background: {{background}}">
+    <div class="boxCommentsPadding">
+        <div data-aos="fade-up" data-aos-duration="2000">
+            <p class="boxCommentsInfo" style="color: {{infoColor}}">
+                {{comments}}
+            </p>
+            <div class="boxCommentsCommentsOwner" style="color: {{infoColor}}; font-weight: 900; text-align: start;">
+                {{commentsOwner}}
+            </div>
+            <text class="boxCommentsInfo" style="color: {{infoColor}}">
+                {{ref}}
+            </text>
+        </div>
+    </div>
+</div>

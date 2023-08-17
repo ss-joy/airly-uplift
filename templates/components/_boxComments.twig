@@ -1,0 +1,21 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/box.css" type="text/css">
+{% endblock %}
+
+<div class="boxContainer" style="background: {{background}}">
+    <div class="boxCommentsPadding">
+        <div>
+            {% if title != "" %}
+                <p class="boxCommentsTitle" style="color: #22AE49;">
+                    {{title}}
+                </p>
+            {% endif %}
+            <p class="boxCommentsInfo" style="color: {{infoColor}}">
+                {{comments}}
+            </p>
+            <p class="boxCommentsOwner" style="color: {{infoColor}};">
+                {{commentsOwner}}
+            </p>
+        </div>
+    </div>
+</div>

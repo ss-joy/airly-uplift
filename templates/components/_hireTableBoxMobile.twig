@@ -1,0 +1,51 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/hireTableBoxMobile.css" type="text/css">
+{% endblock %}
+
+<div class="hireTableBoxMobileContainer" style="background: {{background}}">
+    <div class="hireTableBoxMobilePadding">
+        <h1 class="hireTableBoxMobileTitle" style="color: {{titleColor}}">{{title}}</h1>
+        <div class="hireTableBoxMobileInfo" style="color: {{titleColor}}">{{info}}</div>
+        
+        {% for data in entry.hireTables.all() %}
+            <div class="hireTableBoxMobileTable">
+                <p class="hireTableBoxMobileTH" style="color: {{titleColor}}">{{data.tableTitle}}</p>
+                {% for dataInside in data.insideTable.all() %}
+                    <div class="hireTableBoxMobileTD">
+                        <button class="collapsible">{{dataInside.serviceTable}}</button>
+                        <div class="content">
+                            <div class="hireTableBoxMobileRateContainer">
+                                <p class="hireTableBoxMobileTitleRate">{{data.rateTitle01}}</p>
+                                <p class="hireTableBoxMobileRate">{{dataInside.rate01}}</p>
+                            </div>
+
+                            <div class="hireTableBoxMobileRateContainer">
+                                <p class="hireTableBoxMobileTitleRate">{{data.rateTitle02}}</p>
+                                <p class="hireTableBoxMobileRate">{{dataInside.rate02}}</p>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endfor %}
+
+        <div class="hireTableBoxMobileInfo2" data-aos="fade-up" data-aos-duration="2000" style="color: {{titleColor}}">{{info2}}</div>
+    </div>
+</div>
+
+<script>
+var coll = document.getElementsByClassName("collapsible");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.maxHeight){
+      content.style.maxHeight = null;
+    } else {
+      content.style.maxHeight = content.scrollHeight + "px";
+    } 
+  });
+}
+</script>

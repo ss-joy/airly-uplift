@@ -1,0 +1,24 @@
+fieldLayouts:
+  ce05074a-ed5a-49c6-92a0-861dbea27346:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: b89189e0-9de4-463a-8ed2-df91b55a4ee1 # Home Comments Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f983dcb3-9904-4fb0-a3a3-0297cba6ee6c
+            userCondition: null
+            warning: null
+            width: 100
+        name: Slider
+        uid: ff79fc9d-2269-499b-b0f4-0da613f628bc
+        userCondition: null
+handle: commenstSlider
+name: 'Commenst Slider'
+sortOrder: 6

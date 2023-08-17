@@ -1,0 +1,96 @@
+fieldLayouts:
+  2b59b875-1217-40fd-9592-5ecf02b4a9a2:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 25b58eba-72ff-4559-97f6-adc1f53c4693 # Footer Logo
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1c535d1f-28b6-4e90-b379-f6b7c9ce48c9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Logo
+        uid: eeecfbc5-ccf4-40e6-90b9-251f01229222
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: fcd5380c-a280-4c8e-92ba-2a7644678c73 # Footer NavLink
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fff4421a-417d-4e8d-91e7-ac98a66c4e4c
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Nav link'
+        uid: 072c6806-9703-4ca9-95de-be8f45d5baee
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 68e9faa2-3c03-4572-b40b-52f8494198ee # Footer Copyright Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fb5b7c59-8cc8-4d96-ab14-8f1c15e44827
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: a9f2279f-4db1-4643-b53e-a9c1f379e316 # Footer Email PlaceHolder
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3c3b0fbb-eaae-4e2f-ab94-2076baee5e40
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 853bd307-abbb-4eac-9c46-8f3276b2e671 # Footer Subsricbe Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9e446ffd-9ffa-485e-979a-7f5c432fb42d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f7615d69-6ce2-4dfe-943b-dd9457348c82 # FooterAddress
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b30951b0-909e-4f66-af28-f82ca840299f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Footer
+        uid: b220847f-e26b-45cb-ac42-72c8ae54354f
+        userCondition: null
+handle: footer
+name: Footer
+sortOrder: 2

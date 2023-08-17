@@ -1,0 +1,169 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/footer.css" type="text/css">
+{% endblock %}
+
+{% set footerLogo = footer.footerLogo.one() %}
+
+{# email from #}
+
+{% macro errorList(errors) %}
+    {% if errors %}
+        <ul class="errors">
+            {% for error in errors %}
+                <li>{{ error }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+{% endmacro %}
+{% from _self import errorList %}
+
+{% set form = wheelform.form({
+    id: 2,
+    redirect: '#footer'
+}) %}
+
+<footer>
+    <div class="topFooter">
+        <nav class="footer-nav-bar">
+            <ul>
+                {% for footerLink in footer.footerNavlink.all() %}
+                    {% set footerDestination = footerLink.navDestination.one() %}
+                    <li>
+                        <a 
+                            {% if footerDestination %}
+                                {% if footerLink.navText == 'Careers' %}
+                                    href="{{ footerDestination.url }}#carrer-opp" class="careerSmoothScroll"
+                                {% else %}
+                                    href="{{ footerDestination.url }}"
+                                {% endif %} 
+                            {% endif %}
+                        >
+                            {{footerLink.navText}}
+                        </a>
+                    </li>   
+                {% endfor %}
+            </ul>
+        </nav>
+    <div>
+    <hr class="pcHr" style="width:80%;text-align:center;">
+    <hr class="mobileHr2" style="width:90%;text-align:center;">
+    <div class="bottomFooter">
+        <div class="footer-left">
+            <div class="footer-logo">
+                {# <img src="{{siteUrl}}/assets/logo/Uplift-logo-footer.svg" alt=""> #}
+                <img src="{{footerLogo.url}}" alt="Impact">
+            </div>
+            <div class="footer-vl"></div>
+            <div class="footer-address">
+                <a>
+                    {{footer.footeraddress}}
+                </a>
+                 <a class="copyrightMobile">
+                    {{footer.footerCopyrightText}}
+                </a>
+            </div>
+        </div>
+        <hr class="mobileHr" style="width:100%;text-align:center;">
+        <div class="footer-right">
+            <a style="padding-bottom: 5px">
+                {{footer.footerSubsricbeText}}
+            </a>
+            {# <input type="text" id="lname" name="lname" placeholder={{footer.footerEmailPlaceholder}}>
+            <a class="footerSubmitButton">
+             Submit
+            </a> #}
+             {% if craft.app.session.hasFlash('wheelformSuccess') %}
+                    <p class="message success">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
+                {% endif %}
+
+            {{ form.open() }}
+                {{ wheelformErrors['form'] is defined ? errorList(wheelformErrors['form']) }}
+                {{ wheelformErrors['recaptcha'] is defined ? errorList(wheelformErrors['recaptcha']) }}
+                {{ wheelformErrors['honeypot'] is defined ? errorList(wheelformErrors['honeypot']) }}
+
+                {% for field in form.fields %}
+                    {% switch field.type %}
+                        {% default %}
+                        <div class="footerFromBothContainer">
+                            <div class="form-group footerFieldContainer">
+                                {# <label>{{field.label}}</label> #}
+                                <input class="form-control fieldInput-footer" 
+                                    placeholder={{footer.footerEmailPlaceholder}} 
+                                    type="{{field.type}}" 
+                                    value="{{ values[field.name] ?? '' }}" 
+                                    name="{{field.name}}" id=""
+                                />
+                            </div>
+                            <div>
+                                <button class="btn btn-success footerSubmitButton" id="submit">&#10095;</button>
+                            </div>
+                        </div>
+                    {% endswitch %}
+                    {{ wheelformErrors[field.name] is defined ? errorList(wheelformErrors[field.name]) }}
+                {% endfor %}
+                {% if form.recaptcha %}
+                    <div>
+                        <script src="https://www.google.com/recaptcha/api.js"></script>
+                        <!-- Production captcha -->
+                        <div class="g-recaptcha" data-sitekey="{{wheelform.getSettings('recaptcha_public')}}"></div>
+                    </div>
+                {% endif %}
+            </form>
+
+            <a class="copyrightDesktop" style="padding-top: 20px">
+                {{footer.footerCopyrightText}}
+            </a>
+        </div>
+    </div>
+</footer>
+
+{# body > div:nth-child(1) > header > div.header-left.aos-init.aos-animate > nav > div.login-signup > a:nth-child(2) > button #}
+
+<script>
+    ;(function (win) {
+      win.egProps = {
+        campaigns: [
+          {
+            campaignId: '500429',
+	    customDomain: 'give.upliftnw.org',
+            donation: {
+              modal: {
+                urlParams: { },
+                elementSelector: ".donateModal"
+              },
+              // ADD ABANDON CART NUDGE CODE HERE TO ENABLE
+            }
+          }
+        ]
+      }
+  
+      win.document.body.appendChild(makeEGScript())
+  
+      /**
+       * Create the embed script
+       */
+      function makeEGScript() {
+        var egScript = win.document.createElement('script')
+        egScript.setAttribute('type', 'text/javascript')
+        egScript.setAttribute('async', 'true')
+        egScript.setAttribute('src', 'https://sdk.classy.org/embedded-giving.js')
+  
+        return egScript
+      }
+  
+      /**
+       * Read URL Params from your website. This could potentially
+       * be included in the embed snippet
+       */
+      function readURLParams() {
+        const searchParams = new URLSearchParams(location.search)
+  
+        const validUrlParams = ['c_src', 'c_src2']
+  
+        return validUrlParams.reduce(function toURLParamsMap(urlParamsSoFar, validKey) {
+          const value = searchParams.get(validKey)
+          return value === null ? urlParamsSoFar : { ...urlParamsSoFar, [validKey]: value }
+        }, {})
+      }
+    })(window)
+</script>

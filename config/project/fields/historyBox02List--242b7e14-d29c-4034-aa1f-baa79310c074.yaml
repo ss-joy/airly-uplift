@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About us
+handle: historyBox02List
+instructions: 'History Page -> Box 02 -> Check list'
+name: 'History Box 02 list'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_historybox02list}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

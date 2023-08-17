@@ -1,0 +1,19 @@
+columnSuffix: oddwwqxk
+contentColumnType: text
+fieldGroup: f99732b5-6621-46d9-883b-691222da7c05 # About -> centennial
+handle: centennialBox02Button
+instructions: 'Centennial -> Box 02 -> Button'
+name: 'Centennial Box 02 Button'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

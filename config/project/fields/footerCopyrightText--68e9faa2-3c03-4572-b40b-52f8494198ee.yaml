@@ -1,0 +1,19 @@
+columnSuffix: uwivbapp
+contentColumnType: text
+fieldGroup: 12a2ae7f-7619-4f26-91a5-c6882c6c76b4 # Footer
+handle: footerCopyrightText
+instructions: 'Footer -> Copyright text'
+name: 'Footer Copyright Text'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

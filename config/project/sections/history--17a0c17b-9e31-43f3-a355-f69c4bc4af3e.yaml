@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: history
+name: 'About us'
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: history\_entry.twig
+    uriFormat: about_us
+type: single

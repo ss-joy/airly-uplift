@@ -1,0 +1,108 @@
+{% extends "index.twig" %}
+
+{% set heroImage = entry.eventsImageHero.one() %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-events">
+            <div class="homeSLider-events">
+
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                >
+                    <div class="topContainerUpper-events">
+                        <p class="topContainerUpperTitle-events" style="color: #fff">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-events">
+                        <div class="topContainerTitle-events" style="color: #fff">
+                            {{entry.eventsInfo}}
+                        </div>
+                        <a href={{entry.eventsButtonLink}} target="_blank">
+                            {%
+                                include "components/_primaryButton.twig" with {
+                                    name: entry.eventsButton,
+                                    buttonWidth: ""
+                                }
+                            %}
+                        </a>
+                    </div>
+                </div>
+
+                {# <div class="leftContainer-events">
+                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
+                    <div class="topContainerUpper-events">
+                        <p class="topContainerUpperTitle-events" style="color: #fff">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-events">
+                        <div class="topContainerTitle-events" style="color: #fff">
+                            {{entry.eventsInfo}}
+                        </div>
+                        {%
+                            include "components/_primaryButton.twig" with {
+                                name: entry.eventsButton,
+                                buttonWidth: ""
+                            }
+                        %}
+                    </div>
+                </div> #}
+
+                {# mobile #}
+
+                <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                    <div class="topContainerUpper-eventsMobile">
+                        <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-eventsMobile">
+                        <div class="topContainerTitle-eventsMobile" style="color: #fff">
+                            {{entry.eventsInfo}}
+                        </div>
+                        <a href={{entry.eventsButtonLink}} target="_blank">
+                            {%
+                                include "components/_primaryButton.twig" with {
+                                    name: entry.eventsButton,
+                                    buttonWidth: ""
+                                }
+                            %}
+                        </a>
+                    </div>
+                </div>
+
+                <div class="rightContainer-events">
+                    <img src="{{heroImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

@@ -1,0 +1,48 @@
+fieldLayouts:
+  371a9041-e145-4126-9801-65ffceeff4ac:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 49f77e9b-a197-4225-88ad-9e8d64574722 # Social Rectangle Box Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8ffb7b8a-02ab-4309-bddd-0a8d280cf132
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 03b91700-afc4-4d7d-ab47-9fd1c0345706 # Social Rectangle Box Button 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4b2c6210-aa0b-46ef-911d-fba15d3db689
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 289524cd-bd8a-4dc9-93bd-0306b0104145 # Social Rectangle Box Button 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17dd90ed-329f-47a3-9bf6-bca3ed598b57
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Social Box'
+        uid: 3a5112b4-ad37-4b78-b20a-b4acc9eb1a29
+        userCondition: null
+handle: socialBox
+name: 'Social Box'
+sortOrder: 3

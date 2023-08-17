@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 952b050e-0cdd-4794-9c96-03b186a50713 # Partner
+handle: partnerCommentsSlider
+instructions: 'Partner Page -> Comments Slider'
+name: 'Partner Comments Slider'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_partnercommentsslider}}'
+  maxBlocks: null
+  minBlocks: 1
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

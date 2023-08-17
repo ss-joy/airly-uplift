@@ -1,0 +1,19 @@
+columnSuffix: bclzzyab
+contentColumnType: text
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About us
+handle: historyBox01Button
+instructions: 'History -> Box 01 -> Button'
+name: 'History Box 01 Button'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

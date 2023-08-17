@@ -1,0 +1,43 @@
+fieldLayouts:
+  94dfeae2-4202-42a4-a26a-7d510dc21f98:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            uid: 95d4562e-241c-48eb-9ded-8ea3057cdb27
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 039f0e0b-9d4f-42a1-89cb-3b56d9b5294a
+        userCondition: null
+fs: images
+handle: image
+name: image
+sortOrder: 1
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+transformFs: images
+transformSubpath: ''

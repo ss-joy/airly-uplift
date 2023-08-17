@@ -1,0 +1,265 @@
+fieldLayouts:
+  02a0481a-194d-4933-b027-cdc4f64e0766:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: eaac10f7-c059-4045-9dbc-732bd8918eb4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ed62363a-658e-495c-bd55-0b8080877995 # Hire Page Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b8aa46da-5281-41be-847f-6db9a8492438
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 01452eca-ab56-4b31-9698-4545865a8b35 # Hire Page Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 274edf6b-3e80-41de-b918-68164f687c82
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6dc14d77-e0f3-4334-b45a-9ce23d1e963e # Hire Hero Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 16ff2d9a-c7cc-45b5-9d4a-de48ec2a9eae
+            userCondition: null
+            warning: null
+            width: 100
+        name: Hero
+        uid: 3beaf9c2-8f0e-4609-abcb-fbac16625ff1
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: b190a03f-2447-4b6b-a0ac-b327939f3c68 # Hire Page Table Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b5b19f37-8003-41d4-8e3a-589b4a6fcfb6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ae521737-8cd1-4c27-b808-17f6a0be753a # Hire Page Table Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 47275e9a-6919-4d8e-8a5c-1a9101311914
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 612e2406-5c6d-46be-b494-26f7aeb0a004 # Hire Page Table Info02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8b473292-c09b-4a23-be47-e2080a24f40e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0f24f410-d156-49dd-8563-bbc7e11be7f9 # Hire Tables
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: afcb9977-6367-4711-a343-37c2cca457c4
+            userCondition: null
+            warning: null
+            width: 100
+        name: Tables
+        uid: 90a4ea05-f77c-479c-8596-88b3639965cd
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 2eac6721-b330-466c-8fb7-b82715cc4ac6 # Hire Page Box01 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 57304a34-eee9-402a-adfa-1e58155898de
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 435284d4-9d5a-4703-8180-f900678b9fc4 # Hire Page Box01 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 83f5945f-863b-4438-aa46-8a94fe60b940
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: de8961bd-6902-4a6f-8ea6-c8b1994c3bb9 # Hire Image Box 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2ab56085-ecf2-42b4-92ef-b5d6cb4b0d18
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 08af0004-46f2-4aab-92ae-71631837f558 # Hire Page Box02 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3f4bc258-7d97-44a6-97ff-45b44a6ce43c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3ee53acc-a04b-4867-ab0f-3a990166f609 # Hire Page Box02 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fd7a786e-15bf-4524-b3c2-45e99d296dce
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 03c682cd-ae7d-4138-a8ad-3b9e70c8743b # Hire Page Box03 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 26604617-00db-4a2a-8b33-b84e9e11662d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6a2b3658-1e25-4ae0-8726-1f5902e1890e # Hire Page Box03 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7bcc18e3-ec64-43f1-bf90-401577b633a3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 886b6f18-cc68-4c82-840f-de0e19bfbf9e # Hire Page Box03 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9cd33e42-b80d-4d8e-8e56-0228c03eb61a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1f32ec09-90d2-4793-a3d0-78449272fd88 # Hire Page Box03 ButtonLink
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 46740646-cc9b-4189-a362-798fc3a65724
+            userCondition: null
+            warning: null
+            width: 100
+        name: Boxes
+        uid: 7d2ddc98-fd63-4160-8b73-00fb36394994
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 306351ab-7b1d-43d4-8c69-6c1160fdd986 # Hire Brands
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 68be3d8e-24a5-4a14-b0f5-d5b83eef3c95
+            userCondition: null
+            warning: null
+            width: 100
+        name: Slider
+        uid: fb1c17fa-31c5-4fb8-8bd1-0cd202360025
+        userCondition: null
+handle: hire
+hasTitleField: false
+name: Hire
+section: ef0ddf88-cb75-4aa1-8c07-ae2d59ab2872 # Hire
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

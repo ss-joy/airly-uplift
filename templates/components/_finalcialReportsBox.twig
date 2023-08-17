@@ -1,0 +1,48 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/finalcialReportsBox.css" type="text/css">
+{% endblock %}
+
+<div class="finalcialReportsBoxContainer" style="background: {{background}}">
+    <div class="finalcialReportsBoxPadding">
+        <h1 class="finalcialReportsBoxTitle" style="color: {{titleColor}}">{{title}}</h1>
+
+        <div class="finalcialReportsBoxBottomContainer" data-aos="fade-up" data-aos-duration="2000">
+            <div class="finalcialReportsBoxLeft">
+                <h1 class="finalcialReportsBoxTitle2" style="color: {{titleColor}}">{{subTitle1}}</h1>
+                {% for financialReports in entry.historyFinancialReports.all() %}
+                    {% set reportspdf = financialReports.reportPdf.one() %}
+                    <a style="text-decoration: none;" class="pdfList" 
+                        {% if reportspdf %}
+                            href="{{reportspdf.url}}" 
+                        {% endif %}
+                        target="_blank" 
+                    >
+                        <img src="{{siteUrl}}/assets/logo/pdf-logo.svg" alt="" class="pdfLogo">
+                        <text class="pdfName">{{financialReports.reporttitle}}</text>
+                        <hr style="width:100%; border-color: #22AE49; opacity: 0.2;">
+                    </a> 
+                {% endfor %}
+            </div>
+
+            <div class="pdf-vl"></div>
+            <hr class="pdfMobileHr" style="width:100%; border-color: #22AE49; opacity: 0.2;">
+
+            <div class="finalcialReportsBoxRight">
+                <h1 class="finalcialReportsBoxTitle2" style="color: {{titleColor}}">{{subTitle2}}</h1>
+                {% for financialForms in entry.historyFinancialForms.all() %}
+                    {% set reportFile = financialForms.reportFile.one() %}
+                    <a style="text-decoration: none;" class="pdfList" 
+                        {% if reportFile %}
+                            href="{{reportFile.url}}" 
+                        {% endif %}
+                        target="_blank" 
+                    >
+                        <img src="{{siteUrl}}/assets/logo/pdf-logo.svg" alt="" class="pdfLogo">
+                        <text class="pdfName">{{financialForms.formtitle}}</text>
+                        <hr style="width:100%; border-color: #22AE49; opacity: 0.2;">
+                    </a> 
+                {% endfor %} 
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,78 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/box.css" type="text/css">
+{% endblock %}
+
+<div class="boxContainer" style="background: {{background}}">
+    {% if position == "right" %}
+        <div class="boxPaddingRight" data-aos="fade-up" data-aos-duration="2000">
+    {% elseif position == "left" %}
+        <div class="boxPaddingLeft" data-aos="fade-up" data-aos-duration="2000">
+    {% elseif position == "rightHero" %}
+        <div class="boxPaddingrightHero" data-aos="fade-up" data-aos-duration="2000">
+    {% elseif casing == "low" %}
+        <div class="boxPaddingLow" data-aos="fade-up" data-aos-duration="2000">
+    {% else %}
+        <div class="boxPadding" data-aos="fade-up" data-aos-duration="2000">
+    {% endif %}
+        <div>
+            {% if title == "null" %}
+                <h1 class="boxTitleSmall" style="color: {{titleColor}}">{{titleSmall}}</h1>
+            {% elseif casing == "low" %}
+                <h1 class="boxTitleLow" style="color: {{titleColor}}">{{title}}</h1>
+            {% elseif title == "" %}
+                <h1 style="margin-bottom: 0px;">{{title}}</h1>
+            {% else %}
+                <h1 class="boxTitle" style="color: {{titleColor}}">{{title}}</h1>
+            {% endif %}
+                <div class="boxInfo" style="color: {{infoColor}}">
+                    {{info}}
+                </div>
+        </div>
+        {% if button != "" %}
+            {% if target == "blank" %}
+                <a href="{{herf}}" target="_blank">
+            {% else %}
+                {% if hash == "#learn-more" %}
+                    <a href="{{herf}}{{hash}}" class="learnMoreSmoothScroll">
+                {% else %}
+                    <a href="{{herf}}{{hash}}">
+                {% endif %}
+            {% endif %}
+                {%
+                    include "components/_primaryButton.twig" with {
+                        name: button,
+                        buttonWidth: buttonWidth
+                    }
+                %}
+            </a>
+        {% endif %}
+        {% if makeGift != "" %}
+                <a class="boxButtonDonate donateModal" 
+                    style="
+                        max-width: 240px;
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        padding: 12px 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    ">
+                    {# {%
+                        include "components/_primaryButton.twig" with {
+                            name: header.headerButtons02,
+                            buttonWidth: ""
+                        }
+                    %} #}
+                    {{entry.centennialBox02Button}}
+                </a>
+        {% endif %}
+    </div>
+</div>

@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: centennial
+name: Centennial
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: centennial/_entry.twig
+    uriFormat: about_us/centennial
+type: single

@@ -1,0 +1,45 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/rectangleBox.css" type="text/css">
+{% endblock %}
+
+<div class="rectangleBoxContainer" style="background: {{background}}">
+    <div class="rectangleBoxPadding" data-aos="fade-up" data-aos-duration="2000">
+        <div>
+            <h1 class="rectangleBoxTitle" style="color: {{titleColor}}">{{title}}</h1>
+            <div class="rectangleBoxInfo" style="color: {{infoColor}}">
+                {{info}}
+            </div>
+        </div>
+        <div class="containerButton-rec">
+        
+            {% if button2 == "" %}
+                <a href="{{herf}}" target="_blank" style="cursor: pointer;">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+
+            {% else %}
+                <a href="{{herf}}" target="_blank" style="cursor: pointer;">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+                <a href="{{herf2}}" target="_blank" style="cursor: pointer;">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button2,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+            {% endif %}
+        </div>
+    </div>
+</div>

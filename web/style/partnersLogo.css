@@ -1,0 +1,81 @@
+.partnersLogoContainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.partnersLogoTitle{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+}
+.partnersLogoList{
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 30px;
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    list-style: none;
+}   
+.partnersLogoList:after {
+    display: grid;
+      place-items: center;
+  }
+
+.gallery img {
+    width: 200px;
+    height: 80px;
+}
+  
+.responsive {
+    padding: 50px 50px;
+    float: left;
+    width: 20%;
+    box-sizing: border-box;
+}
+
+
+@media screen and (min-width: 1440px) {
+
+}
+@media screen and (max-width: 900px) {
+    .responsive {
+        width: 50%;
+        margin: 6px 0;
+      }
+}
+@media screen and (max-width: 767px) {
+    .partnersLogoTitle {
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 700;
+        font-size: 38.4px;
+        line-height: 55px;
+
+        letter-spacing: 1.96895px;
+        text-transform: uppercase;
+        word-wrap: break-word;
+    }
+    .responsive {
+        width: 50%;
+        padding: 10px 10px;
+      }
+      .gallery img {
+        width: 100%;
+        height: 100px;
+    }
+    .partnersLogoList{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

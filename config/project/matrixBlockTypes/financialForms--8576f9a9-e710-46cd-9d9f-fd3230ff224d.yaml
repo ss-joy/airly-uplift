@@ -1,0 +1,107 @@
+field: 213f81a2-b0ac-4624-92a6-220e6cc3eb6c # History Financial Forms 
+fieldLayouts:
+  a43f39fe-6562-47fd-b98c-b32790a194a9:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7e127cf6-8655-4c74-bef1-578d19bf3d36 # FormTitle
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 662e094f-bdea-40eb-9ad8-4280fa21ce6b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6ee1a16b-a6d6-4f7b-be80-5030c5ce1911 # Report File
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8f4ce105-4946-4d96-a01b-d22a2ddf4585
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 44b55036-b85a-49c7-b871-692222acfb74
+        userCondition: null
+fields:
+  6ee1a16b-a6d6-4f7b-be80-5030c5ce1911: # Report File
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: reportFile
+    instructions: 'About page -> Financial Reports -> File'
+    name: 'Report File'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds: null
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:1b02c713-b950-48da-9ea9-e8ea7adda560' # pdf
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: false
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Asset
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\assets\AssetCondition
+      selectionLabel: null
+      showSiteMenu: false
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:1b02c713-b950-48da-9ea9-e8ea7adda560' # pdf
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  7e127cf6-8655-4c74-bef1-578d19bf3d36: # FormTitle
+    columnSuffix: uebexabl
+    contentColumnType: text
+    fieldGroup: null
+    handle: formtitle
+    instructions: 'About page -> Financial Forms -> Title'
+    name: FormTitle
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: financialForms
+name: 'Financial Forms'
+sortOrder: 1

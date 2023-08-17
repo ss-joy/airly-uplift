@@ -1,0 +1,140 @@
+field: d9e49ff4-17ff-4faa-bff9-e75e84543f90 # Leadership Members
+fieldLayouts:
+  55cea942-2d83-4bd1-84ca-c51dae714abb:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 806b0ed1-98f5-4932-8329-cd1d7d3a29cb # Leadership Photo
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0816ad16-2ca5-441b-9872-47de67093691
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0bf700ef-1759-4b15-ab6e-d790a0a6255a # Leadership Name
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 528e8649-d7c7-4dcc-99d6-fddff326faaf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: af52ba3e-481a-4d0a-b48a-4b8584ff43d3 # Leadership Position
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5aca7dd0-cd3d-455b-aabb-e7e6a5022f79
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: e868945b-f3dd-4f2a-8aef-ca5df1dc898e
+        userCondition: null
+fields:
+  0bf700ef-1759-4b15-ab6e-d790a0a6255a: # Leadership Name
+    columnSuffix: jdzcwyas
+    contentColumnType: text
+    fieldGroup: null
+    handle: leadershipName
+    instructions: 'Leadership Member Name'
+    name: 'Leadership Name'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  806b0ed1-98f5-4932-8329-cd1d7d3a29cb: # Leadership Photo
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: leadershipPhoto
+    instructions: 'Leadership Member Photo'
+    name: 'Leadership Photo'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:aec96b4e-7e90-4502-8841-49b3168414f8' # team
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Asset
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\assets\AssetCondition
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:aec96b4e-7e90-4502-8841-49b3168414f8' # team
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  af52ba3e-481a-4d0a-b48a-4b8584ff43d3: # Leadership Position
+    columnSuffix: bvvgqqye
+    contentColumnType: text
+    fieldGroup: null
+    handle: leadershipPosition
+    instructions: 'Leadership Member Position'
+    name: 'Leadership Position'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: leadershipMember
+name: 'Leadership Member'
+sortOrder: 1

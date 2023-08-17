@@ -1,0 +1,19 @@
+columnSuffix: spcqnfxg
+contentColumnType: text
+fieldGroup: 952b050e-0cdd-4794-9c96-03b186a50713 # Partner
+handle: partnerBox01Info
+instructions: 'Partner -> Box01 -> Info'
+name: 'Partner Box01 Info'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
