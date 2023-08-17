@@ -126,6 +126,9 @@ footer {
 .mobileHr{
     display: none;
 }
+.mobileHr2{
+    display: none;
+}
 .copyrightMobile{
     display: none;
 }
@@ -142,6 +145,7 @@ footer {
     line-height: normal;
 
     border-width: 0px;
+    margin-left: -3px;
 }
 .footerFromBothContainer{
     display: flex;
@@ -149,12 +153,11 @@ footer {
     align-items: center;
     justify-content: center;
 }
-.footerSubmitButtonContainer p{
-    margin-block-start: 0.5em;
-    margin-block-end: 0.5em;
-}
-.errors{
-    color:#FF8201;
+.footerFieldContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
 }
 .fieldInput-footer{
     display: flex;
@@ -170,7 +173,16 @@ footer {
     font-weight: 400;
     line-height: normal;
 }
-
+.footerSubmitButtonContainer p{
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+}
+.errors{
+    color:#FF8201;
+}
+.pcHr{
+    display: block;
+}
 @media screen and (max-width: 1200px) {
 .topFooter nav ul{
         flex-direction: column;
@@ -182,8 +194,11 @@ footer {
     .topFooter nav ul{
         flex-direction: column;
         margin-left: 0%;
-        gap: 1em;
+        gap: 1.5em;
         align-items: flex-start;
+
+        margin-block-end: 0em;
+        margin-block-start: 0em;
     }
     footer {
         height: auto;
@@ -196,7 +211,7 @@ footer {
     .footer-right{
         width: auto;
         display: flex;
-        align-items: flex-end;
+        align-items: end;
         justify-content: center;
         gap: 1em;
     }
@@ -209,31 +224,43 @@ footer {
     }
     .mobileHr{
         display: block;
-        margin-top: 20px;
-        margin-bottom: 20px;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+    .mobileHr2{
+        display: block;
+        margin-top: 0px;
+        margin-bottom: 0px;
     }
     .copyrightDesktop{
         display: none;
     }
     .copyrightMobile{
         display: block;
+        padding-top: 20px;
     }
     .footer-address{
         display: flex;
         align-items: center;
         justify-content: center;
-        flex-direction: column;
-        gap: 1em;
+        flex-direction: column-reverse;
     }
     .footer-address a{
         text-align: center;
         text-decoration: none;
+    }
+    .footer-address p{
+        margin-block-start: 0.5em;
+        margin-block-end: 1em;
     }
     .footerSubmitButtonContainer{
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: end;
+    }
+    .pcHr{
+        display: none;
     }
 
 }
