@@ -25,14 +25,18 @@
                         <div class="topContainerTitle-events" style="color: #fff">
                             {{entry.eventsInfo}}
                         </div>
-                        <a href={{entry.eventsButtonLink}} target="_blank">
-                            {%
-                                include "components/_primaryButton.twig" with {
-                                    name: entry.eventsButton,
-                                    buttonWidth: ""
-                                }
-                            %}
-                        </a>
+                        {% for buttons in entry.eventButtons.all() %}
+                            <div class="buttonsContainer-events">
+                                <a href={{buttons.eventButtonLink}} target="_blank">
+                                    {%
+                                        include "components/_primaryButton.twig" with {
+                                            name: buttons.eventButtonTitle,
+                                            buttonWidth: ""
+                                        }
+                                    %}
+                                </a>
+                            </div>
+                        {% endfor %}
                     </div>
                 </div>
 
@@ -68,14 +72,16 @@
                         <div class="topContainerTitle-eventsMobile" style="color: #fff">
                             {{entry.eventsInfo}}
                         </div>
-                        <a href={{entry.eventsButtonLink}} target="_blank">
-                            {%
-                                include "components/_primaryButton.twig" with {
-                                    name: entry.eventsButton,
-                                    buttonWidth: ""
-                                }
-                            %}
-                        </a>
+                        {% for buttons in entry.eventButtons.all() %}
+                            <a href={{buttons.eventButtonLink}} target="_blank">
+                                {%
+                                    include "components/_primaryButton.twig" with {
+                                        name: buttons.eventButtonTitle,
+                                        buttonWidth: ""
+                                    }
+                                %}
+                            </a>
+                        {% endfor %}
                     </div>
                 </div>
 

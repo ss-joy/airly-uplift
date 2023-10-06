@@ -27,7 +27,16 @@
                 </a>
             </div>
             <div class="socialContainer">
-                <div>
+
+                {% for setSocialLink in common.socialLinks.all() %}
+                    {% set setSocialLogo = setSocialLink.socialLogo.one() %}
+                    <div>
+                        <a href="{{setSocialLink.socialLink}}" target="_blank" rel="noopener noreferrer">
+                            <img src="{{setSocialLogo.url}}" alt="Impact" class="socialLogo">
+                        </a>
+                    </div>
+                 {% endfor %}
+                {# <div>
                     <a href="https://twitter.com/UpliftNorthwest" target="_blank" rel="noopener noreferrer">
                         <img src="{{siteUrl}}assets/logo/twitter.svg" alt="Impact" class="socialLogo">
                     </a>
@@ -41,7 +50,7 @@
                     <a href="https://www.facebook.com/UpliftNorthwest" target="_blank" rel="noopener noreferrer">
                         <img src="{{siteUrl}}assets/logo/facebook.svg" alt="Impact" class="socialLogo">
                     </a>
-                </div>
+                </div> #}
             </div>
         </div>
     </div>

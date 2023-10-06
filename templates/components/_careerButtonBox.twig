@@ -1,0 +1,26 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/rectangleBox.css" type="text/css">
+{% endblock %}
+
+<div class="rectangleBoxContainer" style="background: {{background}}">
+    <div class="rectangleBoxPadding" data-aos="fade-up" data-aos-duration="2000">
+        <div>
+            <h1 class="rectangleBoxTitle" style="color: {{titleColor}}">{{title}}</h1>
+            <div class="rectangleBoxInfo" style="color: {{infoColor}}">
+                {{info}}
+            </div>
+        </div>
+        <div class="containerButton-rec">
+            {% for buttons in entry.careerOpportunities.all() %}
+                <a href="{{buttons.careerButtonLink}}" target="_blank" style="cursor: pointer;">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: buttons.careerButtonTitle,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+            {% endfor %}
+        </div>
+    </div>
+</div>

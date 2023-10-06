@@ -57,6 +57,13 @@
     overflow: hidden;
 }
 
+.buttonsContainer-events {
+    padding: 5px;
+    display: inline-grid;
+    justify-content: start;
+    gap: 1em;
+}
+
 .topContainerUpper-events {
     /* width: 681px;
     height: auto;

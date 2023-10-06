@@ -109,20 +109,15 @@
             </div>
         </div>
         <div id="carrer-opp">
-            {%
-                include "components/_rectangleBox.twig" with {
-                    background: "#124F29",
-                    titleColor: "#FFF",
-                    infoColor: "#FFF",
-                    title: entry.teamrectitle,
-                    info: entry.teamRecInfo,
-                    button: entry.teamRecButton,
-                    button2: entry.teamRecButton2,
-                    width: "100%",
-                    herf: entry.teamRecButtonLink,
-                    herf2: entry.teamRecButton2Link
-                }
-            %}
+                {%
+                    include "components/_careerButtonBox.twig" with {
+                        background: "#124F29",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: entry.teamrectitle,
+                        info: entry.teamRecInfo,
+                    }
+                %}
         </div>
 
 
