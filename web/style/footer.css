@@ -48,13 +48,25 @@ footer {
     padding-right: 10%;
 }
 .footer-left {
-    width: 50%;
     display: flex;
     flex-direction: row;
 }
-/* .footer-right{
-    width: 50%
-} */
+.footer-middle {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.footer-topmiddle{
+    display: none;
+}
+.socialLogo-footer{
+    width: 40px;
+    height: 40px;
+
+    padding: 0px 10px;
+    margin-bottom: 10px;
+}
 .footer-vl {
     margin-left: 20px;
     margin-right: 20px;
@@ -183,6 +195,19 @@ footer {
 .pcHr{
     display: block;
 }
+@media screen and (max-width: 1440px) {
+    .footer-topmiddle{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+
+        padding-top: 32px;
+    }
+    .footer-middle{
+        display: none;
+    }
+}
 @media screen and (max-width: 1200px) {
 .topFooter nav ul{
         flex-direction: column;
@@ -221,6 +246,22 @@ footer {
         display: flex;
         align-items: center;
         justify-content: center;
+    }
+    .footer-topmiddle{
+        display: none;
+    }
+    .footer-middle{
+        width: auto;
+        flex-direction: row;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding-bottom: 32px;
+    }
+    .socialLogo-footer{
+        width: 40px;
+        height: 40px;
     }
     .mobileHr{
         display: block;

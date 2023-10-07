@@ -30,10 +30,10 @@
                         <div class="topContainerTitle-seeker" style="color: #fff;">
                             {{entry.eventsInfo}}
                         </div>
-                        <a href={{entry.eventsButtonLink}} target="_blank">
+                        <a href={{entry.seekersButtonLink}} target="_blank">
                             {%
                                 include "components/_primaryButton.twig" with {
-                                    name: entry.eventsButton,
+                                    name: entry.seekersButton,
                                     buttonWidth: "335px"
                                 }
                             %}
@@ -56,10 +56,10 @@
                         <div class="topContainerTitle-seekerMobile" style="color: #fff">
                             {{entry.eventsInfo}}
                         </div>
-                        <a href={{entry.eventsButtonLink}} target="_blank">
+                        <a href={{entry.seekersButtonLink}} target="_blank">
                             {%
                                 include "components/_primaryButton.twig" with {
-                                    name: entry.eventsButton,
+                                    name: entry.seekersButton,
                                     buttonWidth: ""
                                 }
                             %}
