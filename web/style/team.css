@@ -104,6 +104,22 @@
     min-width:  320px;
     max-width: 320px;
     min-height: 320px;
+    max-height: 380px;
+
+    padding: 10px 0px;
+  }
+  .responsive-team {
+    padding: 30px;
+    float: left;
+    width: 32.99999%;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+  }
+
+  .membersContainer{
+display: flex;
   }
 
 .gallery-team img {
@@ -140,16 +156,6 @@
     font-family: var( --font-family-roboto);
     font-size: 18px;
     letter-spacing: 0.75px;
-  }
-  
-.responsive-team {
-    padding: 30px;
-    float: left;
-    width: 32.99999%;
-    box-sizing: border-box;
-
-    display: flex;
-    justify-content: center;
   }
 
   .descContainer-team{

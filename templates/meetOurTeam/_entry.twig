@@ -23,8 +23,7 @@
             </div> #}
         </div>
 
-        <div class="teamContainer-team">
-
+        {# <div class="teamContainer-team">
             <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.15);">
                 <div>
                     <p class="leadershipUpperTitle-team">
@@ -50,8 +49,6 @@
                     {% endfor %}
                 </div>
             </div>
-
-            {# our staff #}
 
             <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.07);">
                 <div>
@@ -79,8 +76,6 @@
                 </div>
             </div>
 
-            {# trustees #}
-
             <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.15);">
                 <div>
                     <p class="leadershipUpperTitle-team">
@@ -107,7 +102,41 @@
                     {% endfor %}
                 </div>
             </div>
+        </div> #}
+
+        <div class="teamContainer-team">
+            {% for department in entry.teamDepartments.all() %}
+                <div class="leadershipUpperContainer-team" style="background-color: {{department.departmentColor}}">
+                    <div>
+                        <p class="leadershipUpperTitle-team">
+                            {{department.departmentTitle}}
+                        </p>
+                    </div>
+                    <div 
+                        class="leadership-team" 
+                        {# id="leadership-team-leader" #}
+                    >
+                        {% for member in department.underDepartment.all() %}
+                                <div class="responsive-team">
+                                    <div class="gallery-team">
+                                            {% set memberPhoto = member.memberPhoto.one() %}
+                                            <img src="{{memberPhoto.url}}" alt="{{member.leadershipName}}">
+                                            <div class="descContainer-team">
+                                                <div style="padding-top: 10px;">
+                                                    <div class="desc-team">{{member.memberName}}</div>
+                                                    <div class="desc-team2">{{member.memberPosition}}</div>
+                                                    <div class="desc-team3">{{member.memberComp}}</div>
+                                                </div>
+                                                <i class="fa fa-envelope"></i>
+                                            </div>
+                                    </div>
+                                </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            {% endfor %}
         </div>
+
         <div id="carrer-opp">
                 {%
                     include "components/_careerButtonBox.twig" with {

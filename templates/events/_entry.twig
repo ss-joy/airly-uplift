@@ -22,21 +22,23 @@
                         </p>
                     </div>
                     <div class="topContainer-events">
-                        <div class="topContainerTitle-events" style="color: #fff">
-                            {{entry.eventsInfo}}
-                        </div>
-                        {% for buttons in entry.eventButtons.all() %}
-                            <div class="buttonsContainer-events">
-                                <a href={{buttons.eventButtonLink}} target="_blank">
-                                    {%
-                                        include "components/_primaryButton.twig" with {
-                                            name: buttons.eventButtonTitle,
-                                            buttonWidth: ""
-                                        }
-                                    %}
-                                </a>
+                        <div>
+                            <div class="topContainerTitle-events" style="color: #fff">
+                                {{entry.eventsInfo}}
                             </div>
-                        {% endfor %}
+                            {% for buttons in entry.eventButtons.all() %}
+                                <div class="buttonsContainer-events">
+                                    <a href={{buttons.eventButtonLink}} target="_blank">
+                                        {%
+                                            include "components/_primaryButton.twig" with {
+                                                name: buttons.eventButtonTitle,
+                                                buttonWidth: ""
+                                            }
+                                        %}
+                                    </a>
+                                </div>
+                            {% endfor %}
+                        </div>
                     </div>
                 </div>
 
