@@ -16,93 +16,7 @@
                     <img src="{{teamHeroImage.url}}" alt="Impact" class="image">
                 </div>
             </div>
-            {# <div class="topContainerUpper-team">
-                <p class="topContainerUpperTitle-team" style="color: #fff">
-                    Meet our Team
-                </p>
-            </div> #}
         </div>
-
-        {# <div class="teamContainer-team">
-            <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.15);">
-                <div>
-                    <p class="leadershipUpperTitle-team">
-                        {{entry.leadershipTeamTitle}}
-                    </p>
-                </div>
-
-                <div class="leadership-team" id="leadership-team-leader">
-                    {% for member in entry.leadershipMembers.all() %}
-                        {% set leadershipPhoto = member.leadershipPhoto.one() %}
-                        <div class="responsive-team">
-                            <div class="gallery-team">
-                                <img src="{{leadershipPhoto.url}}" alt="{{member.leadershipName}}">
-                                <div class="descContainer-team">
-                                    <div style="padding-top: 10px;">
-                                        <div class="desc-team">{{member.leadershipName}}</div>
-                                        <div class="desc-team2">{{member.leadershipPosition}}</div>
-                                    </div>
-                                    <i class="fa fa-envelope"></i>
-                                </div>
-                            </div>
-                        </div>
-                    {% endfor %}
-                </div>
-            </div>
-
-            <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.07);">
-                <div>
-                    <p class="leadershipUpperTitle-team">
-                        {{entry.staffTeamTitle}}
-                    </p>
-                </div>
-
-                <div class="leadership-team">
-                    {% for staff in entry.staffMembers.all() %}
-                        {% set staffPhoto = staff.staffPhoto.one() %}
-                        <div class="responsive-team">
-                            <div class="gallery-team">
-                                <img src="{{staffPhoto.url}}" alt="{{staff.staffName}}">
-                                <div class="descContainer-team">
-                                    <div style="padding-top: 10px;">
-                                        <div class="desc-team">{{staff.staffName}}</div>
-                                        <div class="desc-team2">{{staff.staffPosition}}</div>
-                                    </div>
-                                    <i class="fa fa-envelope"></i>
-                                </div>
-                            </div>
-                        </div>
-                    {% endfor %}
-                </div>
-            </div>
-
-            <div class="leadershipUpperContainer-team" style="background-color: rgba(34, 174, 73, 0.15);">
-                <div>
-                    <p class="leadershipUpperTitle-team">
-                        {{entry.trusteesTeamTitle}}
-                    </p>
-                </div>
-
-                <div class="leadership-team">
-                    {% for trustee in entry.trustees.all() %}
-                        {% set trusteePhoto = trustee.trusteePhoto.one() %}
-                        <div class="responsive-team">
-                            <div class="gallery-team">
-                                <img src="{{trusteePhoto.url}}" alt="{{trustee.trusteeName}}">
-                                <div class="descContainer-team">
-                                    <div style="padding-top: 10px;">
-                                        <div class="desc-team">{{trustee.trusteeName}}</div>
-                                        <div class="desc-team2">{{trustee.trusteePosition}}</div>
-                                        <div class="desc-team3">{{trustee.trusteeComp}}</div>
-                                    </div>
-                                    <i class="fa fa-envelope"></i>
-                                </div>
-                            </div>
-                        </div>
-                    {% endfor %}
-                </div>
-            </div>
-        </div> #}
 
         <div class="teamContainer-team">
             {% for department in entry.teamDepartments.all() %}
@@ -112,15 +26,12 @@
                             {{department.departmentTitle}}
                         </p>
                     </div>
-                    <div 
-                        class="leadership-team" 
-                        {# id="leadership-team-leader" #}
-                    >
+                    <div class="leadership-team">
                         {% for member in department.underDepartment.all() %}
                                 <div class="responsive-team">
                                     <div class="gallery-team">
                                             {% set memberPhoto = member.memberPhoto.one() %}
-                                            <img src="{{memberPhoto.url}}" alt="{{member.leadershipName}}">
+                                            <img src="{{memberPhoto.url}}" alt="{{member.memberName}}">
                                             <div class="descContainer-team">
                                                 <div style="padding-top: 10px;">
                                                     <div class="desc-team">{{member.memberName}}</div>

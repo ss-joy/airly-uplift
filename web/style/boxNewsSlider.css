@@ -22,7 +22,8 @@
 
 .boxNewsContainer img {
   width: 100%;
-  object-fit: fill;
+  object-fit: cover;
+  height: 405px;
 }
 
 .boxNewsInfo {
