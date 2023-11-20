@@ -140,18 +140,6 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 2f90bef3-5f9b-4fc5-8ba2-a8fcfefc227b # Home Box Image 01
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 33503841-3633-40f1-ac7c-87d016987676
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
             fieldUid: 0cf31715-4d0c-47f2-b3b5-640a947f2339 # Home Box 02 Title
             instructions: null
             label: null
@@ -183,18 +171,6 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 42af6e8d-dc05-4223-b498-b1b6bcc28952
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 3257c178-bf23-416c-82aa-805ef08ac126 # Home Box Image 02
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: b6bd1677-42d8-415e-ac1b-4632d9cecb42
             userCondition: null
             warning: null
             width: 100
@@ -236,6 +212,54 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 2f90bef3-5f9b-4fc5-8ba2-a8fcfefc227b # Home Box Image 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 33503841-3633-40f1-ac7c-87d016987676
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Boxes 1'
+        uid: 3ed9f382-f99c-4c77-a6b4-2fbcf33d92b2
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 6333fdc5-f1d7-4bfe-b462-93d56f0cc110 # Home Rectangle Box 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6d4cc6b2-0075-44b2-8207-fcee24fe33ba
+            userCondition: null
+            warning: null
+            width: 100
+        name: ReactangleBox01
+        uid: 5daf797c-da98-4039-b056-c4f8bf8bf89c
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 3257c178-bf23-416c-82aa-805ef08ac126 # Home Box Image 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b6bd1677-42d8-415e-ac1b-4632d9cecb42
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 357cbb68-4456-49ce-8cfe-33e1b4360a31 # Home Box 04 Tite
             instructions: null
             label: null
@@ -270,36 +294,12 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-          -
-            elementCondition: null
-            fieldUid: c551044a-f388-4440-992c-f199489e9157 # Home video slider
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 884c9ada-a57c-4fcd-bcc0-876c490fe2db
-            userCondition: null
-            warning: null
-            width: 100
-        name: Boxes
+        name: 'Boxes 2'
         uid: 4d6d5890-d816-4d24-bfd3-0bd0a320dc8b
         userCondition: null
       -
         elementCondition: null
         elements:
-          -
-            elementCondition: null
-            fieldUid: 6333fdc5-f1d7-4bfe-b462-93d56f0cc110 # Home Rectangle Box 01
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 6d4cc6b2-0075-44b2-8207-fcee24fe33ba
-            userCondition: null
-            warning: null
-            width: 100
           -
             elementCondition: null
             fieldUid: feadaf77-d256-4017-bf90-55f9d9629d5e # Home Rectangle Box 02 Title
@@ -338,6 +338,24 @@ fieldLayouts:
             width: 100
         name: 'Rectangle Boxes'
         uid: 506dc79c-a098-46e4-927a-ffde62abf352
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c551044a-f388-4440-992c-f199489e9157 # Home video slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 884c9ada-a57c-4fcd-bcc0-876c490fe2db
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Video slide'
+        uid: d82ed3ae-1996-4d4c-b1d2-cf6e3ba7df3f
         userCondition: null
 handle: home
 hasTitleField: false

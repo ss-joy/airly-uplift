@@ -176,54 +176,36 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 9bbfef22-5c44-4a12-9667-e960ac7b98c0 # Team Rec Button
+            fieldUid: 939e78c6-eeba-4dab-a1e6-15761852ede1 # Career Opportunities
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 18313953-65fd-4cef-ab7a-77951965371e
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: c4974bfe-0e2b-484a-900f-a1b5517a5251 # Team Rec Button Link
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 431502e9-460d-4bc0-bd80-486140eae644
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: c617add3-77fa-4747-af41-77880e7a9b6f # Team Rec Button 2
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 9d864f7b-d575-4b63-9a26-ef0c86b6945e
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 4d8993e8-206c-48cc-80eb-9d3ca18abe21 # Team Rec Button2 Link
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 185faf7a-f615-4ed3-b855-22aa211b2ea6
+            uid: fb696d97-31db-4931-b1b7-14c715f58625
             userCondition: null
             warning: null
             width: 100
         name: 'Rectangle Box'
         uid: e34d0026-6144-4121-8137-7e72e7343cf7
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 6435ce16-7b33-45b1-b1e4-1cc6a6fd1438 # Team Departments
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 37c5a4c1-85ed-4c92-b2c6-26c3d9046e31
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Team Member'
+        uid: f3d612c8-7f30-4d79-8cac-ec1021efed65
         userCondition: null
 handle: meetOurTeam
 hasTitleField: false

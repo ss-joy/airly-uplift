@@ -74,7 +74,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: dede5404-73b0-4fd3-9c31-e0dc64fa7380 # Events Button
+            fieldUid: dede5404-73b0-4fd3-9c31-e0dc64fa7380
             instructions: null
             label: null
             required: false
@@ -86,13 +86,25 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 00d0c20a-fdf9-45b7-86d3-8bbbb6885353 # Events Button Link
+            fieldUid: 00d0c20a-fdf9-45b7-86d3-8bbbb6885353
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 290abe05-621e-4d0d-a801-4b2d18096874
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 997364be-a0e8-4ec6-850e-5a22a1012549 # Event Buttons
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: caf30e22-f333-401e-9d1c-bd712706729e
             userCondition: null
             warning: null
             width: 100

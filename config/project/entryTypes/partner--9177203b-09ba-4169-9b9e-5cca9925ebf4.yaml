@@ -86,18 +86,6 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: ec63fdf8-eeb5-46ca-b09c-8cfd68ea0ecb # Partner Box01 Button
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 51998e48-8a24-458a-8ef4-aea2821ad1e8
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
             fieldUid: d170e843-34ae-4689-8199-0418a60e2244 # Partner Box01 Info
             instructions: null
             label: null
@@ -105,6 +93,18 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 40e1d5ae-8217-4a48-889a-4354b58df864
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ec63fdf8-eeb5-46ca-b09c-8cfd68ea0ecb # Partner Box01 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 51998e48-8a24-458a-8ef4-aea2821ad1e8
             userCondition: null
             warning: null
             width: 100

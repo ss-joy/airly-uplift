@@ -1,0 +1,19 @@
+columnSuffix: hdkfojtq
+contentColumnType: text
+fieldGroup: 0db42896-73e5-4781-8726-c731712c3e81 # Job seeker
+handle: seekersButton
+instructions: 'Seekers -> Button'
+name: 'Seekers Button'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

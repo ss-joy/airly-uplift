@@ -1,0 +1,41 @@
+changedFieldIndicator: 887198686
+field: fbfd126a-c38d-4451-a56f-bffc729fce09
+fieldLayouts:
+  17fd9998-8ba5-4662-8afc-e3acb8a50532:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 3107a162-9c72-4f84-abbf-e2e0a2a59fc7 # Team Departments Title
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dbfbd5f2-6238-4c6d-a165-cdddb80af78f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 946a61f8-2026-40f5-b88b-58c6f0068160
+        userCondition: null
+fields:
+  3107a162-9c72-4f84-abbf-e2e0a2a59fc7: # Team Departments Title
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: teamDepartmentsTitle
+    instructions: 'Team Department Title'
+    name: 'Team Departments Title'
+    searchable: false
+    settings:
+      contentTable: '{{%matrixcontent_teamdepartmentstitle}}'
+      maxBlocks: null
+      minBlocks: null
+      propagationKeyFormat: null
+      propagationMethod: all
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Matrix

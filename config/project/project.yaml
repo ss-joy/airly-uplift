@@ -1,4 +1,4 @@
-dateModified: 1690356466
+dateModified: 1696845922
 email:
   fromEmail: rony120114@gmail.com
   fromName: uplift
@@ -51,7 +51,6 @@ meta:
     00ae3258-798b-4afc-b690-207f0a6f9078: 'Partner Image Box 02' # Partner Image Box 02
     0bf700ef-1759-4b15-ab6e-d790a0a6255a: 'Leadership Name' # Leadership Name
     0cf31715-4d0c-47f2-b3b5-640a947f2339: 'Home Box 02 Title' # Home Box 02 Title
-    00d0c20a-fdf9-45b7-86d3-8bbbb6885353: 'Events Button Link' # Events Button Link
     0d1d5563-a12d-4a02-8f0a-3e73b060874d: CommentsSliderText # CommentsSliderText
     0db42896-73e5-4781-8726-c731712c3e81: 'Job seeker' # Job seeker
     0ea6a112-be90-4efb-a7f6-69823bc9f8c7: 'Centennial Box Image 01' # Centennial Box Image 01
@@ -70,25 +69,30 @@ meta:
     2a14bfca-1663-49fd-be10-ef76762dece6: 'News List Button' # News List Button
     2a91634b-1134-4454-957d-bb1bc3782c4f: Info # Info
     2bf6cbc9-0f7a-480f-a957-4ddb83c43fd5: 'Header Navigation Item 02 Sub item 02' # Header Navigation Item 02 Sub item 02
+    2ceecfa4-35dc-4541-8d64-fcff5c9420db: 'Social Link' # Social Link
     2eac6721-b330-466c-8fb7-b82715cc4ac6: 'Hire Page Box01 Title' # Hire Page Box01 Title
     2eb2c4b7-9dda-4338-b86b-233718164264: 'Brand Photo' # Brand Photo
     2f90bef3-5f9b-4fc5-8ba2-a8fcfefc227b: 'Home Box Image 01' # Home Box Image 01
     3a6b7d03-c738-4e97-8010-6cf977200f16: Partner # Partner
     3aff6c04-105e-49dc-b5c2-4ae4fb898504: 'Home Box 02 Info' # Home Box 02 Info
     03b91700-afc4-4d7d-ab47-9fd1c0345706: 'Social Rectangle Box Button 01' # Social Rectangle Box Button 01
+    3c4c3cf3-8bfc-4b50-8fd7-0a88c2de97e8: 'Member Comp' # Member Comp
     03c682cd-ae7d-4138-a8ad-3b9e70c8743b: 'Hire Page Box03 Title' # Hire Page Box03 Title
     3e0e0007-fdf4-4229-a9ef-a714a57a0e5e: 'Hero Image Slider' # Hero Image Slider
     3e10afb1-7b85-411f-8bd7-5f5aeddde551: 'Box 02 Button 02 Destination' # Box 02 Button 02 Destination
     3ee53acc-a04b-4867-ab0f-3a990166f609: 'Hire Page Box02 Info' # Hire Page Box02 Info
+    3fb85d3f-0f62-41f3-994f-d6216f2b798a: 'Member Name' # Member Name
+    3fc133de-fa2d-4ba5-aa59-a18cfdc8fe1b: 'Seekers Button' # Seekers Button
     04ba9ce1-ad79-4826-ae9a-a9f175ad1305: 'Contact Right Box' # Contact Right Box
     4baa0dd4-7fdb-4abe-833b-35a84aaa530a: 'Service Table' # Service Table
     4c53eb76-affb-4dac-8f8e-335ea6a9add2: 'Service Title' # Service Title
     4c965511-7ca0-4f9c-83eb-2b8a7623f624: 'Centennial Box 02 Info' # Centennial Box 02 Info
-    4d8993e8-206c-48cc-80eb-9d3ca18abe21: 'Team Rec Button2 Link' # Team Rec Button2 Link
     4d415033-92b0-467c-b87d-74b1bc2e374b: 'Home Box 04 Info' # Home Box 04 Info
+    5a130dfa-3be0-42aa-bb25-de79fd5f82d3: 'Member Position' # Member Position
     5a718796-1959-4c09-9963-a7706bffce76: 'Centennial Box 01 Title' # Centennial Box 01 Title
     5b1b18d1-adbd-47ea-adc9-7ec08bf931d2: 'Header Navigation Item 02 Sub item 03' # Header Navigation Item 02 Sub item 03
     5b1e4371-233e-43ec-a1ca-42d68b33ae60: SiteName # SiteName
+    05b63202-9217-469c-9ceb-3ac67c613cf3: 'Career Opportunities Buttons' # Career Opportunities Buttons
     5caa7e1e-0a6a-4866-8b41-741a8eac8aa8: 'Impact Report URL' # Impact Report URL
     6a2b3658-1e25-4ae0-8726-1f5902e1890e: 'Hire Page Box03 Info' # Hire Page Box03 Info
     6a521f74-bc1d-4abf-a8a4-2a040bf021e5: 'About -> Meet Our Team' # About -> Meet Our Team
@@ -100,12 +104,16 @@ meta:
     6dc14d77-e0f3-4334-b45a-9ce23d1e963e: 'Hire Hero Image' # Hire Hero Image
     6ee1a16b-a6d6-4f7b-be80-5030c5ce1911: 'Report File' # Report File
     6f61b66f-f8f8-488e-8482-5c6b9613a35a: 'Rate 01' # Rate 01
+    6fb5188e-8e17-440a-a6b3-b35867cd3ac5: 'Department Color' # Department Color
     7ad2d7f2-c981-4647-89bf-5a5067f85fcc: 'Primary Button Destination' # Primary Button Destination
+    7b7c60a5-5f35-4538-b89c-5510825400ac: 'Event Button Title' # Event Button Title
     7b93094d-15cd-47bc-b679-ba8dee54962e: 'Home Box 01 info' # Home Box 01 info
     7bb2facb-17a4-437d-a365-5b53426cd1e4: 'History Rectangle Sub Title 02' # History Rectangle Sub Title 02
     7bfb0df1-9c31-49c4-a46c-57e9681a8245: 'Staff Team Title' # Staff Team Title
-    7d8df7f6-148c-4ffb-bf83-5db3d7d71c7d: 'Commenst Slider' # Commenst Slider
+    7c1b8a69-f16d-403e-8b67-6f2589afd9a0: 'Member Name' # Member Name
+    7d8df7f6-148c-4ffb-bf83-5db3d7d71c7d: 'Comments Slider' # Comments Slider
     07df8409-5874-4282-a8d1-415f419019cd: 'Leadership Team Title' # Leadership Team Title
+    7df49982-0fe0-484c-ac45-fc6aeb146816: 'Member Photo' # Member Photo
     7e127cf6-8655-4c74-bef1-578d19bf3d36: FormTitle # FormTitle
     7ff78df6-9a7a-4bb5-8735-d6559a894ac9: 'Seekers Que Info' # Seekers Que Info
     8add9d90-10ea-4167-bd55-2e34e5d7a4e9: Home # Home
@@ -115,20 +123,22 @@ meta:
     8be74a79-c736-419b-91d4-d7b37db5865c: 'News Image' # News Image
     8bfd3737-9105-4994-9922-f0867479ebb5: 'Table Title' # Table Title
     8cb7f789-a917-4d63-b3a7-502a27451ccb: 'Table  03' # Table  03
+    8cd2492a-b7c9-47fb-a63c-557ed572f90d: 'Department Title' # Department Title
     08e420ac-647a-4030-9faa-6c4a33d66669: 'Home Box 03 Title' # Home Box 03 Title
     8f4ce6a0-6a1e-424d-9afe-70fcdc0072a6: Centennial # Centennial
     9a00ee99-5de4-48e5-9b4b-44defd086a59: ReportTitle # ReportTitle
     9bb15dde-d119-4833-8dfe-f96331e4000b: Table01 # Table01
-    9bbfef22-5c44-4a12-9667-e960ac7b98c0: 'Team Rec Button' # Team Rec Button
     9c035df5-c020-42e7-8ec7-052f1f01b06e: videoLink # videoLink
     9c0931e6-ea21-495f-81de-e7ea7519ec20: checkItem # checkItem
     9c426ee3-b499-49b6-b873-a10afe01bc0c: newsDescription # newsDescription
     9c818102-bcf4-4bce-acb5-c60090aea66c: 'Centennial Box 01 Info' # Centennial Box 01 Info
     9d49baae-3461-4746-8728-cdddd4c35363: 'History Box Image 01' # History Box Image 01
+    09ebfc6d-aa57-4ccc-91d0-1791afc608a1: 'Under Department' # Under Department
     9eec6558-84a3-4b7f-bb3c-cbf86af47042: 'Home Boxes' # Home Boxes
     9f597737-cb2f-46b1-b5e8-4fbfdcecf412: 'Partner Box03 Info' # Partner Box03 Info
     12a2ae7f-7619-4f26-91a5-c6882c6c76b4: Footer # Footer
     17a0c17b-9e31-43f3-a355-f69c4bc4af3e: 'About us' # About us
+    24b44819-3fff-4da1-9ea9-6869c86888ca: 'Seekers Button Link' # Seekers Button Link
     24c38f3a-56be-4079-aede-0dbc418d3f1c: BlogList # BlogList
     24f7ece1-969e-4284-85f0-a42cd785dc9b: 'Home Box 03 Info' # Home Box 03 Info
     25b58eba-72ff-4559-97f6-adc1f53c4693: 'Footer Logo' # Footer Logo
@@ -138,6 +148,7 @@ meta:
     30fa358b-b5d4-4df2-9d90-870f23c7c62f: 'Events Image Hero' # Events Image Hero
     31acd6c7-3f2e-43d3-9967-ef43fb823ab4: 'Centennial Info' # Centennial Info
     32c03d41-331e-4100-8b9c-5ff8412332b3: Hire # Hire
+    33ca0b91-f1a4-4ea8-81fb-52d20a3f48e4: 'Social Logo' # Social Logo
     37b78756-a808-483e-8bd6-7706d1ec7066: logo # logo
     38f74adb-bd8d-4847-ae67-c1a850fc5398: 'History Rectangle Title' # History Rectangle Title
     39c49d66-534b-422e-b468-3f306aa7a0c2: 'Meet Our Team' # Meet Our Team
@@ -156,10 +167,14 @@ meta:
     76d4723f-a761-4a77-a4a8-69ee671c2b36: 'Trustees Team Title' # Trustees Team Title
     81a2f1ff-74c9-470d-b3ad-fb741f1b7694: 'Table Title' # Table Title
     82aa6592-613a-45df-ae96-e52a16921905: 'Home Box 04 Button' # Home Box 04 Button
+    82d407cf-ed8e-4ab1-b4b8-6ed1e9aa54a0: 'Member Comp' # Member Comp
     89e74226-43db-4bc5-b599-e4d2d04478a8: 'Team Rec Info' # Team Rec Info
+    91b3ca7f-9e9c-4e52-804c-50ba4cc0ec68: 'Member Name' # Member Name
+    92b27ec5-088c-461c-94cf-70e27c0847dc: 'Event Button Link' # Event Button Link
     92c614d4-917c-4be0-88c5-0a2776a77c82: 'Header  Navigation Item 04' # Header  Navigation Item 04
     93a3f275-e0e3-4ac5-8f51-2ca9aa1f86a8: 'Header Navigation Item 02' # Header Navigation Item 02
     97a04d13-c65f-40dc-a670-0e66f14a3661: Centennial # Centennial
+    187fb67c-076a-4ab8-9cf2-f4d928b41ec8: 'Department Name' # Department Name
     190ca5d3-b98f-42e3-becb-15babe1261c4: 'History Rectangle Sub Title 01' # History Rectangle Sub Title 01
     213f81a2-b0ac-4624-92a6-220e6cc3eb6c: 'History Financial Forms ' # History Financial Forms 
     220d710c-344d-4076-bc17-14e0069d72e8: Phone # Phone
@@ -178,9 +193,11 @@ meta:
     612e2406-5c6d-46be-b494-26f7aeb0a004: 'Hire Page Table Info02' # Hire Page Table Info02
     662b1da9-573b-4936-a1a7-a207071623d7: 'Empowerment Link' # Empowerment Link
     678c450e-560d-4634-8cf5-ba0151cd116f: PartnerHeroTitle # PartnerHeroTitle
+    683ff16e-2e24-47ea-80ca-37105bd53e49: 'Career Opportunities Button Link' # Career Opportunities Button Link
     698ff88e-c47a-4f27-bbcc-818ad839b699: 'Hire Page Table' # Hire Page Table
     717c9fbd-b25b-472b-8e26-606374080c75: 'Table 04' # Table 04
     728cea31-8404-457a-95ca-285f12b2929d: 'Our Partner' # Our Partner
+    730ec8ba-acae-4bd5-9ea1-79567a50cdc0: 'Member Position' # Member Position
     750d4973-aa95-40f3-8163-284e074e8a7f: 'Inside Table' # Inside Table
     806b0ed1-98f5-4932-8329-cd1d7d3a29cb: 'Leadership Photo' # Leadership Photo
     851c5dec-c92a-4cd9-bcb2-97a0bd895821: 'Partner Box 04 Button' # Partner Box 04 Button
@@ -188,19 +205,25 @@ meta:
     853bd307-abbb-4eac-9c46-8f3276b2e671: 'Footer Subsricbe Text' # Footer Subsricbe Text
     886b6f18-cc68-4c82-840f-de0e19bfbf9e: 'Hire Page Box03 Button' # Hire Page Box03 Button
     901f3752-1c3e-4975-9d6e-b88b6eda5a19: 'Trustee Comp' # Trustee Comp
+    939e78c6-eeba-4dab-a1e6-15761852ede1: 'Career Opportunities' # Career Opportunities
     952b050e-0cdd-4794-9c96-03b186a50713: Partner # Partner
     989b97ad-2fd4-4737-8ef1-dcb714e4adc6: 'Events Title' # Events Title
     994b6da3-661a-424e-ae8c-dbba06c1f9db: 'Job Seeker' # Job Seeker
     1044e65d-7c92-441b-b37c-f10f4dbb9807: 'Head Title' # Head Title
     01452eca-ab56-4b31-9698-4545865a8b35: 'Hire Page Info' # Hire Page Info
     1550e0fd-e925-40c8-ab03-7ff8eb121a3d: 'Home Slider SecondaryButton' # Home Slider SecondaryButton
+    3107a162-9c72-4f84-abbf-e2e0a2a59fc7: 'Team Departments Title' # Team Departments Title
     3257c178-bf23-416c-82aa-805ef08ac126: 'Home Box Image 02' # Home Box Image 02
     3584a3ea-3d56-496d-9077-ee9eaceed1c7: 'Nav Destination' # Nav Destination
     4035c2e2-1aed-493a-a0f6-768334e5514a: ImagesSLider # ImagesSLider
+    4787dc31-32fc-4c04-af0d-6d65f9d7e31b: 'Event Button' # Event Button
     5424e857-08c3-4c74-8d74-88c43790800a: 'Right Title' # Right Title
     5580a503-907e-4800-93e1-07dcdfcab41e: 'Centennial Box Image 02' # Centennial Box Image 02
     6333fdc5-f1d7-4bfe-b462-93d56f0cc110: 'Home Rectangle Box 01' # Home Rectangle Box 01
+    6351f2af-80bf-4e62-b66c-ddd833a60e33: 'Career Opportunities Button Title' # Career Opportunities Button Title
+    6435ce16-7b33-45b1-b1e4-1cc6a6fd1438: 'Team Departments' # Team Departments
     06804c20-b882-49f6-88a3-f2e8d83955ff: Trustee # Trustee
+    7144cb25-e3f2-43a7-a2fa-e6731df171cb: 'Social Links' # Social Links
     7702b9e9-a93c-47b8-828b-574afd614238: 'Hero Slider' # Hero Slider
     8576f9a9-e710-46cd-9d9f-fd3230ff224d: 'Financial Forms' # Financial Forms
     8657a27e-96f1-4acc-ba52-8e092eaa3722: partner # partner
@@ -211,6 +234,7 @@ meta:
     030127d9-6701-440d-900a-9f197fa61427: 'Social Box' # Social Box
     34739c2f-b761-4831-85f8-618436a6dfe7: 'Partner Image Box 04' # Partner Image Box 04
     54182b8b-cadd-4f51-9811-2f86e96b712d: 'Home Box 02 Button' # Home Box 02 Button
+    64052bca-5bcc-433a-b2ab-2344d88167e1: 'Department Name' # Department Name
     289524cd-bd8a-4dc9-93bd-0306b0104145: 'Social Rectangle Box Button 02' # Social Rectangle Box Button 02
     306351ab-7b1d-43d4-8c69-6c1160fdd986: 'Hire Brands' # Hire Brands
     373873e6-ee68-4a10-831e-840fb827c65d: 'Comments Ref' # Comments Ref
@@ -221,7 +245,9 @@ meta:
     614032f4-87ac-4a5c-81dc-5aa40706264e: Events # Events
     648249e0-ce41-4cf4-a801-740d94150b2a: 'History Box 01 Button' # History Box 01 Button
     679401ce-2452-4356-b3cb-0612e8141787: InfoBotton # InfoBotton
+    997364be-a0e8-4ec6-850e-5a22a1012549: 'Event Buttons' # Event Buttons
     1942745f-76fd-4b4f-b2d5-a4db533fe625: 'Partner Image Box 01' # Partner Image Box 01
+    02108892-b089-41c2-93a8-5409697788ba: 'Member Photo' # Member Photo
     3088393c-e29e-49c6-b805-02f0578d1fbe: 'News List Title' # News List Title
     5112575e-3d65-427f-b3d4-15c54f7494f1: Events # Events
     6013367d-c48a-47f7-bfd4-0051c64da8a4: 'History Box 02 Title' # History Box 02 Title
@@ -240,6 +266,7 @@ meta:
     a56ed381-875a-416c-acc2-8dd71edcc8c1: 'Contact US' # Contact US
     ab25481a-a6de-43b2-ac60-c138ed7629ce: LeftTitle # LeftTitle
     abca28c8-cb03-4f34-b9bc-959b423c03e9: 'Contact Right Side' # Contact Right Side
+    abdbb39e-05e9-4f9a-95fe-1a364bbb8fc8: 'Member Position' # Member Position
     ae521737-8cd1-4c27-b808-17f6a0be753a: 'Hire Page Table Info' # Hire Page Table Info
     aec96b4e-7e90-4502-8841-49b3168414f8: team # team
     af9cf060-bf58-43f1-9904-06108a4b79f0: 'History Box Image 02' # History Box Image 02
@@ -262,8 +289,7 @@ meta:
     c0407ec1-92b4-4c7f-98dd-290c00381058: 'Partner Box03 Buttom' # Partner Box03 Buttom
     c4b347bb-2ca5-4d85-9b5f-b3a433db3698: 'About us' # About us
     c8dc8286-d7b8-436c-aac1-9e0622a0fb5f: Common # Common
-    c617add3-77fa-4747-af41-77880e7a9b6f: 'Team Rec Button 2' # Team Rec Button 2
-    c4974bfe-0e2b-484a-900f-a1b5517a5251: 'Team Rec Button Link' # Team Rec Button Link
+    c9958cb9-d504-4733-b49c-bab3e3666118: 'Team Member' # Team Member
     c32920ed-c914-4e0c-8fbd-0e346de91b0e: Trustees # Trustees
     c551044a-f388-4440-992c-f199489e9157: 'Home video slider' # Home video slider
     c1921940-2b7d-4a21-a112-200869e357be: 'Header Navigation Item 02 Sub item 01' # Header Navigation Item 02 Sub item 01
@@ -271,6 +297,7 @@ meta:
     ca8627f0-18b1-4f06-a694-d7bfe34e9edb: Comments # Comments
     cae8a90e-bee6-47cd-bd9a-2cea52c084db: 'History Box 02 Button 01' # History Box 02 Button 01
     cc3235b6-cd63-474e-a89b-48d7bd8af0a9: Common # Common
+    cf475a1f-036c-4fb6-a90f-aa374d14cdf5: 'Member Photo' # Member Photo
     cf724944-a6b0-439d-9492-e97e9ef78e5e: 'Financial Reports' # Financial Reports
     d0c3c124-665b-43d3-8440-54170983c962: 'Partner Box 04 Info' # Partner Box 04 Info
     d2d32490-9812-427d-a19b-e2b2cc752e74: 'Staff Name' # Staff Name
@@ -286,8 +313,10 @@ meta:
     dcad01b9-3ace-4e59-8ca2-cde03455cd6f: 'Trustee Position' # Trustee Position
     de3a113c-0448-4c7a-bd17-152a88f38d3f: 'Rate 02' # Rate 02
     de8961bd-6902-4a6f-8ea6-c8b1994c3bb9: 'Hire Image Box 01' # Hire Image Box 01
-    dede5404-73b0-4fd3-9c31-e0dc64fa7380: 'Events Button' # Events Button
     e2e753e8-3e98-407b-aca9-7982e2a355cf: Address # Address
+    e3d70996-bb68-4c6e-aca7-186b79916646: 'Member Comp' # Member Comp
+    e6d2306c-b562-422d-b0e7-709b78c3c07a: 'Team Department' # Team Department
+    e7ca23a9-bfb4-4112-b55b-c747e9ae4101: 'Social Link' # Social Link
     e8f00de8-8ff7-49a0-8099-41e6f80a1994: 'Comments Ref2' # Comments Ref2
     e77f1a07-109b-47ea-abc2-ff7fc0505a16: newspost # newspost
     e80bdcfc-4f11-4302-838f-8ba44de11a13: 'Home Box 01 Title' # Home Box 01 Title

@@ -31,6 +31,24 @@ fieldLayouts:
         name: URL
         uid: d48ec27e-ac29-49ec-aa73-24ad93224514
         userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7144cb25-e3f2-43a7-a2fa-e6731df171cb # Social Links
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b07fc5bf-7d76-4fbe-a3e5-f353179ee62e
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Social link'
+        uid: 1cce127f-bb24-497a-ba3e-6f991afb5668
+        userCondition: null
 handle: common
 name: Common
 sortOrder: 5

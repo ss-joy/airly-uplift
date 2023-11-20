@@ -1,0 +1,103 @@
+field: 7144cb25-e3f2-43a7-a2fa-e6731df171cb # Social Links
+fieldLayouts:
+  5c73f6e3-7671-4d96-909d-95ae85365aca:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 33ca0b91-f1a4-4ea8-81fb-52d20a3f48e4 # Social Logo
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 22ec3b01-1585-4928-9e21-129155b463e0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2ceecfa4-35dc-4541-8d64-fcff5c9420db # Social Link
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e117fa9d-255d-44db-975c-e421514f2d48
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 193ce31e-ce8f-4296-a32d-d81ceb6b8314
+        userCondition: null
+fields:
+  2ceecfa4-35dc-4541-8d64-fcff5c9420db: # Social Link
+    columnSuffix: aafzfekb
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: socialLink
+    instructions: 'Social media link'
+    name: 'Social Link'
+    searchable: false
+    settings:
+      maxLength: 255
+      types:
+        - url
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
+  33ca0b91-f1a4-4ea8-81fb-52d20a3f48e4: # Social Logo
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: socialLogo
+    instructions: 'Social media logo'
+    name: 'Social Logo'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:37b78756-a808-483e-8bd6-7706d1ec7066' # logo
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Asset
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\assets\AssetCondition
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:37b78756-a808-483e-8bd6-7706d1ec7066' # logo
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: socialLink
+name: 'Social Link'
+sortOrder: 1

@@ -1,0 +1,73 @@
+field: 939e78c6-eeba-4dab-a1e6-15761852ede1 # Career Opportunities
+fieldLayouts:
+  c231a8cf-30fe-4a0b-a5ac-99e4566bd78a:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 6351f2af-80bf-4e62-b66c-ddd833a60e33 # Career Opportunities Button Title
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 85ad8a0c-d1fa-49ed-8f05-2ff86ed4a35d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 683ff16e-2e24-47ea-80ca-37105bd53e49 # Career Opportunities Button Link
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 351b095a-ca0c-4942-be9e-0c0a8e4d469b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: f0c0d4bb-35b0-47d6-83d8-9dafad2fefd8
+        userCondition: null
+fields:
+  683ff16e-2e24-47ea-80ca-37105bd53e49: # Career Opportunities Button Link
+    columnSuffix: ifdpjpff
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: careerButtonLink
+    instructions: 'Button link'
+    name: 'Career Opportunities Button Link'
+    searchable: false
+    settings:
+      maxLength: 255
+      types:
+        - url
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
+  6351f2af-80bf-4e62-b66c-ddd833a60e33: # Career Opportunities Button Title
+    columnSuffix: shndoriu
+    contentColumnType: text
+    fieldGroup: null
+    handle: careerButtonTitle
+    instructions: 'Button title '
+    name: 'Career Opportunities Button Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: careerOpportunitiesButtons
+name: 'Career Opportunities Buttons'
+sortOrder: 1

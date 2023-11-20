@@ -47,6 +47,16 @@
     <div>
     <hr class="pcHr" style="width:80%;text-align:center;">
     <hr class="mobileHr2" style="width:90%;text-align:center;">
+            <div class="footer-topmiddle">
+            {% for setSocialLink in common.socialLinks.all() %}
+                {% set setSocialLogo = setSocialLink.socialLogo.one() %}
+                <div>
+                    <a href="{{setSocialLink.socialLink}}" target="_blank" rel="noopener noreferrer">
+                        <img src="{{setSocialLogo.url}}" alt="Impact" class="socialLogo-footer">
+                    </a>
+                </div>
+            {% endfor %}
+        </div>
     <div class="bottomFooter">
         <div class="footer-left">
             <div class="footer-logo">
@@ -58,11 +68,24 @@
                 <a>
                     {{footer.footeraddress}}
                 </a>
-                 <a class="copyrightMobile">
+                <a class="copyrightMobile">
                     {{footer.footerCopyrightText}}
                 </a>
             </div>
         </div>
+        
+        {# social  #}
+        <div class="footer-middle">
+            {% for setSocialLink in common.socialLinks.all() %}
+                {% set setSocialLogo = setSocialLink.socialLogo.one() %}
+                <div>
+                    <a href="{{setSocialLink.socialLink}}" target="_blank" rel="noopener noreferrer">
+                        <img src="{{setSocialLogo.url}}" alt="Impact" class="socialLogo-footer">
+                    </a>
+                </div>
+            {% endfor %}
+        </div>
+        
         <hr class="mobileHr" style="width:100%;text-align:center;">
         <div class="footer-right">
             <a style="padding-bottom: 5px">

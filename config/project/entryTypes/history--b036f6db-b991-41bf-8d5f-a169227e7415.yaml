@@ -41,18 +41,6 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            elementCondition: null
-            fieldUid: f1062769-23d3-49db-b696-eed61c371d8b
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 76872428-1eb2-49bb-ba99-9f25ad8ecdf6
-            userCondition: null
-            warning: null
-            width: 100
-          -
             autocapitalize: true
             autocomplete: false
             autocorrect: true
@@ -80,48 +68,6 @@ fieldLayouts:
             width: 100
         name: Hero
         uid: a3c02119-6e89-45de-8fd2-f2aad883f9ac
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
-            fieldUid: 38f74adb-bd8d-4847-ae67-c1a850fc5398 # History Rectangle Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: e45b5933-d928-459f-8e8e-a90ca540253a
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 190ca5d3-b98f-42e3-becb-15babe1261c4 # History Rectangle Sub Title 01
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 86f6537b-62cf-496c-b142-e97b4efb9ad3
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 7bb2facb-17a4-437d-a365-5b53426cd1e4 # History Rectangle Sub Title 02
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 5fc08017-6c21-4495-a167-9e6ec1255540
-            userCondition: null
-            warning: null
-            width: 100
-        name: 'Rectangle Box'
-        uid: 4f6afbad-17b3-4524-b5a8-683ac979663c
         userCondition: null
       -
         elementCondition: null
@@ -284,6 +230,48 @@ fieldLayouts:
             width: 100
         name: Boxes
         uid: 81118ab3-4776-4c32-8299-76e619504acb
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 38f74adb-bd8d-4847-ae67-c1a850fc5398 # History Rectangle Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e45b5933-d928-459f-8e8e-a90ca540253a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 190ca5d3-b98f-42e3-becb-15babe1261c4 # History Rectangle Sub Title 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 86f6537b-62cf-496c-b142-e97b4efb9ad3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7bb2facb-17a4-437d-a365-5b53426cd1e4 # History Rectangle Sub Title 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5fc08017-6c21-4495-a167-9e6ec1255540
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Rectangle Box'
+        uid: 4f6afbad-17b3-4524-b5a8-683ac979663c
         userCondition: null
       -
         elementCondition: null
