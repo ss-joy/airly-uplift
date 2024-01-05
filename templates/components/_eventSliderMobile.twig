@@ -1,0 +1,67 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/imageSlider.css" type="text/css">
+{% endblock %}
+
+<div class="eventSliderContainer">
+  <div class="leftContainer-eventsMobile">
+    <div class="topContainerUpper-eventsMobile">
+        <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
+            {{ entry.eventsTitle }}
+        </p>
+    </div>
+    <div class="topContainer-eventsMobile">
+     <div>
+        <div class="topContainerTitle-eventsMobile" style="color: #fff">
+          {% for infos in entry.eventHeroInfo.all() %}
+            <div class="eventSlidesM">
+              {{infos.eventInfo}}
+            </div>
+          {% endfor %}
+        </div>
+
+        {% for buttons in entry.eventButtons.all() %}
+        <div class="buttonsContainer-events">
+            <a href="{{ buttons.eventButtonLink }}" target="_blank">
+                {%
+                    include "components/_primaryButton.twig" with {
+                        name: buttons.eventButtonTitle,
+                        buttonWidth: ""
+                    }
+                %}
+            </a>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="eventSliderBox">
+      <a class="eventPrev" onclick="plusSlidesM(-1)">&#10094;</a>
+      <a class="eventNext" onclick="plusSlidesM(1)">&#10095;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  let slideIndexM = 1;
+  showSlidesM(slideIndexM);
+
+  // Next/previous controls
+  function plusSlidesM(n) {
+    showSlidesM(slideIndexM += n);
+  }
+
+  // Thumbnail image controls
+  function currentSlideM(n) {
+    showSlidesM(slideIndexM = n);
+  }
+
+  function showSlidesM(n) {
+    let i;
+    let slidesM = document.getElementsByClassName("eventSlidesM");
+    if (n > slidesM.length) {slideIndexM = 1}
+    if (n < 1) {slideIndexM = slidesM.length}
+    for (i = 0; i < slidesM.length; i++) {
+      slidesM[i].style.display = "none";
+    }
+    slidesM[slideIndexM-1].style.display = "block";
+  }
+</script>

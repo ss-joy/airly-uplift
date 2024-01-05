@@ -1,0 +1,67 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/imageSlider.css" type="text/css">
+{% endblock %}
+
+<div class="eventSliderContainer">
+  <div>
+    <div class="topContainerUpper-events">
+        <p class="topContainerUpperTitle-events" style="color: #fff">
+            {{entry.eventsTitle}}
+        </p>
+    </div>
+    <div class="topContainer-events">
+      <div>
+        <div class="topContainerTitle-events" style="color: #fff">
+          {% for infos in entry.eventHeroInfo.all() %}
+            <div class="eventSlides">
+              {{infos.eventInfo}}
+            </div>
+          {% endfor %}
+        </div>
+        
+        {% for buttons in entry.eventButtons.all() %}
+            <div class="buttonsContainer-events">
+                <a href={{buttons.eventButtonLink}} target="_blank">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: buttons.eventButtonTitle,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+            </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="eventSliderBox">
+      <a class="eventPrev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="eventNext" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  let slideIndex = 1;
+  showSlides(slideIndex);
+
+  // Next/previous controls
+  function plusSlides(n) {
+    showSlides(slideIndex += n);
+  }
+
+  // Thumbnail image controls
+  function currentSlide(n) {
+    showSlides(slideIndex = n);
+  }
+
+  function showSlides(n) {
+    let i;
+    let slides = document.getElementsByClassName("eventSlides");
+    if (n > slides.length) {slideIndex = 1}
+    if (n < 1) {slideIndex = slides.length}
+    for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+    }
+    slides[slideIndex-1].style.display = "block";
+  }
+</script>

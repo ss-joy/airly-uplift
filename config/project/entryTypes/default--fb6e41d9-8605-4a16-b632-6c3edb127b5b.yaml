@@ -35,7 +35,7 @@ fieldLayouts:
             fieldUid: 3088393c-e29e-49c6-b805-02f0578d1fbe # News List Title
             instructions: null
             label: null
-            required: false
+            required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: d80b16d3-0903-4f3d-9dd1-d965c300953f
@@ -87,18 +87,6 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 256e7034-3026-432f-93e4-9966b25b1dd5
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: e9c2f08e-f4e2-4704-88d7-d695c1cd0c07
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: cdefdf87-1ea3-420c-b518-2df6aa053b52
             userCondition: null
             warning: null
             width: 100

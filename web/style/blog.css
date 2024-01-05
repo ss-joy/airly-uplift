@@ -61,6 +61,7 @@
   padding: 10px;
   padding-left: 150px;
   padding-right: 150px;
+  width: auto;
 
   color: #000;
   font-family: var( --font-family-roboto);
@@ -92,8 +93,48 @@
 .blogPostNewsContainer img{
   max-width: 100%; height: auto;
 }
-  
 
+.eventPostDateContainerBackground{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+  
+.eventPostDateContainer {
+  max-width: 586px;
+  width: auto;
+  height: 51px;
+  padding: 0px 30px;
+
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 100px;
+  background: #8BFFAB;
+}
+.eventPostDateEvent{
+  color: #005E2C;
+
+  font-family: var( --font-family-roboto);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.917px;
+  opacity: 0.5;
+}
+.eventPostDate{
+  color: #005E2C;
+  font-family: var( --font-family-roboto);
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: 0.917px;
+  
+}
 @media only screen and (max-width: 1200px) {
 
 }

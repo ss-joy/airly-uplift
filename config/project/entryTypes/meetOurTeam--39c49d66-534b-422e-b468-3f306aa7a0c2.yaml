@@ -62,96 +62,6 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: 07df8409-5874-4282-a8d1-415f419019cd # Leadership Team Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 7464c1d1-b4e6-4cea-bbb1-e3dcc8bc04e8
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: d9e49ff4-17ff-4faa-bff9-e75e84543f90 # Leadership Members
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: fd9ace35-6fb6-4f14-bbf2-ec915dc1290c
-            userCondition: null
-            warning: null
-            width: 100
-        name: 'Leadership Team'
-        uid: 456c7bb1-f29c-4dc9-b98c-7ae327d58521
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
-            fieldUid: 7bfb0df1-9c31-49c4-a46c-57e9681a8245 # Staff Team Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: ad0df81b-32f9-425e-abb1-bcfb7b19e643
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: bfdef1a6-3401-475d-9662-4c1648be29ca # Staff Members
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 82410ab3-3a13-46ed-b43b-4f8b2ced1fa3
-            userCondition: null
-            warning: null
-            width: 100
-        name: 'Staff Team'
-        uid: d09d7cca-de71-4e7a-a28d-1aeacffd2b17
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
-            fieldUid: 76d4723f-a761-4a77-a4a8-69ee671c2b36 # Trustees Team Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: e6a86c99-339d-4497-b301-2e10904aa659
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: c32920ed-c914-4e0c-8fbd-0e346de91b0e # Trustees
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: c2ca68ea-67ef-4230-87e1-c7078fcebe4e
-            userCondition: null
-            warning: null
-            width: 100
-        name: 'Trustee Team'
-        uid: c6edb0aa-792a-4be1-8c10-e2f5440b9f93
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
             fieldUid: 1b1122e5-1392-44a0-aa62-d9e6512eca08 # Team Rec Title
             instructions: null
             label: null
@@ -186,7 +96,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: 'Rectangle Box'
+        name: 'Career Opportunities'
         uid: e34d0026-6144-4121-8137-7e72e7343cf7
         userCondition: null
       -

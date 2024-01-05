@@ -44,13 +44,30 @@
 
                                 {% for field in form.fields %}
                                     {% switch field.type %}
+                                        {% case "checkbox" %}
+                                            <div class="form-checkbox fieldContainer-contact">
+                                                {% for item in field.items %}
+                                                    <label>
+                                                        <input 
+                                                            class="checkbox" 
+                                                            type="checkbox" 
+                                                            value="{{ item }}" 
+                                                            {{values[field.name] is defined and item in values[field.name] ? ' checked="checked"' : '' }} 
+                                                            name="{{field.name}}[]" 
+                                                            id=""
+                                                        />
+                                                            {{item}}
+                                                        </label>
+                                                {% endfor %}
+                                            </div>
                                         {% case "textarea" %}
                                             <div class="form-group fieldContainer-contact">
                                                 <label class="fieldLabel-contact">{{field.label}}</label>
                                                 <textarea class="form-control fieldInput-contact fieldInputArea-contact" 
                                                     placeholder="{{field.placeholder}}" 
                                                     name="{{field.name}}" 
-                                                    id="">{{ values[field.name] ?? '' }}</textarea>
+                                                    id="">{{ values[field.name] ?? '' }}
+                                                </textarea>
                                             </div>
                                         {% default %}
                                             <div class="form-group fieldContainer-contact">

@@ -1,97 +1,105 @@
 {% extends "index.twig" %}
 
 {% set heroImage = entry.eventsImageHero.one() %}
+{% set newsList = craft.entries.section('eventlist').all() %}
 
 {% block content %}
-<div id="content">
+    <div id="content">
         <div class="homeSLiderContainer-events">
             <div class="homeSLider-events">
-
-                <div class="leftContainer-events"
-                    style="
-                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                <div class="leftContainer-events" style="
+                        background-image: url('{{ siteUrl }}/assets/images/homeDesign.png');
                         -webkit-background-size: cover;
                         -moz-background-size: cover;
                         -o-background-size: cover;
-                        background-size: cover;
-                    ">
-                >
-                    <div class="topContainerUpper-events">
-                        <p class="topContainerUpperTitle-events" style="color: #fff">
-                            {{entry.eventsTitle}}
-                        </p>
-                    </div>
-                    <div class="topContainer-events">
-                        <div>
-                            <div class="topContainerTitle-events" style="color: #fff">
-                                {{entry.eventsInfo}}
-                            </div>
-                            {% for buttons in entry.eventButtons.all() %}
-                                <div class="buttonsContainer-events">
-                                    <a href={{buttons.eventButtonLink}} target="_blank">
-                                        {%
-                                            include "components/_primaryButton.twig" with {
-                                                name: buttons.eventButtonTitle,
-                                                buttonWidth: ""
-                                            }
-                                        %}
-                                    </a>
-                                </div>
-                            {% endfor %}
-                        </div>
-                    </div>
+                        background-size: cover;">
+                    {%
+                        include "components/_eventSlider.twig"
+                    %}
                 </div>
 
-                {# <div class="leftContainer-events">
-                    <img src="{{siteUrl}}/assets/images/homeDesign.png" alt="Impact" class="image">
-                    <div class="topContainerUpper-events">
-                        <p class="topContainerUpperTitle-events" style="color: #fff">
-                            {{entry.eventsTitle}}
-                        </p>
-                    </div>
-                    <div class="topContainer-events">
-                        <div class="topContainerTitle-events" style="color: #fff">
-                            {{entry.eventsInfo}}
-                        </div>
-                        {%
-                            include "components/_primaryButton.twig" with {
-                                name: entry.eventsButton,
-                                buttonWidth: ""
-                            }
-                        %}
-                    </div>
-                </div> #}
-
                 {# mobile #}
-
-                <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
-                    <div class="topContainerUpper-eventsMobile">
-                        <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
-                            {{entry.eventsTitle}}
-                        </p>
-                    </div>
-                    <div class="topContainer-eventsMobile">
-                        <div class="topContainerTitle-eventsMobile" style="color: #fff">
-                            {{entry.eventsInfo}}
-                        </div>
-                        {% for buttons in entry.eventButtons.all() %}
-                            <a href={{buttons.eventButtonLink}} target="_blank">
-                                {%
-                                    include "components/_primaryButton.twig" with {
-                                        name: buttons.eventButtonTitle,
-                                        buttonWidth: ""
-                                    }
-                                %}
-                            </a>
-                        {% endfor %}
-                    </div>
+                <div class="leftContainer-eventsMobile" 
+                    style="background-image: url('{{ siteUrl }}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;">
+                    {%
+                        include "components/_eventSliderMobile.twig"
+                    %}
                 </div>
 
                 <div class="rightContainer-events">
-                    <img src="{{heroImage.url}}" alt="Impact" class="image">
+                    <img src="{{ heroImage.url }}" alt="Impact" class="image">
                 </div>
             </div>
         </div>
+
+        <div class="eventType">
+            <p class="eventTypePara">Event Type </p>
+            <div class="topContainerButton">
+                <a href="#" class="filter-button" data-filter="all">
+                    {%
+                        include "components/_transfromButton2.twig" with {
+                            name: 'All Events'
+                        }
+                    %}
+                </a>
+                <a href="#" class="filter-button" data-filter="upcoming">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: 'Upcoming Events',
+                            buttonWidth: "248px"
+                        }
+                    %}
+                </a>
+                <a href="#" class="filter-button" data-filter="past">
+                    {%
+                        include "components/_transfromButton2.twig" with {
+                            name: 'Past Events'
+                        }
+                    %}
+                </a>
+            </div>
+        </div>
+
+        <div id="paginated-list" data-current-page="1" aria-live="polite">
+            {% for index, news in newsList %}
+                {% set thubmnail = news.newsImage.one() %}
+                {# Assuming 'newsDate' is your date field #}
+                {% set currentDate = now|date('Y-m-d') %}
+                {% set eventDate = news.newsDate|date('Y-m-d') %}
+                {% set dateComparison = (eventDate >= currentDate) ? 'upcoming' : 'past' %}
+
+                <li class="event-item" data-date="{{ dateComparison }}">
+                    {%
+                        include "components/_newsBox.twig" with {
+                            background: loop.index is odd ? "#F0F9F2" : "#DEF3E4",
+                            title: news.newsListTitle,
+                            ref: news.newsListRef,
+                            info: news.newsListInfo, 
+                            button: news.newsListButton,
+                            herf: news.url,
+                            img: thubmnail.url,
+                            buttonWidth: "240px"
+                        }
+                    %}
+                </li>
+            {% endfor %}
+        </div>
+
+        <nav class="pagination-container">
+            <button class="pagination-button" id="prev-button" aria-label="Previous page" title="Previous page">
+                &#8592;
+            </button>
+
+            <div id="pagination-numbers"></div>
+
+            <button class="pagination-button" id="next-button" aria-label="Next page" title="Next page">
+                &#8594;
+            </button>
+        </nav>
 
         <div>
             {%
@@ -110,7 +118,32 @@
                 include "components/_newsSlider.twig"
             %}
         </div>
-
-
     </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            const filterButtons = $('.filter-button');
+            const eventItems = $('.event-item');
+
+            filterButtons.on('click', function (e) {
+                e.preventDefault();
+
+                const filter = $(this).data('filter');
+
+                // Hide all event items
+                eventItems.hide();
+
+                // Show events based on the selected filter
+                if (filter === 'upcoming') {
+                    $('.event-item[data-date="upcoming"]').show();
+                } else if (filter === 'past') {
+                    $('.event-item[data-date="past"]').show();
+                }else {
+                    $('.event-item[data-date="past"]').show();
+                    $('.event-item[data-date="upcoming"]').show();
+                }
+            });
+        });
+    </script>
 {% endblock %}
