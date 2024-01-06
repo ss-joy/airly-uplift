@@ -39,28 +39,15 @@
         <div class="eventType">
             <p class="eventTypePara">Event Type </p>
             <div class="topContainerButton">
-                <a href="#" class="filter-button" data-filter="all">
-                    {%
-                        include "components/_transfromButton2.twig" with {
-                            name: 'All Events'
-                        }
-                    %}
-                </a>
-                <a href="#" class="filter-button" data-filter="upcoming">
-                    {%
-                        include "components/_primaryButton.twig" with {
-                            name: 'Upcoming Events',
-                            buttonWidth: "248px"
-                        }
-                    %}
-                </a>
-                <a href="#" class="filter-button" data-filter="past">
-                    {%
-                        include "components/_transfromButton2.twig" with {
-                            name: 'Past Events'
-                        }
-                    %}
-                </a>
+                <button class="transfromButtonOrange active" data-filter="all">
+                    All Events
+                </button>
+                <button class="transfromButtonOrange" data-filter="upcoming">
+                    Upcoming Events
+                </button>
+                <button class="transfromButtonOrange" data-filter="past">
+                    Past EventS
+                </button>
             </div>
         </div>
 
@@ -123,7 +110,8 @@
     <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
     <script>
         $(document).ready(function () {
-            const filterButtons = $('.filter-button');
+            const filterButtons = $('.transfromButtonOrange');
+            const filterButtonsColor = $('.transfromButtonOrange');
             const eventItems = $('.event-item');
 
             filterButtons.on('click', function (e) {
@@ -131,10 +119,8 @@
 
                 const filter = $(this).data('filter');
 
-                // Hide all event items
                 eventItems.hide();
 
-                // Show events based on the selected filter
                 if (filter === 'upcoming') {
                     $('.event-item[data-date="upcoming"]').show();
                 } else if (filter === 'past') {
@@ -143,6 +129,10 @@
                     $('.event-item[data-date="past"]').show();
                     $('.event-item[data-date="upcoming"]').show();
                 }
+
+                filterButtonsColor.removeClass('active');
+
+                $(this).addClass('active');
             });
         });
     </script>

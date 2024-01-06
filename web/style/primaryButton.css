@@ -91,6 +91,26 @@
     text-transform: uppercase;
     cursor: pointer;
 }
+.transfromButtonOrange.active {
+    background: #FF8201;
+    width: 248px;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 45px;
+    border-radius: 23px;
+    border: 1px solid #FF8201;
+    color: #FFF;
+
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 16px;
+    text-align: center;
+    letter-spacing: 1.55556px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
 .greenButton {
     background: #22AE49;
     width: auto;

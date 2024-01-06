@@ -1,4 +1,4 @@
-dateModified: 1704436695
+dateModified: 1704530796
 email:
   fromEmail: rony120114@gmail.com
   fromName: uplift
@@ -372,7 +372,7 @@ system:
   edition: solo
   live: true
   name: uplift
-  schemaVersion: 4.4.0.4
+  schemaVersion: 4.5.3.0
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false

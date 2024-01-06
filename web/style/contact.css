@@ -32,6 +32,8 @@
     top: 9%;
     left: 10%;
     padding: 20px 0px;
+
+    margin-bottom: 120px;
 }
 
 .topContainerUpper-contact {
@@ -78,6 +80,24 @@
     line-height: 26px;
 
     padding-bottom: 5px;
+}
+
+.checkboxContainer{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+}
+
+.fieldLabel-checkbox{
+    padding-bottom: 10px;
+
+    color: #FFF;
+    font-family: var( --font-family-roboto);
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
 }
 
 .fieldInput-contact{

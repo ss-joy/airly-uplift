@@ -47,7 +47,7 @@
                                         {% case "checkbox" %}
                                             <div class="form-checkbox fieldContainer-contact">
                                                 {% for item in field.items %}
-                                                    <label>
+                                                    <div class="checkboxContainer">
                                                         <input 
                                                             class="checkbox" 
                                                             type="checkbox" 
@@ -56,8 +56,10 @@
                                                             name="{{field.name}}[]" 
                                                             id=""
                                                         />
+                                                        <label class="fieldLabel-checkbox">
                                                             {{item}}
                                                         </label>
+                                                    </div>
                                                 {% endfor %}
                                             </div>
                                         {% case "textarea" %}
