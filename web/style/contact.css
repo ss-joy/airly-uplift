@@ -100,6 +100,17 @@
     line-height: normal;
 }
 
+.aknowledgement{
+    padding: 0px 32px;
+
+    color: #FFF;
+    font-family: var( --font-family-roboto);
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
 .fieldInput-contact{
     display: flex;
     padding: 8px 10px;

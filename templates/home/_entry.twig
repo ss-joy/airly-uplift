@@ -33,7 +33,7 @@
                                 %}
                             </a>
                             <a 
-                                href="{{ common.impactReportUrl }}" target="_blank"
+                                href="{{ entry.secondaryButtonDestination }}" target="_blank"
                             >
                                 {%
                                     include "components/_transfromButton.twig" with {
@@ -61,7 +61,7 @@
                                     }
                                 %}
                             </a>
-                            <a href={{common.impactReportUrl}} target="_blank">
+                            <a href={{entry.secondaryButtonDestination}} target="_blank">
                                 {%
                                     include "components/_transfromButton.twig" with {
                                         name: entry.homeSliderSecondarybutton
@@ -135,7 +135,7 @@
                         info: entry.homeBox03Info,
                         button: entry.homeBox03Button,
                         position: "left",
-                        herf: common.impactReportUrl,
+                        herf: entry.homeBox03ButtonDestination,
                         hash: "",
                         makeGift: "",
                         target: "blank",

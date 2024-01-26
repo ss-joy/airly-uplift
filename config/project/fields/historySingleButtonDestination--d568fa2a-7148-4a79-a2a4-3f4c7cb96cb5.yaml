@@ -1,0 +1,14 @@
+columnSuffix: avcygztz
+contentColumnType: string(255)
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About us
+handle: historySingleButtonDestination
+instructions: null
+name: 'History single Button Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

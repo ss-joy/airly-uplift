@@ -84,6 +84,11 @@
                                     {% endswitch %}
                                     {{ wheelformErrors[field.name] is defined ? errorList(wheelformErrors[field.name]) }}
                                 {% endfor %}
+                                
+                                <p class="aknowledgement">
+                                    By submitting this form and signing up for texts, you consent to receive information about job opportunities and resources from Uplift Northwest at the number provided. Msg & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP.    
+                                </p>
+
                                 {% if form.recaptcha %}
                                     <div>
                                         <script src="https://www.google.com/recaptcha/api.js"></script>
@@ -93,9 +98,10 @@
                                 {% endif %}
 
                                 {% if craft.app.session.hasFlash('wheelformSuccess') %}
-                                    <p class="message success" style="padding-left:20px">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
+                                    <p class="message success" style="padding-left:30px">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
                                 {% endif %}
-                                    <button class="btn btn-success contactFromButton" id="submit">Submit</button>
+
+                                <button class="btn btn-success contactFromButton" id="submit">Submit</button>
 
                             </form>
                         </div>

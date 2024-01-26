@@ -1,0 +1,132 @@
+field: e0c6030e-7e24-478e-851c-fc44ec1a1f8d # Header NavLink
+fieldLayouts:
+  bac1ac47-89dd-4ff5-8d00-7b5a3c2059d9:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 2352e5eb-17e1-4f31-bf7e-6ad067f1f88f # Header Nav Name
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d9fba613-2114-4142-92fb-133f6734f1c5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f11e7987-6c90-4957-ac88-6c00e72e204e # Header Nav Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a11aca35-d32e-4d7e-b535-ba3b89fe14fe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ff0e94d2-22ed-48fd-ab27-ac8aeef557f3 # Header Sub Nav
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 75472aff-4a39-404a-ae80-58f551bb87d2
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 7fe77392-11b3-40a0-b38c-28979f43704b
+        userCondition: null
+fields:
+  2352e5eb-17e1-4f31-bf7e-6ad067f1f88f: # Header Nav Name
+    columnSuffix: mvihmavv
+    contentColumnType: text
+    fieldGroup: null
+    handle: headerNavName
+    instructions: 'Name of the header navigation'
+    name: 'Header Nav Name'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  f11e7987-6c90-4957-ac88-6c00e72e204e: # Header Nav Destination
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: headerNavDestination
+    instructions: "For single button\r\n"
+    name: 'Header Nav Destination'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      branchLimit: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      selectionLabel: Entry
+      showSiteMenu: true
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+  ff0e94d2-22ed-48fd-ab27-ac8aeef557f3: # Header Sub Nav
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: headerSubNav
+    instructions: 'For Sub Navigation'
+    name: 'Header Sub Nav'
+    searchable: false
+    settings:
+      blockTypeFields: 0
+      changedFieldIndicator: 430037939
+      columns:
+        __assoc__:
+          -
+            - 21d2806d-5891-4ad0-b71a-76bccd044062 # Sub Nav Name
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - 6fd95216-984a-4afa-b7a2-a919412c5969 # Sub Nav Destination
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+      contentTable: '{{%stc_28_headersubnav}}'
+      fieldLayout: table
+      maxRows: null
+      minRows: null
+      propagationKeyFormat: null
+      propagationMethod: all
+      selectionLabel: null
+      staticField: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: verbb\supertable\fields\SuperTableField
+handle: navlinks
+name: Navlinks
+sortOrder: 1

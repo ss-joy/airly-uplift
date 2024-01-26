@@ -41,6 +41,18 @@ fieldLayouts:
             warning: null
             width: 100
           -
+            elementCondition: null
+            fieldUid: f52a12d4-0ee3-416b-a2a6-6fa9185d5c59 # Box 01 Button 01 Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0c8c0d07-023e-4823-b7cb-5fca0d8f258b
+            userCondition: null
+            warning: null
+            width: 100
+          -
             autocapitalize: true
             autocomplete: false
             autocorrect: true
@@ -48,6 +60,7 @@ fieldLayouts:
             disabled: false
             elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -206,13 +219,13 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 6b021305-2ac2-4704-9e4b-25f3910f1258 # History Box Image 04
+            fieldUid: d568fa2a-7148-4a79-a2a4-3f4c7cb96cb5 # History single Button Destination
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 82856544-4101-48ca-8350-6a0221a52958
+            uid: 2638110f-c540-4a7a-9726-120a5d34438a
             userCondition: null
             warning: null
             width: 100
@@ -225,6 +238,18 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 19d01d10-9d38-46e7-85cb-215b42172901
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6b021305-2ac2-4704-9e4b-25f3910f1258 # History Box Image 04
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 82856544-4101-48ca-8350-6a0221a52958
             userCondition: null
             warning: null
             width: 100
@@ -307,6 +332,9 @@ handle: history
 hasTitleField: false
 name: 'About us'
 section: 17a0c17b-9e31-43f3-a355-f69c4bc4af3e # About us
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

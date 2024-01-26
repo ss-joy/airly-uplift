@@ -48,7 +48,7 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: 1ebc43e6-b56e-41c6-937c-7eae55082731 # Header Navigation Item 01
+            fieldUid: 1ebc43e6-b56e-41c6-937c-7eae55082731
             instructions: null
             label: null
             required: false
@@ -60,7 +60,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 93a3f275-e0e3-4ac5-8f51-2ca9aa1f86a8 # Header Navigation Item 02
+            fieldUid: 93a3f275-e0e3-4ac5-8f51-2ca9aa1f86a8
             instructions: null
             label: null
             required: false
@@ -72,7 +72,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: c1921940-2b7d-4a21-a112-200869e357be # Header Navigation Item 02 Sub item 01
+            fieldUid: c1921940-2b7d-4a21-a112-200869e357be
             instructions: null
             label: null
             required: false
@@ -84,7 +84,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 2bf6cbc9-0f7a-480f-a957-4ddb83c43fd5 # Header Navigation Item 02 Sub item 02
+            fieldUid: 2bf6cbc9-0f7a-480f-a957-4ddb83c43fd5
             instructions: null
             label: null
             required: false
@@ -96,7 +96,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 5b1b18d1-adbd-47ea-adc9-7ec08bf931d2 # Header Navigation Item 02 Sub item 03
+            fieldUid: 5b1b18d1-adbd-47ea-adc9-7ec08bf931d2
             instructions: null
             label: null
             required: false
@@ -108,7 +108,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: ee6930be-5312-4585-852d-2ecc678f4b80 # Header Navigation Item 03
+            fieldUid: ee6930be-5312-4585-852d-2ecc678f4b80
             instructions: null
             label: null
             required: false
@@ -120,7 +120,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 30e65107-59d3-481d-8953-09a146ad825d # Header Navigation Item 03 Sub item 01
+            fieldUid: 30e65107-59d3-481d-8953-09a146ad825d
             instructions: null
             label: null
             required: false
@@ -132,7 +132,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: a24c7684-e1f2-4daf-8c31-d72d7f7b7f78 # Header Navigation Item 03 Sub item 02
+            fieldUid: a24c7684-e1f2-4daf-8c31-d72d7f7b7f78
             instructions: null
             label: null
             required: false
@@ -144,7 +144,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: ef6d3af2-1108-422a-b3ab-566f8cf9a974 # Header Navigation Item 03 Sub item 03
+            fieldUid: ef6d3af2-1108-422a-b3ab-566f8cf9a974
             instructions: null
             label: null
             required: false
@@ -156,7 +156,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 92c614d4-917c-4be0-88c5-0a2776a77c82 # Header  Navigation Item 04
+            fieldUid: 92c614d4-917c-4be0-88c5-0a2776a77c82
             instructions: null
             label: null
             required: false
@@ -198,6 +198,24 @@ fieldLayouts:
             width: 100
         name: Buttons
         uid: 91323afb-31af-4a91-8948-0d26f308ca6e
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: e0c6030e-7e24-478e-851c-fc44ec1a1f8d # Header NavLink
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ae885374-fa71-423f-9c67-7f540bf816be
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Nav link'
+        uid: ceb2662a-e526-4531-9516-e26e67854224
         userCondition: null
 handle: header
 name: Header

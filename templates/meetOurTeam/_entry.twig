@@ -30,16 +30,20 @@
                         {% for member in department.underDepartment.all() %}
                                 <div class="responsive-team">
                                     <div class="gallery-team">
-                                            {% set memberPhoto = member.memberPhoto.one() %}
-                                            <img src="{{memberPhoto.url}}" alt="{{member.memberName}}">
-                                            <div class="descContainer-team">
-                                                <div style="padding-top: 10px;">
-                                                    <div class="desc-team">{{member.memberName}}</div>
-                                                    <div class="desc-team2">{{member.memberPosition}}</div>
-                                                    <div class="desc-team3">{{member.memberComp}}</div>
-                                                </div>
-                                                <i class="fa fa-envelope"></i>
+                                        {% set memberPhoto = member.memberPhoto.one() %}
+                                        <img src="{{memberPhoto.url}}" alt="{{member.memberName}}">
+                                        <div class="descContainer-team">
+                                            <div style="padding-top: 10px;">
+                                                <div class="desc-team">{{member.memberName}}</div>
+                                                <div class="desc-team2">{{member.memberPosition}}</div>
+                                                <div class="desc-team3">{{member.memberComp}}</div>
                                             </div>
+                                            {% if member.memberMail %}
+                                                <a href="mailto:{{member.memberMail}}">
+                                                    <i class="fa fa-envelope" style="color: #005E2C;"></i>
+                                                </a>
+                                            {% endif %}
+                                        </div>
                                     </div>
                                 </div>
                         {% endfor %}

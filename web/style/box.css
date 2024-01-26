@@ -21,7 +21,7 @@
     padding-bottom: 40px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     gap: 1em;
     overflow: hidden;
 }
@@ -57,7 +57,7 @@
     padding-bottom: 40px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     gap: 1em;
     overflow: hidden;
 }
@@ -81,7 +81,7 @@
     padding-bottom: 40px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     gap: 1em;
     overflow: hidden;
 }

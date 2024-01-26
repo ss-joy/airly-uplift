@@ -26,7 +26,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: eventInfo
-    instructions: 'Events -> Hero -> info'
+    instructions: 'As this is a redactor, you should review the site to check the design & line limit...'
     name: 'Event Info'
     searchable: false
     settings:

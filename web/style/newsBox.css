@@ -9,7 +9,6 @@
 .newsBoxPadding{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
 }
 .newsLeft{
     text-align: center;

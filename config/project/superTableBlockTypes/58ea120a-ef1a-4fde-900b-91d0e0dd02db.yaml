@@ -1,4 +1,4 @@
-changedFieldIndicator: 1810988285
+changedFieldIndicator: 399873391
 field: 09ebfc6d-aa57-4ccc-91d0-1791afc608a1 # Under Department
 fieldLayouts:
   a45f324a-8a52-4724-84b6-e5c670de33fa:
@@ -51,6 +51,18 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 85cce25e-42c0-47bd-b7a6-81d58cb9641e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f6c11210-eeba-4a2f-8e0e-911d9edc5e3f # Member Mail
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8d8e65b6-8326-4d2d-a52c-22296697c3dc
             userCondition: null
             warning: null
             width: 100
@@ -145,17 +157,6 @@ fields:
       restrictedDefaultUploadSubpath: null
       restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
       restrictedLocationSubpath: null
-      selectionCondition:
-        __assoc__:
-          -
-            - elementType
-            - craft\elements\Asset
-          -
-            - fieldContext
-            - global
-          -
-            - class
-            - craft\elements\conditions\assets\AssetCondition
       selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
@@ -168,3 +169,16 @@ fields:
     translationKeyFormat: null
     translationMethod: site
     type: craft\fields\Assets
+  f6c11210-eeba-4a2f-8e0e-911d9edc5e3f: # Member Mail
+    columnSuffix: axvtvdwh
+    contentColumnType: string
+    fieldGroup: null
+    handle: memberMail
+    instructions: 'Email of the member'
+    name: 'Member Mail'
+    searchable: false
+    settings:
+      placeholder: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Email

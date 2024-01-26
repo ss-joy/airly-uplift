@@ -16,44 +16,35 @@
         <nav class="nav-bar">
             <div>
                 <ul>
-                    <li>
-                        <a href="{{siteUrl}}job-seeker" class="singleNav">{{header.headerNavigationItem01}}</a>
-                    </li>
-
-                    <div class="dropdown">
-                        <button class="dropbtn" id="aboutButton">
-                            <a href="{{siteUrl}}about_us">  
-                                {{header.headerNavigationItem02}}
-                            </a>
-                            <i class="fa fa-angle-down"></i>
-                        </button>
-                        <div class="dropdown-content">
-                            <a href="{{siteUrl}}about_us/centennial">{{header.headerNavigationItem02SubItem01}}</a>
-                            {# <a href="{{siteUrl}}about_us/history">{{entry.headerNavigationItem02SubItem02}}</a> #}
-                            <a href="{{siteUrl}}meetOurTeam">{{header.headerNavigationItem02SubItem03}}</a>
-                        </div>
-                    </div>
-
-                    <div class="dropdown">
-                        <button class="dropbtn" id="aboutButton">
-                            <a href="{{siteUrl}}partner">  
-                                {{header.headerNavigationItem03}} 
-                            </a>
-                            <i class="fa fa-angle-down"></i>
-                        </button>
-                        <div class="dropdown-content">
-                            <a href="{{siteUrl}}partner#Corporate" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem01}}</a>
-                            <a href="{{siteUrl}}partner#SupportService" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem02}}</a>
-                            <a href="{{siteUrl}}partner#Volunteers" class="PartnesSmoothScroll">{{header.headerNavigationItem03SubItem03}}</a>
-                        </div>
-                    </div>
-
-                    <li>
-                        <a href="{{siteUrl}}events" class="singleNav">{{header.headerNavigationItem04}}</a>
-                    </li>
-
+                    {% for navlink in header.headerNavlink.all() %}
+                        {% if navlink.headerSubNav.all %}
+                            <div class="dropdown">
+                                <button class="dropbtn" id="aboutButton">
+                                    {% set headerDestination = navlink.headerNavDestination.one() %}
+                                    <a href="{{headerDestination.url}}">  
+                                        {{navlink.headerNavName}}
+                                    </a>
+                                    <i class="fa fa-angle-down"></i>
+                                </button>
+                                <div class="dropdown-content">
+                                    {% for subLink in navlink.headerSubNav.all %}
+                                        {% set headerSubDestination = subLink.subNavDestination.one() %}
+                                        <a href="{{headerSubDestination.url }}{{subLink.subSmoothScrolling}}" class="PartnesSmoothScroll">{{subLink.subNavName}}</a>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% else %}
+                            <li>
+                                {% set headerDestination = navlink.headerNavDestination.one() %}
+                                    <a href="{{headerDestination.url}}" class="singleNav">   
+                                        {{navlink.headerNavName}}
+                                    </a>
+                            </li>
+                        {% endif %}    
+                    {% endfor %}
                 </ul>
             </div>
+
             <div class="login-signup">
                 <a href="{{siteUrl}}about_us/hire" style="background: #fff">
                     {%

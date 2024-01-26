@@ -173,7 +173,15 @@ display: flex;
     align-items: center;
     justify-content: space-between;
   }
-  
+  .envelope-team-icon {
+    font-family: var( --font-family-roboto);
+    color: #005E2C;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+    letter-spacing: 0.75px;
+  }
   @media only screen and (max-width: 1200px) {
     .responsive-team {
       width: 49.99999%;

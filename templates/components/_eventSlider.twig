@@ -33,10 +33,14 @@
         {% endfor %}
       </div>
     </div>
-    <div class="eventSliderBox">
-      <a class="eventPrev" onclick="plusSlides(-1)">&#10094;</a>
-      <a class="eventNext" onclick="plusSlides(1)">&#10095;</a>
-    </div>
+    
+    {% if entry.eventHeroInfo.all()|length > 1 %}
+        {# sliderBox #}
+        <div class="eventSliderBox">
+          <a class="eventPrev" onclick="plusSlides(-1)">&#10094;</a>
+          <a class="eventNext" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    {% endif %}
   </div>
 </div>
 
