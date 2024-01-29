@@ -1,0 +1,271 @@
+{% extends "index.twig" %}
+
+{% set heroImage = entry.eventsImageHero.one() %}
+{% set historyBoxImage02 = entry.historyBoxImage02.one() %}
+{% set historyBoxImage03 = entry.historyBoxImage03.one() %}
+
+{% set detailsBoxImage01 = entry.wireTransferImage.one() %}
+{% set detailsBoxImage02 = entry.achTransferImage.one() %}
+{% set detailsBoxImage03 = entry.stockImage.one() %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-events">
+            <div class="homeSLider-events">
+
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                >
+                    <div class="topContainerUpper-events">
+                        <p class="topContainerUpperTitle-events" style="color: #fff;">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-events" style="padding-bottom: 30px;">
+                        <div class="topContainerTitleHead-seeker" style="color: #fff; padding-bottom: 20px;">
+                            {{entry.seekersInfoHead}}
+                        </div>
+                        <div class="topContainerTitle-seeker" style="color: #fff; padding-bottom: 10px;">
+                            {{entry.eventsInfo}}
+                        </div>
+                        <a class="boxButton donateModal" 
+                            style="
+                                padding: 15px 120px;
+                            ">
+                            {{entry.seekersButton}}
+                        </a>
+                        {# <a 
+                            class="donateModal"
+                        >
+                            {%
+                                include "components/_primaryButton.twig" with {
+                                    name: entry.seekersButton,
+                                    buttonWidth: "335px"
+                                }
+                            %}
+                        </a> #}
+                    </div>
+                </div>
+
+                {# mobile #}
+
+                <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                    <div class="topContainerUpper-eventsMobile">
+                        <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-eventsMobile">
+                        <div class="topContainerTitleHead-seeker" style="color: #fff; padding-bottom: 20px;">
+                            {{entry.seekersInfoHead}}
+                        </div>
+                        <div class="topContainerTitle-seekerMobile" style="color: #fff">
+                            {{entry.eventsInfo}}
+                        </div>
+                        <a class="boxButton donateModal" 
+                            style="
+                                padding: 0px 0px;
+                                
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                            ">
+                            {{entry.seekersButton}}
+                        </a>
+                        {# <a href={{entry.seekersButtonLink}} target="_blank">
+                            {%
+                                include "components/_primaryButton.twig" with {
+                                    name: entry.seekersButton,
+                                    buttonWidth: ""
+                                }
+                            %}
+                        </a> #}
+                    </div>
+                </div>
+
+                <div class="rightContainer-events">
+                    <img src="{{heroImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div class="boxLayout">
+            {# box03 #}
+                {# boxImage02 #}
+                <div class="boxContainer">
+                    <img src="{{historyBoxImage02.url}}" alt="Impact" class="image">
+                </div>
+                {%
+                    include "components/_boxDonate.twig" with {
+                        background: "#FFF",
+                        titleColor: "#22AE49",
+                        infoColor: "#000",
+                        title: entry.historyBox02Title,
+                        info: entry.historyBox03Info,
+                        info2: entry.historyBox02Info,
+                        button1: "Donate",
+                        button2: "",
+                        button1Des: "",
+                        button2Des: "",
+                        position: "right",
+                        type: "donation"
+                    }
+                %}
+        </div>
+
+        <div class="boxLayout">
+            {# box03 #}
+            <div class="box3MobileSwap-history">
+                {%
+                    include "components/_box_donation2.twig" with {
+                        background: "#22AE49",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: "null",
+                        titleSmall: entry.historyBox03Title,
+                        info: entry.seekersQueInfo,
+                        button: "Donate",
+                        button2: "TAX INFO DOCUMENT",
+                        position: "right",
+                        herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : "225px",
+                        tik: ""
+                    }
+                %}
+                {# boxImage03 #}
+                <div class="boxContainer">
+                    <img src="{{historyBoxImage03.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        {%
+            include "components/_titleBeltOrange.twig" with {
+                title: "additional ways to give to uplift northwest",
+            }
+        %}
+
+        <div class="boxLayout">
+            {# transferImage01 #}
+            <div class="boxContainer">
+                <img src="{{detailsBoxImage01.url}}" alt="Impact" class="image">
+            </div>
+            {# transer 1 #}
+            {%
+                include "components/_box_donation2.twig" with {
+                    background: "#FFF",
+                    titleColor: "#22AE49",
+                    infoColor: "#000",
+                    title: "null",
+                    titleSmall: entry.wireTransferTtile,
+                    info: entry.wireTransferDetails,
+                    button: "",
+                    button2: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : "225px",
+                    tik: "green"
+                }
+            %}
+        </div>
+        
+        <div class="boxLayout">
+            <div class="box3MobileSwap-history" style="width: -webkit-fill-available;">
+                {# transer 2 #}
+                {%
+                    include "components/_box_donation2.twig" with {
+                        background: "#22AE49",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: "null",
+                        titleSmall: entry.achTransferTitle,
+                        info: entry.achTransferDetails,
+                        button: "",
+                        button2: "",
+                        position: "right",
+                        herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : "225px",
+                        tik: "white"
+                    }
+                %}
+                {# transferImage02 #}
+                <div class="boxContainer">
+                    <img src="{{detailsBoxImage02.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+        
+        <div class="boxLayout">
+            {# transferImage03 #}
+            <div class="boxContainer">
+                <img src="{{detailsBoxImage03.url}}" alt="Impact" class="image">
+            </div>
+            {# transer 2 #}
+            {%
+                include "components/_box_donation2.twig" with {
+                    background: "#FFF",
+                    titleColor: "#22AE49",
+                    infoColor: "#000",
+                    title: "null",
+                    titleSmall: entry.stockTitle,
+                    info: entry.stockDetails,
+                    button: "",
+                    button2: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : "225px",
+                    tik: "green"
+                }
+            %}
+        </div>
+
+       {# commenst slider #}
+        <div>
+            {%
+                include "components/_commentsSlider.twig"
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

@@ -1,0 +1,110 @@
+field: 1d842401-63e5-4a7a-8952-65c99c65debf # Only Comments Slider
+fieldLayouts:
+  cc10e112-79da-4df7-a441-e7182a59cdb0:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: ebeea22b-0990-4ef9-a133-eb09a097ae62 # Comments Text
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1cbca2b2-02dc-4a82-ad25-a66205444703
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 537584f0-ecf7-4210-8f44-7612a479fcf8 # Comments Ref
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f29560a2-5a0e-4103-be90-c318e76f4c7d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b32ef73a-4e09-4631-ad7b-50a8e06b2f2f # Comments Ref2
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2de27865-1e5f-43d3-a507-3324b22ebc7b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 07ad9160-ddd3-4eb2-b555-d0613200391f
+        userCondition: null
+fields:
+  537584f0-ecf7-4210-8f44-7612a479fcf8: # Comments Ref
+    columnSuffix: oefwocev
+    contentColumnType: text
+    fieldGroup: null
+    handle: commentsRef
+    instructions: 'Comments Box -> Reference'
+    name: 'Comments Ref'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  b32ef73a-4e09-4631-ad7b-50a8e06b2f2f: # Comments Ref2
+    columnSuffix: btjqjvup
+    contentColumnType: text
+    fieldGroup: null
+    handle: commentsRef2
+    instructions: 'Comments Box -> Reference2'
+    name: 'Comments Ref2'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  ebeea22b-0990-4ef9-a133-eb09a097ae62: # Comments Text
+    columnSuffix: guosnbmm
+    contentColumnType: text
+    fieldGroup: null
+    handle: commentsText
+    instructions: 'Comments Box -> Text'
+    name: 'Comments Text'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: comments
+name: comments
+sortOrder: 1

@@ -1,6 +1,6 @@
 {
   "require": {
-    "craftcms/cms": "4.6.0",
+    "craftcms/cms": "4.7.0",
     "craftcms/redactor": "3.0.4",
     "verbb/super-table": "3.0.12",
     "vlucas/phpdotenv": "^5.4.0",

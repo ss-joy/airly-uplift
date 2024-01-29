@@ -97,7 +97,7 @@ footer {
 .footer-right {
     display: flex;
     flex-direction: column;
-    align-items: end;
+    /* align-items: end; */
 }
 .footer-right a{
     font-family: var( --font-family-roboto);
@@ -236,7 +236,7 @@ footer {
     .footer-right{
         width: auto;
         display: flex;
-        align-items: end;
+        /* align-items: end; */
         justify-content: center;
         gap: 1em;
     }

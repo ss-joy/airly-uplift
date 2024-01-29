@@ -156,6 +156,12 @@
     text-align: end;
 }
 
+.tikContainer{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
 @media screen and (min-width: 1700px) {
 
     .image{

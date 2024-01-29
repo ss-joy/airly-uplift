@@ -339,7 +339,7 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: bec4d43b-c1dd-4116-82e0-c82e261605f1 # Partner Comments Slider
+            fieldUid: bec4d43b-c1dd-4116-82e0-c82e261605f1
             instructions: null
             label: null
             required: false

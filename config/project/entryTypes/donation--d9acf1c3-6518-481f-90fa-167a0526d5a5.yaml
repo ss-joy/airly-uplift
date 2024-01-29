@@ -1,0 +1,329 @@
+fieldLayouts:
+  86293352-e76c-4946-95af-af69034a47e5:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 08cba695-1cde-4edf-a218-41ba59dff0df
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 18acca6a-34ab-42ff-8e18-670db57f63d3
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 989b97ad-2fd4-4737-8ef1-dcb714e4adc6 # Events Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b5f5f981-e004-48e5-bc72-a85edee1abf1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 76b616b9-dc5f-49ee-a2e4-2ca7939af10b # Seekers Info Head
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fbb98ada-3f5b-4899-a7fc-434526145433
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8ae88e10-bd7c-4227-beb8-8bab0dc84675 # Events Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0396d70e-690d-4eb4-b6b4-9940562f680f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 30fa358b-b5d4-4df2-9d90-870f23c7c62f # Events Image Hero
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 06fa4029-848f-4227-a4da-ff9d065ed35d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3fc133de-fa2d-4ba5-aa59-a18cfdc8fe1b # Seekers Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: eb453ead-b9e4-4a52-9c24-b58c7f85500c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 24b44819-3fff-4da1-9ea9-6869c86888ca # Seekers Button Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bdcafc6f-e127-4dd8-b7d5-4fec056209c8
+            userCondition: null
+            warning: null
+            width: 100
+        name: Hero
+        uid: cd40c12b-3d4a-4d51-b8ed-47ed04a65a87
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 6013367d-c48a-47f7-bfd4-0051c64da8a4 # History Box 02 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d724aead-63bc-45b0-905a-4ea94f969587
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: dbfd2e61-4009-445c-b4cf-6f8d6f65efb5 # History Box 02 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dca800ae-26ed-44ab-b12e-559b24f38908
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 242b7e14-d29c-4034-aa1f-baa79310c074 # History Box 02 list
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b4b1f005-cff3-4be2-b12d-9df7caf79cc5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: af9cf060-bf58-43f1-9904-06108a4b79f0 # History Box Image 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 746e69e2-8770-445d-81ea-f127adf523ac
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 66c358ec-201b-4d2c-ac5e-2b1a6e269c94 # History Box 03 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4ac207da-ccb6-448f-9731-89bf2aae566c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7ff78df6-9a7a-4bb5-8735-d6559a894ac9 # Seekers Que Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d4248e36-4a78-4e48-b89d-7e74cf8b99bc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 612686ac-d747-43dc-bb0f-bcfa1a7d5351 # History Box Image 03
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7c6cbc2c-cdfc-4320-9aeb-3c3d10dc7a50
+            userCondition: null
+            warning: null
+            width: 100
+        name: Boxes
+        uid: 015bd5a1-84aa-4690-a463-f279de69e172
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: b4978bc7-f628-4f60-8bf4-0d9b1d1dcdad # Wire Transfer Ttile
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: aae8f437-c3ab-4949-bacd-ccad57f0ea60
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 855334b1-5f77-4ed5-a24c-9fed95b28d2a # Wire Transfer Details
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ef931d96-43e3-43d0-ad64-f5f6961a6ef9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 53301e92-340e-4d64-9a54-27f0fa5d3311 # Wire Transfer Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1389680b-63e8-405b-b0f6-6dea1182455b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0d579f3d-781f-4e1c-81ba-8abffd368e66 # ACH Transfer Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1aff6dc3-db54-466c-8826-3ce5462df113
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 65f547d8-fccc-41a3-8c3f-8a03ddaaf4eb # ACH Transfer Details
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4d1a38ce-95db-4100-ad4a-4c16074c14a9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3c00e71b-be58-408b-8a0c-f4e290f97a81 # ACH Transfer Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 76c51b55-c26e-4ec5-84b4-3da8baef8f55
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5b47d307-c672-45ff-8613-3ec2946acba4 # Stock Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2ca4772b-7a4e-43ba-b568-ebad0fff1e2e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b0d7d5fd-f618-4ea2-b9ad-444e6b3a553f # Stock Details
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 819db057-eef4-4514-9172-863689376266
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b70f5669-664a-452a-8f14-45108a70dea7 # Stock Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9736a4d7-464b-42c2-ad4b-04b0b9b71bea
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Details Box'
+        uid: 0e0323c8-9ed3-4515-80e5-a8423b5b5993
+        userCondition: null
+handle: donation
+hasTitleField: false
+name: Donation
+section: cfed8aa3-ea79-4135-a0f0-68d09e23491f # Donation
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

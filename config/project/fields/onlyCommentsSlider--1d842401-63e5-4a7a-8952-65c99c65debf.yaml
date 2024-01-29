@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: cc3235b6-cd63-474e-a89b-48d7bd8af0a9 # Common
+handle: onlyCommentsSlider
+instructions: 'Comments Slider without photos'
+name: 'Only Comments Slider'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_onlycommentsslider}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

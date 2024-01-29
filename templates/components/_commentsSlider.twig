@@ -11,7 +11,7 @@
     <div class="commentswrapper">
         <div class="commentscarousel">
             <div class="commentsboxLayout">
-                {% for commentsSlider in entry.partnerCommentsSlider.all() %}
+                {% for commentsSlider in onlyCommentsSlider.onlyCommentsSlider.all() %}
                     <div class="commentsSliderJS">
                         {%
                             include "components/_boxCommentsSlider.twig" with {
