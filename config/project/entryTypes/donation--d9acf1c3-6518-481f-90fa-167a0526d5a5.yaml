@@ -165,6 +165,30 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 1d002b4c-6010-4b47-b184-b069ae8b0181 # Tax Info Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c9a60a30-fc9d-4bd5-80d1-c86b07d0aa08
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ac9cecf4-78ed-4800-81bd-08ee03d5e1b5 # Tax info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 819ff558-c6bf-44e5-aef7-68ac4d877b0e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 66c358ec-201b-4d2c-ac5e-2b1a6e269c94 # History Box 03 Title
             instructions: null
             label: null
@@ -315,6 +339,24 @@ fieldLayouts:
             width: 100
         name: 'Details Box'
         uid: 0e0323c8-9ed3-4515-80e5-a8423b5b5993
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 1d842401-63e5-4a7a-8952-65c99c65debf # Only Comments Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3de508eb-ede8-4bf7-a50e-3b0a86ba35dd
+            userCondition: null
+            warning: null
+            width: 100
+        name: Slider
+        uid: e6c4d0cc-7553-4dbd-8fc4-f8d8d13e591d
         userCondition: null
 handle: donation
 hasTitleField: false

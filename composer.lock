@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bf9cf4453cd8facd96de3e0cb1fe0a7b",
+    "content-hash": "33fb1729227c33cec8f9503b81576f0e",
     "packages": [
         {
             "name": "cebe/markdown",
@@ -491,11 +491,11 @@
         },
         {
             "name": "craftcms/cms",
-            "version": "4.7.0",
+            "version": "4.7.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms/zipball/17164e79c7b3e86534491ff7687129cc1db79386",
-                "reference": "17164e79c7b3e86534491ff7687129cc1db79386",
+                "url": "https://api.github.com/repos/craftcms/cms/zipball/887b4ca440dd554b0233ec077ef3b9a725df53e8",
+                "reference": "887b4ca440dd554b0233ec077ef3b9a725df53e8",
                 "shasum": ""
             },
             "require": {
@@ -583,7 +583,7 @@
                 "docs": "https://craftcms.com/docs/4.x/",
                 "rss": "https://github.com/craftcms/cms/releases.atom"
             },
-            "time": "2024-01-23T18:59:37+00:00"
+            "time": "2024-01-29T18:59:43+00:00"
         },
         {
             "name": "craftcms/html-field",

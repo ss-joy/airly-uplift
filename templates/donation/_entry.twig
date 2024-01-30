@@ -122,6 +122,7 @@
         <div class="boxLayout">
             {# box03 #}
             <div class="box3MobileSwap-history">
+            {% set taxFile = entry.taxInfo.one() %}
                 {%
                     include "components/_box_donation2.twig" with {
                         background: "#22AE49",
@@ -131,9 +132,10 @@
                         titleSmall: entry.historyBox03Title,
                         info: entry.seekersQueInfo,
                         button: "Donate",
-                        button2: "TAX INFO DOCUMENT",
+                        button2: entry.taxInfoButton,
                         position: "right",
                         herf: "",
+                        herf2: taxFile.url,
                         hash: "",
                         makeGift: "",
                         target: "",
@@ -173,6 +175,7 @@
                     button2: "",
                     position: "right",
                     herf: "",
+                    herf2: "",
                     hash: "",
                     makeGift: "",
                     target: "",
@@ -198,6 +201,7 @@
                         button2: "",
                         position: "right",
                         herf: "",
+                        herf2: "",
                         hash: "",
                         makeGift: "",
                         target: "",
@@ -231,6 +235,7 @@
                     button2: "",
                     position: "right",
                     herf: "",
+                    herf2: "",
                     hash: "",
                     makeGift: "",
                     target: "",
@@ -244,7 +249,7 @@
        {# commenst slider #}
         <div>
             {%
-                include "components/_commentsSlider.twig"
+                include "components/_donationCommentsSlider.twig"
             %}
         </div>
 
