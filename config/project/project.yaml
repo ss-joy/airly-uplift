@@ -1,4 +1,4 @@
-dateModified: 1706594522
+dateModified: 1706596433
 email:
   fromEmail: rony120114@gmail.com
   fromName: uplift
@@ -63,7 +63,6 @@ meta:
     1b7f48e5-8cf0-45a8-8df0-6d5fbdbee524: Favicon # Favicon
     1b1122e5-1392-44a0-aa62-d9e6512eca08: 'Team Rec Title' # Team Rec Title
     1b11611e-64df-48e1-94f9-7f6346011a76: 'Partner Title Box 01' # Partner Title Box 01
-    1d002b4c-6010-4b47-b184-b069ae8b0181: 'Tax Info Button' # Tax Info Button
     1d842401-63e5-4a7a-8952-65c99c65debf: 'Only Comments Slider' # Only Comments Slider
     1e2f96b4-dc67-488c-ae97-b83191ef1294: 'Rate 02' # Rate 02
     1e842a8e-6192-4b6d-a4c5-36d1b493472b: 'Centennial Title' # Centennial Title
@@ -123,6 +122,7 @@ meta:
     7e740b05-dfa6-45f8-bc26-85fe922ba0b9: Default # Default
     7ff78df6-9a7a-4bb5-8735-d6559a894ac9: 'Seekers Que Info' # Seekers Que Info
     8a5e4c66-3de5-4541-81dd-f2221e0e63d6: 'News Time' # News Time
+    8ac888cf-5c6f-4c12-b584-485a4bb2d669: 'Tax Info Button' # Tax Info Button
     8add9d90-10ea-4167-bd55-2e34e5d7a4e9: Home # Home
     8ae88e10-bd7c-4227-beb8-8bab0dc84675: 'Events Info' # Events Info
     08af0004-46f2-4aab-92ae-71631837f558: 'Hire Page Box02 Title' # Hire Page Box02 Title
@@ -177,6 +177,7 @@ meta:
     81a2f1ff-74c9-470d-b3ad-fb741f1b7694: 'Table Title' # Table Title
     82aa6592-613a-45df-ae96-e52a16921905: 'Home Box 04 Button' # Home Box 04 Button
     82d407cf-ed8e-4ab1-b4b8-6ed1e9aa54a0: 'Member Comp' # Member Comp
+    84bf2d88-3712-4ac3-b679-0320d232fe37: 'Tax Info' # Tax Info
     89e74226-43db-4bc5-b599-e4d2d04478a8: 'Team Rec Info' # Team Rec Info
     91b3ca7f-9e9c-4e52-804c-50ba4cc0ec68: 'Member Name' # Member Name
     92b27ec5-088c-461c-94cf-70e27c0847dc: 'Event Button Link' # Event Button Link
@@ -276,7 +277,6 @@ meta:
     ab25481a-a6de-43b2-ac60-c138ed7629ce: LeftTitle # LeftTitle
     abca28c8-cb03-4f34-b9bc-959b423c03e9: 'Contact Right Side' # Contact Right Side
     abdbb39e-05e9-4f9a-95fe-1a364bbb8fc8: 'Member Position' # Member Position
-    ac9cecf4-78ed-4800-81bd-08ee03d5e1b5: 'Tax info' # Tax info
     ae521737-8cd1-4c27-b808-17f6a0be753a: 'Hire Page Table Info' # Hire Page Table Info
     aec96b4e-7e90-4502-8841-49b3168414f8: team # team
     af9cf060-bf58-43f1-9904-06108a4b79f0: 'History Box Image 02' # History Box Image 02

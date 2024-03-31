@@ -31,63 +31,70 @@
 
 <script>
     const carousel = document.querySelector(".commentsboxLayout"),
-    firstImg = carousel.querySelectorAll(".commentsSliderJS")[0],
-    arrowIcons = document.querySelectorAll(".commentsSliderBox a");
-    let isDragStart = false, isDragging = false, prevPageX, prevScrollLeft, positionDiff;
+        arrowIcons = document.querySelectorAll(".commentsSliderBox a");
+    let startTouchX, startTouchY, isDragging = false;
+
     const showHideIcons = () => {
-        // showing and hiding prev/next icon according to carousel scroll left value
-        let scrollWidth = carousel.scrollWidth - carousel.clientWidth; // getting max scrollable width
-        arrowIcons[0].style.display = carousel.scrollLeft == 0 ? "block" : "block";
-        arrowIcons[1].style.display = carousel.scrollLeft == scrollWidth ? "block" : "block";
+        let scrollWidth = carousel.scrollWidth - carousel.clientWidth;
+        arrowIcons[0].style.display = carousel.scrollLeft === 0 ? "none" : "block";
+        arrowIcons[1].style.display = carousel.scrollLeft >= scrollWidth ? "none" : "block";
     }
+
     arrowIcons.forEach(icon => {
         icon.addEventListener("click", () => {
-            let firstImgWidth = firstImg.clientWidth + 14; // getting first img width & adding 14 margin value
-            // if clicked icon is left, reduce width value from the carousel scroll left else add to it
-            carousel.scrollLeft += icon.id == "left" ? -firstImgWidth : firstImgWidth;
-            setTimeout(() => showHideIcons(), 60); // calling showHideIcons after 60ms
+            let firstImgWidth = carousel.firstElementChild.clientWidth + 14;
+            scrollWithAnimation(carousel, icon.id == "left" ? -firstImgWidth : firstImgWidth, 500); // 500 milliseconds animation duration
         });
     });
-    const autoSlide = () => {
-        // if there is no image left to scroll then return from here
-        if(carousel.scrollLeft - (carousel.scrollWidth - carousel.clientWidth) > -1 || carousel.scrollLeft <= 0) return;
-        positionDiff = Math.abs(positionDiff); // making positionDiff value to positive
-        let firstImgWidth = firstImg.clientWidth + 14;
-        // getting difference value that needs to add or reduce from carousel left to take middle img center
-        let valDifference = firstImgWidth - positionDiff;
-        if(carousel.scrollLeft > prevScrollLeft) { // if user is scrolling to the right
-            return carousel.scrollLeft += positionDiff > firstImgWidth / 3 ? valDifference : -positionDiff;
+
+    carousel.addEventListener("touchstart", (e) => {
+        startTouchX = e.touches[0].clientX;
+        startTouchY = e.touches[0].clientY;
+        isDragging = false; // reset isDragging on touchstart
+    });
+
+    carousel.addEventListener("touchmove", (e) => {
+        if (!isDragging) {
+            let touchX = e.touches[0].clientX;
+            let touchY = e.touches[0].clientY;
+            let deltaX = startTouchX - touchX;
+            let deltaY = startTouchY - touchY;
+
+            if (Math.abs(deltaX) > Math.abs(deltaY) * 2) {
+                // Horizontal scrolling
+                e.preventDefault();
+                carousel.scrollLeft += deltaX;
+                showHideIcons();
+                isDragging = true;
+            }
         }
-        // if user is scrolling to the left
-        carousel.scrollLeft -= positionDiff > firstImgWidth / 3 ? valDifference : -positionDiff;
-    }
-    const dragStart = (e) => {
-        // updatating global variables value on mouse down event
-        isDragStart = true;
-        prevPageX = e.pageX || e.touches[0].pageX;
-        prevScrollLeft = carousel.scrollLeft;
-    }
-    const dragging = (e) => {
-        // scrolling images/carousel to left according to mouse pointer
-        if(!isDragStart) return;
-        e.preventDefault();
-        isDragging = true;
-        carousel.classList.add("dragging");
-        positionDiff = (e.pageX || e.touches[0].pageX) - prevPageX;
-        carousel.scrollLeft = prevScrollLeft - positionDiff;
-        showHideIcons();
-    }
-    const dragStop = () => {
-        isDragStart = false;
-        carousel.classList.remove("dragging");
-        if(!isDragging) return;
+    });
+
+    document.addEventListener("mouseup", () => {
         isDragging = false;
-        autoSlide();
+    });
+
+    function scrollWithAnimation(element, scrollAmount, duration) {
+        const start = element.scrollLeft;
+        const startTime = performance.now();
+
+        function animate(currentTime) {
+            const elapsed = currentTime - startTime;
+
+            element.scrollLeft = easeInOutCubic(elapsed, start, scrollAmount, duration);
+
+            if (elapsed < duration) {
+                requestAnimationFrame(animate);
+            }
+        }
+
+        function easeInOutCubic(t, b, c, d) {
+            t /= d / 2;
+            if (t < 1) return c / 2 * t * t * t + b;
+            t -= 2;
+            return c / 2 * (t * t * t + 2) + b;
+        }
+
+        requestAnimationFrame(animate);
     }
-    carousel.addEventListener("mousedown", dragStart);
-    carousel.addEventListener("touchstart", dragStart);
-    document.addEventListener("mousemove", dragging);
-    carousel.addEventListener("touchmove", dragging);
-    document.addEventListener("mouseup", dragStop);
-    carousel.addEventListener("touchend", dragStop);
 </script>

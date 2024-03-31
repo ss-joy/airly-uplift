@@ -165,25 +165,25 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 1d002b4c-6010-4b47-b184-b069ae8b0181 # Tax Info Button
+            fieldUid: 84bf2d88-3712-4ac3-b679-0320d232fe37 # Tax Info
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: c9a60a30-fc9d-4bd5-80d1-c86b07d0aa08
+            uid: 3b4b2be5-de83-4cbe-a383-c159354b4cec
             userCondition: null
             warning: null
             width: 100
           -
             elementCondition: null
-            fieldUid: ac9cecf4-78ed-4800-81bd-08ee03d5e1b5 # Tax info
+            fieldUid: 8ac888cf-5c6f-4c12-b584-485a4bb2d669 # Tax Info Button
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 819ff558-c6bf-44e5-aef7-68ac4d877b0e
+            uid: 9bae7658-6ef8-4ad2-a9e3-362187bb645a
             userCondition: null
             warning: null
             width: 100
@@ -351,12 +351,12 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 3de508eb-ede8-4bf7-a50e-3b0a86ba35dd
+            uid: bc3897c5-1a60-4d0a-94c7-39ca9d95e700
             userCondition: null
             warning: null
             width: 100
         name: Slider
-        uid: e6c4d0cc-7553-4dbd-8fc4-f8d8d13e591d
+        uid: 36e1fa3f-63e3-4f1b-9ce8-e4565d7741b1
         userCondition: null
 handle: donation
 hasTitleField: false
