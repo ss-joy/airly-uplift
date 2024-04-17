@@ -1,13 +1,13 @@
 {% extends "index.twig" %}
 
 {% macro errorList(errors) %}
-    {% if errors %}
-        <ul class="errors">
-            {% for error in errors %}
-                <li>{{ error }}</li>
-            {% endfor %}
-        </ul>
-    {% endif %}
+	{% if errors %}
+		<ul class="errors">
+			{% for error in errors %}
+				<li>{{ error }}</li>
+			{% endfor %}
+		</ul>
+	{% endif %}
 {% endmacro %}
 {% from _self import errorList %}
 
@@ -17,163 +17,156 @@
 }) %}
 
 {% block content %}
-<div id="content">
-        <div class="homeSLiderContainer-contact">
-            <div class="homeSLider-contact">
+	<div id="content">
+		<div class="homeSLiderContainer-contact">
+			<div class="homeSLider-contact">
+				<div class="leftContainer-contact" style="
+						background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+						-webkit-background-size: cover;
+						-moz-background-size: cover;
+						-o-background-size: cover;
+						background-size: cover;
+						">
+					>
+					<div class="topContainerUpper-contact">
+						<p class="topContainerUpperTitle-contact" style="color: #fff">
+							{{entry.contactTitle}}
+						</p>
+					</div>
+					<div class="topContainer-contact">
+						<div class="topContainerTitle-events" style="color: #fff">
+							{{ form.open() }}
+							{{ wheelformErrors['form'] is defined ? errorList(wheelformErrors['form']) }}
+							{{ wheelformErrors['recaptcha'] is defined ? errorList(wheelformErrors['recaptcha']) }}
+							{{ wheelformErrors['honeypot'] is defined ? errorList(wheelformErrors['honeypot']) }}
 
-                <div class="leftContainer-contact"
-                    style="
-                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
-                        -webkit-background-size: cover;
-                        -moz-background-size: cover;
-                        -o-background-size: cover;
-                        background-size: cover;
-                    ">
-                >
-                    <div class="topContainerUpper-contact">
-                        <p class="topContainerUpperTitle-contact" style="color: #fff">
-                            {{entry.contactTitle}}
-                        </p>
-                    </div>
-                    <div class="topContainer-contact">
-                        <div class="topContainerTitle-events" style="color: #fff">
-                            {{ form.open() }}
-                                {{ wheelformErrors['form'] is defined ? errorList(wheelformErrors['form']) }}
-                                {{ wheelformErrors['recaptcha'] is defined ? errorList(wheelformErrors['recaptcha']) }}
-                                {{ wheelformErrors['honeypot'] is defined ? errorList(wheelformErrors['honeypot']) }}
+							{% for field in form.fields %}
+								{% switch field.type %}
+									{% case "checkbox" %}
+										<div class="form-checkbox fieldContainer-contact">
+											{% for item in field.items %}
+												<div class="checkboxContainer">
+													<input class="checkbox" type="checkbox" value="{{ item }}" {{values[field.name] is defined and item in values[field.name] ? ' checked="checked"' : '' }} name="{{field.name}}[]" id=""/>
+													<label class="fieldLabel-checkbox">
+														{{item}}
+													</label>
+												</div>
+											{% endfor %}
+										</div>
+									{% case "textarea" %}
+										<div class="form-group fieldContainer-contact">
+											<label class="fieldLabel-contact">{{field.label}}</label>
+											<textarea class="form-control fieldInput-contact fieldInputArea-contact" placeholder="{{field.placeholder}}" name="{{field.name}}" id="">{{ values[field.name] ?? '' }}
+											</textarea>
+										</div>
+									{% case "select" %}
+										<div class="form-group fieldContainer-contact">
+											<label class="fieldLabel-contact">{{ field.label }}</label>
+											<select class="form-control fieldInput-contact" name="{{ field.name }}" id="">
+												{% for item in field.items %}
+													<option value="{{ item }}" {{values[field.name] is defined and item == values[field.name] ? 'selected="selected"' : '' }}>{{item}}</option>
+												{% endfor %}
+											</select>
+										</div>
 
-                                {% for field in form.fields %}
-                                    {% switch field.type %}
-                                        {% case "checkbox" %}
-                                            <div class="form-checkbox fieldContainer-contact">
-                                                {% for item in field.items %}
-                                                    <div class="checkboxContainer">
-                                                        <input 
-                                                            class="checkbox" 
-                                                            type="checkbox" 
-                                                            value="{{ item }}" 
-                                                            {{values[field.name] is defined and item in values[field.name] ? ' checked="checked"' : '' }} 
-                                                            name="{{field.name}}[]" 
-                                                            id=""
-                                                        />
-                                                        <label class="fieldLabel-checkbox">
-                                                            {{item}}
-                                                        </label>
-                                                    </div>
-                                                {% endfor %}
-                                            </div>
-                                        {% case "textarea" %}
-                                            <div class="form-group fieldContainer-contact">
-                                                <label class="fieldLabel-contact">{{field.label}}</label>
-                                                <textarea class="form-control fieldInput-contact fieldInputArea-contact" 
-                                                    placeholder="{{field.placeholder}}" 
-                                                    name="{{field.name}}" 
-                                                    id="">{{ values[field.name] ?? '' }}
-                                                </textarea>
-                                            </div>
-                                        {% default %}
-                                            <div class="form-group fieldContainer-contact">
-                                                <label class="fieldLabel-contact">{{field.label}}</label>
-                                                <input class="form-control fieldInput-contact" 
-                                                    placeholder="{{field.label}}" 
-                                                    type="{{field.type}}" 
-                                                    value="{{ values[field.name] ?? '' }}" 
-                                                    name="{{field.name}}" id=""
-                                                />
-                                            </div>
-                                    {% endswitch %}
-                                    {{ wheelformErrors[field.name] is defined ? errorList(wheelformErrors[field.name]) }}
-                                {% endfor %}
-                                
-                                <p class="aknowledgement">
-                                    By submitting this form and signing up for texts, you consent to receive information about job opportunities and resources from Uplift Northwest at the number provided. Msg & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP.    
-                                </p>
+									{% default %}
+										<div class="form-group fieldContainer-contact">
+											<label class="fieldLabel-contact">{{field.label}}</label>
+											<input class="form-control fieldInput-contact" placeholder="{{field.label}}" type="{{field.type}}" value="{{ values[field.name] ?? '' }}" name="{{field.name}}" id=""/>
+										</div>
+								{% endswitch %}
+								{{ wheelformErrors[field.name] is defined ? errorList(wheelformErrors[field.name]) }}
+							{% endfor %}
 
-                                {% if form.recaptcha %}
-                                    <div>
-                                        <script src="https://www.google.com/recaptcha/api.js"></script>
-                                        <!-- Production captcha -->
-                                        <div class="g-recaptcha" data-sitekey="{{wheelform.getSettings('recaptcha_public')}}"></div>
-                                    </div>
-                                {% endif %}
+							<p class="aknowledgement">
+								By submitting this form and signing up for texts, you consent to receive information about job opportunities and resources from Uplift Northwest at the number provided. Msg & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP.
+							</p>
 
-                                {% if craft.app.session.hasFlash('wheelformSuccess') %}
-                                    <p class="message success" style="padding-left:30px">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
-                                {% endif %}
+							{% if form.recaptcha %}
+								<div>
+									<script src="https://www.google.com/recaptcha/api.js"></script>
+									<!-- Production captcha -->
+									<div class="g-recaptcha" data-sitekey="{{wheelform.getSettings('recaptcha_public')}}"></div>
+								</div>
+							{% endif %}
 
-                                <button class="btn btn-success contactFromButton" id="submit">Submit</button>
+							{% if craft.app.session.hasFlash('wheelformSuccess') %}
+								<p class="message success" style="padding-left:30px">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
+							{% endif %}
 
-                            </form>
-                        </div>
-                    </div>
-                </div>
+							<button class="btn btn-success contactFromButton" id="submit">Submit</button>
 
-                <div class="rightContainer-contact">
-                    {% for mediaInfo in entry.contactRightBox.all() %}
-                        <div class="rightTopContainer-contract">
-                            <div class="rightTopContainerLeft-contract">
-                                <h5 class="rightTopContainerTitle-contract">{{mediaInfo.lefttitle}}</h5>
-                                <div class="logoTitle-contract">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
-                                        <g clip-path="url(#clip0_848_1365)">
-                                        <path d="M11.0004 11C13.8874 11 16.2272 8.66019 16.2272 5.77319C16.2272 2.8862 13.8874 0.546387 11.0004 0.546387C8.11343 0.546387 5.77362 2.8862 5.77362 5.77319C5.77362 8.66019 8.11343 11 11.0004 11ZM14.6592 12.3067H13.9773C13.0707 12.7232 12.0621 12.9601 11.0004 12.9601C9.93873 12.9601 8.93421 12.7232 8.0236 12.3067H7.34166C4.31175 12.3067 1.85352 14.7649 1.85352 17.7948V19.4936C1.85352 20.5757 2.73146 21.4536 3.81357 21.4536H18.1873C19.2694 21.4536 20.1473 20.5757 20.1473 19.4936V17.7948C20.1473 14.7649 17.6891 12.3067 14.6592 12.3067Z" fill="white"/>
-                                        </g>
-                                        <defs>
-                                        <clipPath id="clip0_848_1365">
-                                        <rect width="20.9072" height="20.9072" fill="white" transform="translate(0.546875 0.546387)"/>
-                                        </clipPath>
-                                        </defs>
-                                    </svg>
-                                    {{mediaInfo.leftname}}
-                                </div>
-                                <div class="logoTitle-contract">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
-                                        <path d="M24.3882 10.1347C24.5666 9.99281 24.832 10.1255 24.832 10.3497V19.7075C24.832 20.9201 23.8482 21.9039 22.6356 21.9039H3.59976C2.38714 21.9039 1.40332 20.9201 1.40332 19.7075V10.3543C1.40332 10.1255 1.66415 9.99738 1.84718 10.1392C2.87219 10.9354 4.23124 11.9467 8.89867 15.3375C9.86419 16.0422 11.4932 17.5248 13.1177 17.5156C14.7513 17.5293 16.4123 16.0147 17.3412 15.3375C22.0087 11.9467 23.3631 10.9309 24.3882 10.1347ZM13.1177 16.0467C14.1793 16.0651 15.7076 14.7106 16.4764 14.1523C22.5486 9.74571 23.0108 9.36133 24.411 8.26311C24.6764 8.05719 24.832 7.73688 24.832 7.39826V6.52884C24.832 5.31622 23.8482 4.3324 22.6356 4.3324H3.59976C2.38714 4.3324 1.40332 5.31622 1.40332 6.52884V7.39826C1.40332 7.73688 1.5589 8.05262 1.8243 8.26311C3.22454 9.35676 3.6867 9.74571 9.75895 14.1523C10.5277 14.7106 12.0561 16.0651 13.1177 16.0467Z" fill="white"/>
-                                    </svg>
-                                    <p>{{mediaInfo.sitename}}</p>
-                                </div>
-                                <div class="logoTitle-contract">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
-                                        <path d="M22.3594 1.89258H4.14062C3.48173 1.89258 2.84982 2.15432 2.38391 2.62023C1.918 3.08615 1.65625 3.71806 1.65625 4.37695L1.65625 22.5957C1.65625 23.2546 1.918 23.8865 2.38391 24.3524C2.84982 24.8183 3.48173 25.0801 4.14062 25.0801H22.3594C23.0183 25.0801 23.6502 24.8183 24.1161 24.3524C24.582 23.8865 24.8438 23.2546 24.8438 22.5957V4.37695C24.8438 3.71806 24.582 3.08615 24.1161 2.62023C23.6502 2.15432 23.0183 1.89258 22.3594 1.89258ZM21.5111 17.8014L20.7347 21.1656C20.6953 21.3367 20.599 21.4893 20.4617 21.5986C20.3244 21.7079 20.154 21.7675 19.9785 21.7676C11.6973 21.7676 4.96875 15.0541 4.96875 6.75781C4.97491 6.58393 5.03672 6.41662 5.14508 6.2805C5.25344 6.14438 5.40262 6.04663 5.57069 6.00163L8.93495 5.22526C8.99234 5.21313 9.05073 5.20637 9.10938 5.20508C9.25951 5.21266 9.40487 5.26028 9.53038 5.34302C9.65589 5.42575 9.75697 5.54057 9.82312 5.67556L11.3758 9.2986C11.4139 9.39629 11.4351 9.49972 11.4385 9.60449C11.4258 9.83432 11.3236 10.05 11.1538 10.2054L9.19271 11.8099C10.381 14.3284 12.4079 16.3554 14.9264 17.5436L16.5309 15.5825C16.6863 15.4127 16.902 15.3105 17.1318 15.2979C17.2366 15.3012 17.3401 15.3224 17.4377 15.3605L21.0608 16.9132C21.1958 16.9793 21.3107 17.0803 21.3935 17.2059C21.4762 17.3314 21.5238 17.4768 21.5312 17.627C21.5302 17.6856 21.5235 17.744 21.5111 17.8014Z" fill="white"/>
-                                    </svg>
-                                    <p>{{mediaInfo.phone}}</p>
-                                </div>
-                            </div>
+						</form>
+					</div>
+				</div>
+			</div>
 
-                            <div class="contract-vl"></div>
-                            <hr class="mobileShow-contact" style="width:80%;text-align:center; margin-top:20px; margin-bottom:20px">
+			<div class="rightContainer-contact">
+				{% for mediaInfo in entry.contactRightBox.all() %}
+					<div class="rightTopContainer-contract">
+						<div class="rightTopContainerLeft-contract">
+							<h5 class="rightTopContainerTitle-contract">{{mediaInfo.lefttitle}}</h5>
+							<div class="logoTitle-contract">
+								<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewbox="0 0 22 22" fill="none">
+									<g clip-path="url(#clip0_848_1365)">
+										<path d="M11.0004 11C13.8874 11 16.2272 8.66019 16.2272 5.77319C16.2272 2.8862 13.8874 0.546387 11.0004 0.546387C8.11343 0.546387 5.77362 2.8862 5.77362 5.77319C5.77362 8.66019 8.11343 11 11.0004 11ZM14.6592 12.3067H13.9773C13.0707 12.7232 12.0621 12.9601 11.0004 12.9601C9.93873 12.9601 8.93421 12.7232 8.0236 12.3067H7.34166C4.31175 12.3067 1.85352 14.7649 1.85352 17.7948V19.4936C1.85352 20.5757 2.73146 21.4536 3.81357 21.4536H18.1873C19.2694 21.4536 20.1473 20.5757 20.1473 19.4936V17.7948C20.1473 14.7649 17.6891 12.3067 14.6592 12.3067Z" fill="white"/>
+									</g>
+									<defs>
+										<clipPath id="clip0_848_1365">
+											<rect width="20.9072" height="20.9072" fill="white" transform="translate(0.546875 0.546387)"/>
+										</clipPath>
+									</defs>
+								</svg>
+								{{mediaInfo.leftname}}
+							</div>
+							<div class="logoTitle-contract">
+								<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewbox="0 0 27 27" fill="none">
+									<path d="M24.3882 10.1347C24.5666 9.99281 24.832 10.1255 24.832 10.3497V19.7075C24.832 20.9201 23.8482 21.9039 22.6356 21.9039H3.59976C2.38714 21.9039 1.40332 20.9201 1.40332 19.7075V10.3543C1.40332 10.1255 1.66415 9.99738 1.84718 10.1392C2.87219 10.9354 4.23124 11.9467 8.89867 15.3375C9.86419 16.0422 11.4932 17.5248 13.1177 17.5156C14.7513 17.5293 16.4123 16.0147 17.3412 15.3375C22.0087 11.9467 23.3631 10.9309 24.3882 10.1347ZM13.1177 16.0467C14.1793 16.0651 15.7076 14.7106 16.4764 14.1523C22.5486 9.74571 23.0108 9.36133 24.411 8.26311C24.6764 8.05719 24.832 7.73688 24.832 7.39826V6.52884C24.832 5.31622 23.8482 4.3324 22.6356 4.3324H3.59976C2.38714 4.3324 1.40332 5.31622 1.40332 6.52884V7.39826C1.40332 7.73688 1.5589 8.05262 1.8243 8.26311C3.22454 9.35676 3.6867 9.74571 9.75895 14.1523C10.5277 14.7106 12.0561 16.0651 13.1177 16.0467Z" fill="white"/>
+								</svg>
+								<p>{{mediaInfo.sitename}}</p>
+							</div>
+							<div class="logoTitle-contract">
+								<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewbox="0 0 27 27" fill="none">
+									<path d="M22.3594 1.89258H4.14062C3.48173 1.89258 2.84982 2.15432 2.38391 2.62023C1.918 3.08615 1.65625 3.71806 1.65625 4.37695L1.65625 22.5957C1.65625 23.2546 1.918 23.8865 2.38391 24.3524C2.84982 24.8183 3.48173 25.0801 4.14062 25.0801H22.3594C23.0183 25.0801 23.6502 24.8183 24.1161 24.3524C24.582 23.8865 24.8438 23.2546 24.8438 22.5957V4.37695C24.8438 3.71806 24.582 3.08615 24.1161 2.62023C23.6502 2.15432 23.0183 1.89258 22.3594 1.89258ZM21.5111 17.8014L20.7347 21.1656C20.6953 21.3367 20.599 21.4893 20.4617 21.5986C20.3244 21.7079 20.154 21.7675 19.9785 21.7676C11.6973 21.7676 4.96875 15.0541 4.96875 6.75781C4.97491 6.58393 5.03672 6.41662 5.14508 6.2805C5.25344 6.14438 5.40262 6.04663 5.57069 6.00163L8.93495 5.22526C8.99234 5.21313 9.05073 5.20637 9.10938 5.20508C9.25951 5.21266 9.40487 5.26028 9.53038 5.34302C9.65589 5.42575 9.75697 5.54057 9.82312 5.67556L11.3758 9.2986C11.4139 9.39629 11.4351 9.49972 11.4385 9.60449C11.4258 9.83432 11.3236 10.05 11.1538 10.2054L9.19271 11.8099C10.381 14.3284 12.4079 16.3554 14.9264 17.5436L16.5309 15.5825C16.6863 15.4127 16.902 15.3105 17.1318 15.2979C17.2366 15.3012 17.3401 15.3224 17.4377 15.3605L21.0608 16.9132C21.1958 16.9793 21.3107 17.0803 21.3935 17.2059C21.4762 17.3314 21.5238 17.4768 21.5312 17.627C21.5302 17.6856 21.5235 17.744 21.5111 17.8014Z" fill="white"/>
+								</svg>
+								<p>{{mediaInfo.phone}}</p>
+							</div>
+						</div>
 
-                            <div class="rightTopContainerRight-contract">
-                                    <h5 class="rightTopContainerTitle-contract">{{mediaInfo.rightTitle}}</h5>
-                                    <div class="logoTitle-contract">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="24" viewBox="0 0 18 24" fill="none">
-                                            <path d="M8.14082 22.6918C1.81731 13.5246 0.643555 12.5837 0.643555 9.21466C0.643555 4.59974 4.38466 0.858643 8.99957 0.858643C13.6145 0.858643 17.3556 4.59974 17.3556 9.21466C17.3556 12.5837 16.1818 13.5246 9.85833 22.6918C9.44335 23.2912 8.55574 23.2912 8.14082 22.6918ZM8.99957 12.6963C10.9225 12.6963 12.4812 11.1375 12.4812 9.21466C12.4812 7.29177 10.9225 5.73299 8.99957 5.73299C7.07669 5.73299 5.5179 7.29177 5.5179 9.21466C5.5179 11.1375 7.07669 12.6963 8.99957 12.6963Z" fill="white"/>
-                                        </svg>
-                                       {{mediaInfo.address}}
-                                    </div>
-                                    <div class="logoTitle-contract">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
-                                            <path d="M24.3882 10.1347C24.5666 9.99281 24.832 10.1255 24.832 10.3497V19.7075C24.832 20.9201 23.8482 21.9039 22.6356 21.9039H3.59976C2.38714 21.9039 1.40332 20.9201 1.40332 19.7075V10.3543C1.40332 10.1255 1.66415 9.99738 1.84718 10.1392C2.87219 10.9354 4.23124 11.9467 8.89867 15.3375C9.86419 16.0422 11.4932 17.5248 13.1177 17.5156C14.7513 17.5293 16.4123 16.0147 17.3412 15.3375C22.0087 11.9467 23.3631 10.9309 24.3882 10.1347ZM13.1177 16.0467C14.1793 16.0651 15.7076 14.7106 16.4764 14.1523C22.5486 9.74571 23.0108 9.36133 24.411 8.26311C24.6764 8.05719 24.832 7.73688 24.832 7.39826V6.52884C24.832 5.31622 23.8482 4.3324 22.6356 4.3324H3.59976C2.38714 4.3324 1.40332 5.31622 1.40332 6.52884V7.39826C1.40332 7.73688 1.5589 8.05262 1.8243 8.26311C3.22454 9.35676 3.6867 9.74571 9.75895 14.1523C10.5277 14.7106 12.0561 16.0651 13.1177 16.0467Z" fill="white"/>
-                                        </svg>
-                                        <p>{{mediaInfo.email}}</p>
-                                    </div>
-                            </div>
-                        </div>
-                        <div class="rightBottomContainer-contract">
-                            <div class="rightMapContainer">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2689.62327665659!2d-122.35291109812982!3d47.614014483029926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5490154e04707fb1%3A0x26e9c79509d10068!2sUplift%20Northwest!5e0!3m2!1sen!2sbd!4v1690286264947!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                            </div>
-                            <div class="rightContainerBottomInnfo-contact">
-                                {{mediaInfo.info}}
-                            </div>
-                        </div>
-                    {% endfor %}
-                </div>
-            </div>
-        </div>
+						<div class="contract-vl"></div>
+						<hr class="mobileShow-contact" style="width:80%;text-align:center; margin-top:20px; margin-bottom:20px">
 
-        <div>
-            {%
+						<div class="rightTopContainerRight-contract">
+							<h5 class="rightTopContainerTitle-contract">{{mediaInfo.rightTitle}}</h5>
+							<div class="logoTitle-contract">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="24" viewbox="0 0 18 24" fill="none">
+									<path d="M8.14082 22.6918C1.81731 13.5246 0.643555 12.5837 0.643555 9.21466C0.643555 4.59974 4.38466 0.858643 8.99957 0.858643C13.6145 0.858643 17.3556 4.59974 17.3556 9.21466C17.3556 12.5837 16.1818 13.5246 9.85833 22.6918C9.44335 23.2912 8.55574 23.2912 8.14082 22.6918ZM8.99957 12.6963C10.9225 12.6963 12.4812 11.1375 12.4812 9.21466C12.4812 7.29177 10.9225 5.73299 8.99957 5.73299C7.07669 5.73299 5.5179 7.29177 5.5179 9.21466C5.5179 11.1375 7.07669 12.6963 8.99957 12.6963Z" fill="white"/>
+								</svg>
+								{{mediaInfo.address}}
+							</div>
+							<div class="logoTitle-contract">
+								<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewbox="0 0 27 27" fill="none">
+									<path d="M24.3882 10.1347C24.5666 9.99281 24.832 10.1255 24.832 10.3497V19.7075C24.832 20.9201 23.8482 21.9039 22.6356 21.9039H3.59976C2.38714 21.9039 1.40332 20.9201 1.40332 19.7075V10.3543C1.40332 10.1255 1.66415 9.99738 1.84718 10.1392C2.87219 10.9354 4.23124 11.9467 8.89867 15.3375C9.86419 16.0422 11.4932 17.5248 13.1177 17.5156C14.7513 17.5293 16.4123 16.0147 17.3412 15.3375C22.0087 11.9467 23.3631 10.9309 24.3882 10.1347ZM13.1177 16.0467C14.1793 16.0651 15.7076 14.7106 16.4764 14.1523C22.5486 9.74571 23.0108 9.36133 24.411 8.26311C24.6764 8.05719 24.832 7.73688 24.832 7.39826V6.52884C24.832 5.31622 23.8482 4.3324 22.6356 4.3324H3.59976C2.38714 4.3324 1.40332 5.31622 1.40332 6.52884V7.39826C1.40332 7.73688 1.5589 8.05262 1.8243 8.26311C3.22454 9.35676 3.6867 9.74571 9.75895 14.1523C10.5277 14.7106 12.0561 16.0651 13.1177 16.0467Z" fill="white"/>
+								</svg>
+								<p>{{mediaInfo.email}}</p>
+							</div>
+						</div>
+					</div>
+					<div class="rightBottomContainer-contract">
+						<div class="rightMapContainer">
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2689.62327665659!2d-122.35291109812982!3d47.614014483029926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5490154e04707fb1%3A0x26e9c79509d10068!2sUplift%20Northwest!5e0!3m2!1sen!2sbd!4v1690286264947!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+						<div class="rightContainerBottomInnfo-contact">
+							{{mediaInfo.info}}
+						</div>
+					</div>
+				{% endfor %}
+			</div>
+		</div>
+	</div>
+
+	<div>
+		{%
                 include "components/_newsRectangleBox.twig" with {
                     background: "#FF8201",
                     titleColor: "#FFF",
@@ -182,14 +175,11 @@
                     button2: socialBox.socialRectangleBoxButton02
                 }
             %}
-        </div>
+	</div>
 
-        <div>
-            {%
+	<div>
+		{%
                 include "components/_newsSlider.twig"
             %}
-        </div>
-
-
-    </div>
-{% endblock %}
+	</div>
+</div>{% endblock %}

@@ -1,4 +1,4 @@
-field: bec4d43b-c1dd-4116-82e0-c82e261605f1 # Partner Comments Slider
+field: bec4d43b-c1dd-4116-82e0-c82e261605f1
 fieldLayouts:
   c64db50b-5471-470b-93c0-fba46713cd25:
     tabs:
@@ -7,7 +7,7 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: b8d11bf2-896d-4371-ae36-88a0f1091e7d # Comments Text
+            fieldUid: b8d11bf2-896d-4371-ae36-88a0f1091e7d
             instructions: null
             label: null
             required: true
@@ -19,7 +19,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 373873e6-ee68-4a10-831e-840fb827c65d # Comments Ref
+            fieldUid: 373873e6-ee68-4a10-831e-840fb827c65d
             instructions: null
             label: null
             required: true
@@ -31,7 +31,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: e8f00de8-8ff7-49a0-8099-41e6f80a1994 # Comments Ref2
+            fieldUid: e8f00de8-8ff7-49a0-8099-41e6f80a1994
             instructions: null
             label: null
             required: false
@@ -45,7 +45,7 @@ fieldLayouts:
         uid: c0ff5126-87a8-4a49-bce8-e3fa3ae26aa9
         userCondition: null
 fields:
-  373873e6-ee68-4a10-831e-840fb827c65d: # Comments Ref
+  373873e6-ee68-4a10-831e-840fb827c65d:
     columnSuffix: uhmueomw
     contentColumnType: text
     fieldGroup: null
@@ -65,7 +65,7 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\PlainText
-  b8d11bf2-896d-4371-ae36-88a0f1091e7d: # Comments Text
+  b8d11bf2-896d-4371-ae36-88a0f1091e7d:
     columnSuffix: dmtxumxa
     contentColumnType: text
     fieldGroup: null
@@ -85,7 +85,7 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\PlainText
-  e8f00de8-8ff7-49a0-8099-41e6f80a1994: # Comments Ref2
+  e8f00de8-8ff7-49a0-8099-41e6f80a1994:
     columnSuffix: pftiqyol
     contentColumnType: text
     fieldGroup: null
