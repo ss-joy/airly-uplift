@@ -53,10 +53,10 @@
 										</div>
 									{% case "textarea" %}
 										<div class="form-group fieldContainer-contact">
-											<label class="fieldLabel-contact">{{field.label}}</label>
-											<textarea class="form-control fieldInput-contact fieldInputArea-contact" placeholder="{{field.placeholder}}" name="{{field.name}}" id="">{{ values[field.name] ?? '' }}
-											</textarea>
+											<label class="fieldLabel-contact">{{ field.label }}</label>
+											<textarea class="form-control fieldInput-contact fieldInputArea-contact" placeholder="{{ field.placeholder }}" name="{{ field.name }}" id="">{{ values[field.name]|default('') }}</textarea>
 										</div>
+									
 									{% case "select" %}
 										<div class="form-group fieldContainer-contact">
 											<label class="fieldLabel-contact">{{ field.label }}</label>
@@ -95,4 +95,5 @@
 			</div>
 		</div>
 	</div>
-</div>{% endblock %}
+</div>
+{% endblock %}

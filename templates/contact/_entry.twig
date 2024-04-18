@@ -20,13 +20,12 @@
 	<div id="content">
 		<div class="homeSLiderContainer-contact">
 			<div class="homeSLider-contact">
-				<div class="leftContainer-contact" style="
-						background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+				<div class="leftContainer-contact" 
+					style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
 						-webkit-background-size: cover;
 						-moz-background-size: cover;
 						-o-background-size: cover;
-						background-size: cover;
-						">
+						background-size: cover;"
 					>
 					<div class="topContainerUpper-contact">
 						<p class="topContainerUpperTitle-contact" style="color: #fff">
@@ -55,10 +54,10 @@
 										</div>
 									{% case "textarea" %}
 										<div class="form-group fieldContainer-contact">
-											<label class="fieldLabel-contact">{{field.label}}</label>
-											<textarea class="form-control fieldInput-contact fieldInputArea-contact" placeholder="{{field.placeholder}}" name="{{field.name}}" id="">{{ values[field.name] ?? '' }}
-											</textarea>
+											<label class="fieldLabel-contact">{{ field.label }}</label>
+											<textarea class="form-control fieldInput-contact fieldInputArea-contact" placeholder="{{ field.placeholder }}" name="{{ field.name }}" id="">{{ values[field.name]|default('') }}</textarea>
 										</div>
+
 									{% case "select" %}
 										<div class="form-group fieldContainer-contact">
 											<label class="fieldLabel-contact">{{ field.label }}</label>
