@@ -12,6 +12,7 @@ fieldLayouts:
             disabled: false
             elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -59,7 +60,7 @@ fieldLayouts:
             fieldUid: 3088393c-e29e-49c6-b805-02f0578d1fbe # News List Title
             instructions: null
             label: null
-            required: false
+            required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 97af17b6-e124-47f6-9f9a-347ac8c20402
@@ -71,7 +72,7 @@ fieldLayouts:
             fieldUid: 8be74a79-c736-419b-91d4-d7b37db5865c # News Image
             instructions: null
             label: null
-            required: false
+            required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 045c29a1-dd5e-410f-a3cb-a22b3eca1686
@@ -107,7 +108,7 @@ fieldLayouts:
             fieldUid: 2a14bfca-1663-49fd-be10-ef76762dece6 # News List Button
             instructions: null
             label: null
-            required: false
+            required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 375b20b2-63cf-4c13-a049-1a357aa20f52
@@ -133,6 +134,9 @@ handle: default
 hasTitleField: true
 name: Default
 section: 819c448a-fd2b-4725-8ac9-8980246df5e8 # EventList
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: null
 titleTranslationKeyFormat: null

@@ -12,6 +12,7 @@ fieldLayouts:
             disabled: false
             elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -188,6 +189,24 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
+            fieldUid: 9ca55757-036c-46ce-b235-1161b078fe5c # Work Order
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c987aff5-b5ba-4ea3-bab9-4a29a57ff93d
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Work odrer from'
+        uid: 10d3a7fa-866d-44f6-b779-6638053cf656
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
             fieldUid: 08af0004-46f2-4aab-92ae-71631837f558 # Hire Page Box02 Title
             instructions: null
             label: null
@@ -265,6 +284,9 @@ handle: hire
 hasTitleField: false
 name: Hire
 section: ef0ddf88-cb75-4aa1-8c07-ae2d59ab2872 # Hire
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

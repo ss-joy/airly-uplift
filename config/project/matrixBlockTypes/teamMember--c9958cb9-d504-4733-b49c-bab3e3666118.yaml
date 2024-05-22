@@ -1,4 +1,4 @@
-field: 3107a162-9c72-4f84-abbf-e2e0a2a59fc7 # Team Departments Title
+field: 3107a162-9c72-4f84-abbf-e2e0a2a59fc7
 fieldLayouts:
   3768c932-2c32-4844-9722-ad69c2d4a64c:
     tabs:
@@ -124,17 +124,6 @@ fields:
       restrictedDefaultUploadSubpath: null
       restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
       restrictedLocationSubpath: null
-      selectionCondition:
-        __assoc__:
-          -
-            - elementType
-            - craft\elements\Asset
-          -
-            - fieldContext
-            - global
-          -
-            - class
-            - craft\elements\conditions\assets\AssetCondition
       selectionLabel: null
       showSiteMenu: false
       showUnpermittedFiles: false
