@@ -4,83 +4,172 @@
 
 {% block content %}
 <div id="content">
-        <div class="homeSLiderContainer-team">
-            <div class="homeSLider-team">
-                <div class="leftContainer-team" style="background-image: url('{{siteUrl}}/assets/team/hero1.png');">
-                    <p class="topContainerUpperTitle-team">
-                        {{entry.teamHeroTitle}}
+    <div class="homeSLiderContainer-team">
+        <div class="homeSLider-team">
+            <div class="leftContainer-team" style="background-image: url('{{ siteUrl }}/assets/team/hero1.png');">
+                <p class="topContainerUpperTitle-team">
+                    {{ entry.teamHeroTitle }}
+                </p>
+            </div>
+
+            <div class="rightContainer-team">
+                <img src="{{ teamHeroImage.url }}" alt="Impact" class="image">
+            </div>
+        </div>
+    </div>
+
+    <div class="teamContainer-team">
+        {% for department in entry.teamDepartments.all() %}
+            <div class="leadershipUpperContainer-team" style="background-color: {{ department.departmentColor }}">
+                <div>
+                    <p class="leadershipUpperTitle-team">
+                        {{ department.departmentTitle }}
                     </p>
                 </div>
+                <div class="leadership-team">
+                    {% for member in department.underDepartment.all() %}
+                        {% set memberPhoto = member.memberPhoto.one() %}
+                        <div class="responsive-team">
+                            <div class="gallery-team">
+                                <div class="open_modal"
+                                    data-name="{{ member.memberName }}"
+                                    data-position="{{ member.memberPosition }}"
+                                    data-comp="{{ member.memberComp }}"
+                                    data-photo="{{ memberPhoto.url }}"
+                                    data-linkedin="{{ member.memberLinkedin }}"
+                                    data-description="{{ member.memberDescription }} {{member.memberDescription}}"
+                                >
+                                    {# <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}"> #}
+                                    <div class="image-wrapper">
+                                        <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}">
+                                        <div class="gradient-overlay"></div>
+                                        <button class="learn-more-button">LEARN MORE</button>
+                                    </div>
+                                </div>
+                                <div class="descContainer-team">
+                                    <div style="padding-top: 10px;">
+                                        <div class="desc-team">{{ member.memberName }}</div>
+                                        <div class="desc-team2">{{ member.memberPosition }}</div>
+                                        <div class="desc-team3">{{ member.memberComp }}</div>
+                                    </div>
+                                    {% if member.memberMail %}
+                                        <a href="mailto:{{ member.memberMail }}">
+                                            <i class="fa fa-envelope" style="color: #005E2C;"></i>
+                                        </a>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+        {% endfor %}
+    </div>
 
-                <div class="rightContainer-team">
-                    <img src="{{teamHeroImage.url}}" alt="Impact" class="image">
+    <div id="carrer-opp">
+        {%
+            include "components/_careerButtonBox.twig" with {
+                background: "#124F29",
+                titleColor: "#FFF",
+                infoColor: "#FFF",
+                title: entry.teamrectitle,
+                info: entry.teamRecInfo,
+            }
+        %}
+    </div>
+
+    {%
+        include "components/_newsRectangleBox.twig" with {
+            background: "#FF8201",
+            titleColor: "#FFF",
+            title: socialBox.socialRectangleBoxTitle,
+            button1: socialBox.socialRectangleBoxButton01,
+            button2: socialBox.socialRectangleBoxButton02
+        }
+    %}
+
+    <div>
+        {%
+            include "components/_newsSlider.twig"
+        %}
+    </div>
+
+    <!-- Employee Details Modal -->
+    <div id="employeeModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal_Container">
+                    <img id="modal-photo" src="" alt="" class="modal-photo">
+                </div>
+                <div class="modal_Container_Details scrollbar scrollbar-thumb-[#FFCE70] scrollbar-track-transparent scrollbar-corner-transparent">
+                    <div class="modal-text">
+                        <div class="modal-Header">
+                            <div class"modal-Header-left">
+                                <div id="modal-title" class="modal-desc-team"></div>
+                                <div id="modal-position" class="modal-desc-team2"></div>
+                                <div id="modal-comp" class="modal-desc-team3"></div>
+                            </div>
+
+                            <div class"modal-Header-right">
+                                <a id="linkedin-link" href="#" target="_blank" rel="noopener noreferrer">
+                                    <img src="{{ siteUrl }}/assets/logo/linkedin.svg" alt="Impact" class="socialLogo-modal">
+                                </a>
+                            </div>
+                        </div>
+                        <div id="modal-description" class="modal-desc"></div>
+                        <div class="modalHr"></div>
+                    </div>
                 </div>
             </div>
         </div>
-
-        <div class="teamContainer-team">
-            {% for department in entry.teamDepartments.all() %}
-                <div class="leadershipUpperContainer-team" style="background-color: {{department.departmentColor}}">
-                    <div>
-                        <p class="leadershipUpperTitle-team">
-                            {{department.departmentTitle}}
-                        </p>
-                    </div>
-                    <div class="leadership-team">
-                        {% for member in department.underDepartment.all() %}
-                                <div class="responsive-team">
-                                    <div class="gallery-team">
-                                        {% set memberPhoto = member.memberPhoto.one() %}
-                                        <img src="{{memberPhoto.url}}" alt="{{member.memberName}}">
-                                        <div class="descContainer-team">
-                                            <div style="padding-top: 10px;">
-                                                <div class="desc-team">{{member.memberName}}</div>
-                                                <div class="desc-team2">{{member.memberPosition}}</div>
-                                                <div class="desc-team3">{{member.memberComp}}</div>
-                                            </div>
-                                            {% if member.memberMail %}
-                                                <a href="mailto:{{member.memberMail}}">
-                                                    <i class="fa fa-envelope" style="color: #005E2C;"></i>
-                                                </a>
-                                            {% endif %}
-                                        </div>
-                                    </div>
-                                </div>
-                        {% endfor %}
-                    </div>
-                </div>
-            {% endfor %}
-        </div>
-
-        <div id="carrer-opp">
-                {%
-                    include "components/_careerButtonBox.twig" with {
-                        background: "#124F29",
-                        titleColor: "#FFF",
-                        infoColor: "#FFF",
-                        title: entry.teamrectitle,
-                        info: entry.teamRecInfo,
-                    }
-                %}
-        </div>
-
-
-            {%
-                include "components/_newsRectangleBox.twig" with {
-                    background: "#FF8201",
-                    titleColor: "#FFF",
-                    title: socialBox.socialRectangleBoxTitle,
-                    button1: socialBox.socialRectangleBoxButton01,
-                    button2: socialBox.socialRectangleBoxButton02
-                }
-            %}
-
-            <div>
-            {%
-                include "components/_newsSlider.twig"
-            %}
-        </div>
-
-
     </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', (event) => {
+    // Get the modal
+    var modal = document.getElementById("employeeModal");
+
+    // Get the <span> element that closes the modal
+    var span = document.getElementsByClassName("close")[0];
+
+    // Loop through all employee cards and add click event listeners
+    var employeeCards = document.querySelectorAll('.open_modal');
+    employeeCards.forEach(card => {
+        card.addEventListener('click', function() {
+            var memberName = this.getAttribute('data-name');
+            var memberPosition = this.getAttribute('data-position');
+            var memberComp = this.getAttribute('data-comp');
+            var memberPhoto = this.getAttribute('data-photo');
+            var memberLinkedIn = this.getAttribute('data-linkedin');
+            var memberDescription = this.getAttribute('data-description');
+
+            // Populate the modal with the employee details
+            document.getElementById('modal-title').innerText = memberName;
+            document.getElementById('modal-position').innerText = memberPosition;
+            document.getElementById('modal-comp').innerText = memberComp;
+            document.getElementById('modal-photo').src = memberPhoto;
+            document.getElementById('modal-description').innerHTML = memberDescription;
+            document.getElementById('linkedin-link').href = memberLinkedIn;
+
+            // Show the modal
+            modal.style.display = "block";
+        });
+    });
+
+    // When the user clicks on <span> (x), close the modal
+    span.onclick = function() {
+        modal.style.display = "none";
+    }
+
+    // When the user clicks anywhere outside of the modal, close it
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+});
+</script>
+
 {% endblock %}

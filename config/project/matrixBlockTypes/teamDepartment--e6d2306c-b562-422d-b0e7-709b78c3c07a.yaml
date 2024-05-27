@@ -95,7 +95,7 @@ fields:
     searchable: false
     settings:
       blockTypeFields: 0
-      changedFieldIndicator: 1014691252
+      changedFieldIndicator: 487929527
       columns:
         __assoc__:
           -
@@ -121,6 +121,13 @@ fields:
                   - ''
           -
             - 3c4c3cf3-8bfc-4b50-8fd7-0a88c2de97e8 # Member Comp
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - f6c11210-eeba-4a2f-8e0e-911d9edc5e3f # Member Mail
             -
               __assoc__:
                 -

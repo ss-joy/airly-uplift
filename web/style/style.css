@@ -44,3 +44,21 @@ body {
         margin: auto;
     }
 }
+
+@layer utilities {
+    .scrollbar::-webkit-scrollbar {
+      width: 8px;
+    }
+  
+    .scrollbar::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.50);
+    }
+  
+    .scrollbar::-webkit-scrollbar-thumb {
+      background: #ffffff;
+    }
+  
+    .scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #ffffff;
+    }
+  }

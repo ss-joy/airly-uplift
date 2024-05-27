@@ -1,15 +1,15 @@
-dateModified: 1716366806
+dateModified: 1716799150
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
   replyToEmail: null
   template: null
   transportSettings:
-    host: smtp.office365.com
-    password: H.984758329912og
-    port: '587'
+    host: $EMAIL_HOSTNAME
+    password: $EMAIL_PASSWORD
+    port: $EMAIL_PORT
     useAuthentication: '1'
-    username: craftmail@upliftnw.org
+    username: $EMAIL_USERNAME
   transportType: craft\mail\transportadapters\Smtp
 fs:
   images:
@@ -112,6 +112,7 @@ meta:
     5b47d307-c672-45ff-8613-3ec2946acba4: 'Stock Title' # Stock Title
     05b63202-9217-469c-9ceb-3ac67c613cf3: 'Career Opportunities Buttons' # Career Opportunities Buttons
     5caa7e1e-0a6a-4866-8b41-741a8eac8aa8: 'Impact Report URL' # Impact Report URL
+    5f3c6320-6e96-43cd-9406-fe8143be5509: 'Member LinkedIn' # Member LinkedIn
     6a2b3658-1e25-4ae0-8726-1f5902e1890e: 'Hire Page Box03 Info' # Hire Page Box03 Info
     6a521f74-bc1d-4abf-a8a4-2a040bf021e5: 'About -> Meet Our Team' # About -> Meet Our Team
     6b021305-2ac2-4704-9e4b-25f3910f1258: 'History Box Image 04' # History Box Image 04
@@ -288,6 +289,7 @@ meta:
     a24c7684-e1f2-4daf-8c31-d72d7f7b7f78: 'Header Navigation Item 03 Sub item 02' # Header Navigation Item 03 Sub item 02
     a33c0174-5170-4df1-9689-c16d38e88c29: 'Partner Box02 Info' # Partner Box02 Info
     a56ed381-875a-416c-acc2-8dd71edcc8c1: 'Contact US' # Contact US
+    a72c376f-33aa-43a1-84bb-2ca18536e812: 'Member Description' # Member Description
     ab25481a-a6de-43b2-ac60-c138ed7629ce: LeftTitle # LeftTitle
     abca28c8-cb03-4f34-b9bc-959b423c03e9: 'Contact Right Side' # Contact Right Side
     abdbb39e-05e9-4f9a-95fe-1a364bbb8fc8: 'Member Position' # Member Position
