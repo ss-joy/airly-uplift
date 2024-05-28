@@ -331,8 +331,11 @@
 }
 
 .modal-photo {
-  max-width: -webkit-fill-available;
-  max-height: -webkit-fill-available;
+  /* max-width: -webkit-fill-available;
+  max-height: -webkit-fill-available; */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .modal-Header {
