@@ -26,26 +26,31 @@
                         {{ department.departmentTitle }}
                     </p>
                 </div>
+
                 <div class="leadership-team">
                     {% for member in department.underDepartment.all() %}
                         {% set memberPhoto = member.memberPhoto.one() %}
                         <div class="responsive-team">
                             <div class="gallery-team">
-                                <div class="open_modal"
-                                    data-name="{{ member.memberName }}"
-                                    data-position="{{ member.memberPosition }}"
-                                    data-comp="{{ member.memberComp }}"
-                                    data-photo="{{ memberPhoto.url }}"
-                                    data-linkedin="{{ member.memberLinkedin }}"
-                                    data-description="{{ member.memberDescription }}"
-                                >
-                                    {# <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}"> #}
-                                    <div class="image-wrapper">
-                                        <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}">
-                                        <div class="gradient-overlay"></div>
-                                        <button class="learn-more-button">LEARN MORE</button>
+                                {% if department.showModal == 'yes' %}
+                                    <div class="open_modal"
+                                        data-name="{{ member.memberName }}"
+                                        data-position="{{ member.memberPosition }}"
+                                        data-comp="{{ member.memberComp }}"
+                                        data-photo="{{ memberPhoto.url }}"
+                                        data-linkedin="{{ member.memberLinkedin }}"
+                                        data-description="{{ member.memberDescription }}"
+                                    >
+                                        {# <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}"> #}
+                                        <div class="image-wrapper">
+                                            <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}">
+                                            <div class="gradient-overlay"></div>
+                                            <button class="learn-more-button">LEARN MORE</button>
+                                        </div>
                                     </div>
-                                </div>
+                                {% else %}
+                                    <img src="{{ memberPhoto.url }}" alt="{{ member.memberName }}">
+                                {% endif %}
                                 <div class="descContainer-team">
                                     <div style="padding-top: 10px;">
                                         <div class="desc-team">{{ member.memberName }}</div>

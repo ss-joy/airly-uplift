@@ -31,6 +31,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 9810f22f-e97f-4a1c-89b0-c1bb81460846 # Show Modal
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c84f9502-e5f8-4b09-be81-73c8c8b98336
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 09ebfc6d-aa57-4ccc-91d0-1791afc608a1 # Under Department
             instructions: null
             label: null
@@ -95,7 +107,7 @@ fields:
     searchable: false
     settings:
       blockTypeFields: 0
-      changedFieldIndicator: 487929527
+      changedFieldIndicator: 514720134
       columns:
         __assoc__:
           -
@@ -133,6 +145,20 @@ fields:
                 -
                   - width
                   - ''
+          -
+            - 5f3c6320-6e96-43cd-9406-fe8143be5509 # Member LinkedIn
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - a72c376f-33aa-43a1-84bb-2ca18536e812 # Member Description
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
       contentTable: '{{%stc_26_underdepartment}}'
       fieldLayout: matrix
       maxRows: null
@@ -144,6 +170,42 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: verbb\supertable\fields\SuperTableField
+  9810f22f-e97f-4a1c-89b0-c1bb81460846: # Show Modal
+    columnSuffix: sfokccjl
+    contentColumnType: string(3)
+    fieldGroup: null
+    handle: showModal
+    instructions: 'Enable show modal'
+    name: 'Show Modal'
+    searchable: false
+    settings:
+      columnType: null
+      options:
+        -
+          __assoc__:
+            -
+              - label
+              - 'Yes'
+            -
+              - value
+              - 'yes'
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - 'No'
+            -
+              - value
+              - 'no'
+            -
+              - default
+              - '1'
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\RadioButtons
 handle: teamDepartment
 name: 'Team Department'
 sortOrder: 1
