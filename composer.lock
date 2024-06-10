@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "74aad1ab4e370edd545841a2270fb556",
+    "content-hash": "09d2f2e971af6752130f6c8c04f30964",
     "packages": [
         {
             "name": "cebe/markdown",
@@ -491,11 +491,11 @@
         },
         {
             "name": "craftcms/cms",
-            "version": "4.9.5",
+            "version": "4.9.7",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms/zipball/12bb8e12b82ec4638a2d0ddc64572b82894bcc95",
-                "reference": "12bb8e12b82ec4638a2d0ddc64572b82894bcc95",
+                "url": "https://api.github.com/repos/craftcms/cms/zipball/10ec88933ec6f03c54b531ced39e7a52d197c8b5",
+                "reference": "10ec88933ec6f03c54b531ced39e7a52d197c8b5",
                 "shasum": ""
             },
             "require": {
@@ -583,7 +583,7 @@
                 "docs": "https://craftcms.com/docs/4.x/",
                 "rss": "https://github.com/craftcms/cms/releases.atom"
             },
-            "time": "2024-05-22T19:48:25+00:00"
+            "time": "2024-06-05T15:56:18+00:00"
         },
         {
             "name": "craftcms/html-field",
@@ -5336,5 +5336,5 @@
     "platform-overrides": {
         "php": "8.0.2"
     },
-    "plugin-api-version": "2.3.0"
+    "plugin-api-version": "2.6.0"
 }
