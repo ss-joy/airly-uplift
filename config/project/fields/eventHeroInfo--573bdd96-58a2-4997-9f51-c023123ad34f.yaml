@@ -2,7 +2,7 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: e4431576-7ac1-44ba-b605-6b5e64ed1908 # Events
 handle: eventHeroInfo
-instructions: 'Event page -> Hero -> Info'
+instructions: 'keeps the word count below 80 to fit your design requirements.'
 name: 'Event Hero Info'
 searchable: false
 settings:
