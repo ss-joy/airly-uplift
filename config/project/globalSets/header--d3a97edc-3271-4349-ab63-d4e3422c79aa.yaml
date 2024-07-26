@@ -166,6 +166,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: f044cc8b-3615-4f8d-9d84-8296e9b684bf # Header Navigation Item 04 Sub item 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 58e4e1d6-27d2-4c24-9eaf-3afa830b7824
+            userCondition: null
+            warning: null
+            width: 100
         name: Header
         uid: de966ad2-680a-4108-a247-d85d04666afa
         userCondition: null

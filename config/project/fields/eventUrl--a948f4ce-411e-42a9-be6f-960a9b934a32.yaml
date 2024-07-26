@@ -1,0 +1,14 @@
+columnSuffix: nfbatasn
+contentColumnType: string(255)
+fieldGroup: d7e0e2a4-8fb9-4deb-930b-bcdb48efa054 # 3rd Annual Empowerment Luncheon
+handle: eventUrl
+instructions: null
+name: 'Event URL'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

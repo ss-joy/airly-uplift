@@ -88,6 +88,11 @@ fieldLayouts:
         name: Boxes
         uid: ee601e90-6903-4b1a-a990-acf0330f5335
         userCondition: null
+      -
+        elementCondition: null
+        name: '2024 EMPOWERMENT LUNCHEON'
+        uid: 448feeb6-dbaa-4d30-bec2-cd17e4118c29
+        userCondition: null
 handle: events
 hasTitleField: false
 name: Events

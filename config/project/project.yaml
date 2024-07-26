@@ -1,4 +1,4 @@
-dateModified: 1720677591
+dateModified: 1721032136
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -88,6 +88,7 @@ meta:
     2eb2c4b7-9dda-4338-b86b-233718164264: 'Brand Photo' # Brand Photo
     2f90bef3-5f9b-4fc5-8ba2-a8fcfefc227b: 'Home Box Image 01' # Home Box Image 01
     3a6b7d03-c738-4e97-8010-6cf977200f16: Partner # Partner
+    3a62fa44-74b0-44c8-9656-684e7b899c47: 'Empowerment Luncheon Details' # Empowerment Luncheon Details
     3aff6c04-105e-49dc-b5c2-4ae4fb898504: 'Home Box 02 Info' # Home Box 02 Info
     3b6f8320-bfc3-45b5-9a2b-133a67161715: 'Secondary Button Destination' # Secondary Button Destination
     3b770e6e-bc2e-4a30-ad0d-b2e172940af0: 'partner Box02 Button Destination' # partner Box02 Button Destination
@@ -111,6 +112,7 @@ meta:
     5b1e4371-233e-43ec-a1ca-42d68b33ae60: SiteName # SiteName
     5b47d307-c672-45ff-8613-3ec2946acba4: 'Stock Title' # Stock Title
     05b63202-9217-469c-9ceb-3ac67c613cf3: 'Career Opportunities Buttons' # Career Opportunities Buttons
+    5ca1c4d2-1257-4f6e-b579-63c5e3387b4a: 'Luncheon Destination' # Luncheon Destination
     5caa7e1e-0a6a-4866-8b41-741a8eac8aa8: 'Impact Report URL' # Impact Report URL
     5f3c6320-6e96-43cd-9406-fe8143be5509: 'Member LinkedIn' # Member LinkedIn
     6a2b3658-1e25-4ae0-8726-1f5902e1890e: 'Hire Page Box03 Info' # Hire Page Box03 Info
@@ -118,6 +120,7 @@ meta:
     6b021305-2ac2-4704-9e4b-25f3910f1258: 'History Box Image 04' # History Box Image 04
     6b133af9-13c1-48d6-8d3d-8fa10b4dffc0: 'Home Rectangle Box 02 Info' # Home Rectangle Box 02 Info
     6b91557a-fe52-4f24-9d9e-0020d7add649: 'Meet Our Team' # Meet Our Team
+    6bad5664-0e0d-45dd-b3a0-f6e6be06b999: 'Empowerment Luncheon' # Empowerment Luncheon
     6d5823ca-8427-4229-b885-dd8f8833a8a8: 'Box 02 Button 01 Destination' # Box 02 Button 01 Destination
     6dc14d77-e0f3-4334-b45a-9ce23d1e963e: 'Hire Hero Image' # Hire Hero Image
     6ee1a16b-a6d6-4f7b-be80-5030c5ce1911: 'Report File' # Report File
@@ -286,11 +289,14 @@ meta:
     15716787-f9fa-4ff2-ac27-f7effcf98344: 'Centennial Hero Image' # Centennial Hero Image
     64708998-b828-4d30-bff8-3d1e71f21d63: 'Rate Title 01' # Rate Title 01
     a0925602-0781-4ca9-a472-b11ab8dbc586: 'Contact Title' # Contact Title
+    a6efb5e5-c302-40b8-a9aa-002984fb1b14: 'Empowerment Luncheon' # Empowerment Luncheon
     a9f2279f-4db1-4643-b53e-a9c1f379e316: 'Footer Email PlaceHolder' # Footer Email PlaceHolder
     a24c7684-e1f2-4daf-8c31-d72d7f7b7f78: 'Header Navigation Item 03 Sub item 02' # Header Navigation Item 03 Sub item 02
     a33c0174-5170-4df1-9689-c16d38e88c29: 'Partner Box02 Info' # Partner Box02 Info
     a56ed381-875a-416c-acc2-8dd71edcc8c1: 'Contact US' # Contact US
     a72c376f-33aa-43a1-84bb-2ca18536e812: 'Member Description' # Member Description
+    a948f4ce-411e-42a9-be6f-960a9b934a32: 'Event URL' # Event URL
+    ab880a52-b65f-4435-818b-7129efe7ea4b: 'Luncheon button' # Luncheon button
     ab25481a-a6de-43b2-ac60-c138ed7629ce: LeftTitle # LeftTitle
     abca28c8-cb03-4f34-b9bc-959b423c03e9: 'Contact Right Side' # Contact Right Side
     abdbb39e-05e9-4f9a-95fe-1a364bbb8fc8: 'Member Position' # Member Position
@@ -324,6 +330,7 @@ meta:
     c8dc8286-d7b8-436c-aac1-9e0622a0fb5f: Common # Common
     c25ddf7b-b377-4142-8360-6be67325e505: 'Events Info' # Events Info
     c48c7d5b-d94f-4bc5-b676-1d7a8fa9f2c4: 'Home Box 03 Button Destination' # Home Box 03 Button Destination
+    c94ef4cb-6fdb-4d0b-bb91-beec53e13157: 'UPLIFT NORTHWEST EMPOWERMENT LUNCHEON' # UPLIFT NORTHWEST EMPOWERMENT LUNCHEON
     c617add3-77fa-4747-af41-77880e7a9b6f: 'Team Rec Button 2' # Team Rec Button 2
     c4974bfe-0e2b-484a-900f-a1b5517a5251: 'Team Rec Button Link' # Team Rec Button Link
     c9958cb9-d504-4733-b49c-bab3e3666118: 'Team Member' # Team Member
@@ -342,6 +349,7 @@ meta:
     d3a97edc-3271-4349-ab63-d4e3422c79aa: Header # Header
     d5de0707-3c80-4e93-b469-b69e3036eecd: Email # Email
     d7c54e77-d916-4335-8aaa-1652cfd59639: 'Home Comment Slider' # Home Comment Slider
+    d7e0e2a4-8fb9-4deb-930b-bcdb48efa054: '3rd Annual Empowerment Luncheon' # 3rd Annual Empowerment Luncheon
     d9acf1c3-6518-481f-90fa-167a0526d5a5: Donation # Donation
     d9e49ff4-17ff-4faa-bff9-e75e84543f90: 'Leadership Members' # Leadership Members
     d170e843-34ae-4689-8199-0418a60e2244: 'Partner Box01 Info' # Partner Box01 Info
@@ -378,6 +386,7 @@ meta:
     ef5b69f1-c824-43fb-bccc-09e6144f853e: uplift # uplift
     ef6d3af2-1108-422a-b3ab-566f8cf9a974: 'Header Navigation Item 03 Sub item 03' # Header Navigation Item 03 Sub item 03
     eff34f7a-6d62-434b-b29c-bfa0f12a0d7b: 'partner Box03 Button Destination' # partner Box03 Button Destination
+    f044cc8b-3615-4f8d-9d84-8296e9b684bf: 'Header Navigation Item 04 Sub item 01' # Header Navigation Item 04 Sub item 01
     f6c11210-eeba-4a2f-8e0e-911d9edc5e3f: 'Member Mail' # Member Mail
     f11e7987-6c90-4957-ac88-6c00e72e204e: 'Header Nav Destination' # Header Nav Destination
     f47d4a03-2806-4891-8ce8-dd9f092f3dab: 'Only Comments slider' # Only Comments slider

@@ -1,0 +1,55 @@
+{% extends "index.twig" %}
+
+
+{% block content %}
+<div id="content">
+    <div class="homeSLiderContainer-team">
+        <div class="homeSLider-team">
+            <div class="leftContainer-team" style="background-image: url('{{siteUrl}}/assets/team/hero1.png');">
+                <p class="topContainerUpperTitle-team">
+                    Uplift Northwest Events
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="blogPostNewsContainer">
+        <h1 class="newsBoxTitle" style="text-align: center; margin-left: -5%">
+            {{entry.newsListTitle}}
+        </h1>
+        <div class="eventPostDateContainerBackground">
+            <div class="eventPostDateContainer">
+                <p class="eventPostDateEvent">
+                    Event
+                </p>
+                <p class="eventPostDate">
+                    {{ entry.newsDate|date('F j') }}
+                </p>
+                <p class="eventPostDate">
+                    @ {{entry.newsTime}}
+                </p>
+            </div>
+        </div>
+        {{entry.newsdescription}}
+    </div>
+
+    <div>
+        {%
+            include "components/_newsRectangleBox.twig" with {
+                background: "#FF8201",
+                titleColor: "#FFF",
+                title: socialBox.socialRectangleBoxTitle,
+                button1: socialBox.socialRectangleBoxButton01,
+                button2: socialBox.socialRectangleBoxButton02
+            }
+        %}
+    </div>
+
+    <div>
+        {%
+            include "components/_newsSlider.twig"
+        %}
+    </div>
+
+</div>
+{% endblock %}
