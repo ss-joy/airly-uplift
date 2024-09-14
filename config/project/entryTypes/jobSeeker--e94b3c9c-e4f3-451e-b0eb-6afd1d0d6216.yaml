@@ -81,6 +81,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 44ed565b-0eda-4e39-93b0-899e2d0a00ee # Seekers Button Enable
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4b70d3d6-c0aa-4bae-b417-3d5092107a71
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 3fc133de-fa2d-4ba5-aa59-a18cfdc8fe1b # Seekers Button
             instructions: null
             label: null

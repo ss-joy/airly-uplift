@@ -1,4 +1,4 @@
-dateModified: 1721032136
+dateModified: 1726210437
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -183,6 +183,7 @@ meta:
     39c49d66-534b-422e-b468-3f306aa7a0c2: 'Meet Our Team' # Meet Our Team
     39d824a7-2ae8-4e28-a207-2d642829fa8d: Footer # Footer
     43a14896-7af1-4848-8463-79cf19ad5e62: 'News Date' # News Date
+    44ed565b-0eda-4e39-93b0-899e2d0a00ee: 'Seekers Button Enable' # Seekers Button Enable
     49f77e9b-a197-4225-88ad-9e8d64574722: 'Social Rectangle Box Title' # Social Rectangle Box Title
     51ca75d6-86c9-496f-b4df-c24d69847b04: 'Our Partners' # Our Partners
     61c27518-3b1e-4dce-a2d1-48d2924f6bc4: CommentsSliderPhoto # CommentsSliderPhoto

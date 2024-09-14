@@ -147,7 +147,7 @@
     padding-left: 10px;
     padding-bottom: 30px; */
 
-    width: 681px;
+    max-width: 681px;
     height: auto;
     position: relative;
     top: 20%;

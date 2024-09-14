@@ -1,0 +1,35 @@
+columnSuffix: cwhnsrgj
+contentColumnType: string(3)
+fieldGroup: 0db42896-73e5-4781-8726-c731712c3e81 # Job seeker
+handle: seekersButtonEnable
+instructions: 'Enable button'
+name: 'Seekers Button Enable'
+searchable: false
+settings:
+  columnType: null
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - 'On'
+        -
+          - value
+          - 'on'
+        -
+          - default
+          - '1'
+    -
+      __assoc__:
+        -
+          - label
+          - 'Off'
+        -
+          - value
+          - 'off'
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\RadioButtons

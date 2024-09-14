@@ -18,26 +18,27 @@
                         background-size: cover;
                     ">
                 >
-                    <div class="topContainerUpper-events">
+                    <div class="topContainerUpper-seeker">
                         <p class="topContainerUpperTitle-events" style="color: #fff;">
                             {{entry.eventsTitle}}
                         </p>
                     </div>
-                    <div class="topContainer-events" style="padding-bottom: 30px;">
+                    <div class="topContainer-seeker" style="padding-bottom: 30px;">
                         <div class="topContainerTitleHead-seeker" style="color: #fff">
                             {{entry.seekersInfoHead}}
                         </div>
                         <div class="topContainerTitle-seeker" style="color: #fff;">
                             {{entry.eventsInfo}}
                         </div>
-                        <a href={{entry.seekersButtonLink}} target="_blank">
-                            {%
-                                include "components/_primaryButton.twig" with {
+                        {% if entry.seekersButtonEnable == 'on' %}
+                            <a href="{{ entry.seekersButtonLink }}" target="_blank">
+                                {% include "components/_primaryButton.twig" with {
                                     name: entry.seekersButton,
                                     buttonWidth: "335px"
-                                }
-                            %}
-                        </a>
+                                } %}
+                            </a>
+                        {% endif %}
+
                     </div>
                 </div>
 
