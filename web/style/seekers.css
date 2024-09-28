@@ -2,7 +2,8 @@
     font-family: var( --font-family-roboto);
     color: #FFFFFF;
 
-    font-size: 35px;
+    /* font-size: 35px; */
+    font-size: 10px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -64,7 +65,8 @@
         font-family: var( --font-family-roboto);
         color: #FFFFFF;
     
-        font-size: 28px;
+        /* font-size: 28px; */
+        font-size: 10px;
         font-style: normal;
         font-weight: 400;
         line-height: normal;
