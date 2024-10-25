@@ -13,6 +13,7 @@
     flex-direction: row;
     justify-content: space-between;
 }
+
 .boxPadding{
     width: 100%;
     padding-left: 80px;
@@ -85,6 +86,20 @@
     gap: 1em;
     overflow: hidden;
 }
+
+.boxPaddingRightWithCenteredText{
+    width: 100%;
+    padding-left: 45px;
+    padding-right: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    overflow: hidden;
+}
+
 .imageContainer{
     width: 50%;
 }

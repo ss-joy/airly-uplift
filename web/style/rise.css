@@ -1,0 +1,38 @@
+.greenBgText {
+  color: white !important;
+  background-color: #124f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 400px;
+  line-height: 50px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.riseTopContainerUpperTitle-events {
+  margin-top: 77px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.riseTopContainer-seeker {
+  width: 680px;
+  height: auto;
+  background: #22ae49;
+  position: relative;
+  top: 3%;
+  left: 8%;
+  padding-top: 41px;
+  padding-bottom: 60px;
+  padding-left: 27px;
+  padding-right: 27px;
+  overflow: hidden;
+}

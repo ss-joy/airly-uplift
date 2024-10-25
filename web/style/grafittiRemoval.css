@@ -1,0 +1,50 @@
+.grafittiRemovalPartnerContainer {
+  background-color: #124f29;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grafittiRemovalPartnerContainer p {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 56px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  width: 903px;
+}
+
+.grafittiRemovalPartnerContainer img {
+  width: 680px;
+  height: 235px;
+  margin-bottom: 40px;
+}
+
+.grafittiRemovalTopContainerUpperTitle-events {
+  margin-top: 33px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.grafittiRemovalTopContainer-seeker {
+  width: 680px;
+  height: auto;
+  background: #22ae49;
+  /* position: absolute; */
+  position: relative;
+  top: 3%;
+  left: 8%;
+  padding: 46px 27px;
+  padding-bottom: 72px !important;
+  overflow: hidden;
+}

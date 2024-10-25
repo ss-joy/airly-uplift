@@ -1,0 +1,139 @@
+.tempAndEventSingleRow {
+  display: flex;
+}
+
+.tempAndEventSingleRow:nth-child(1) .tempAndEventSingleBox:nth-child(1) {
+  background-color: #2f7a3e;
+  color: #fff;
+}
+
+.tempAndEventSingleRow:nth-child(1) .tempAndEventSingleBox:nth-child(2) {
+  background-color: #224e2a;
+  color: #fff;
+}
+
+.tempAndEventSingleRow:nth-child(2) .tempAndEventSingleBox:nth-child(1) {
+  background-color: #f2f2f2;
+  color: #2f7a3e;
+}
+
+.tempAndEventSingleRow:nth-child(2) .tempAndEventSingleBox:nth-child(2) {
+  background-color: #4caa49;
+  color: #fff;
+}
+
+.tempAndEventSingleRow:nth-child(3) .tempAndEventSingleBox:nth-child(1) {
+  background-color: #215c2c;
+  color: #fff;
+}
+.tempAndEventSingleRow:nth-child(3) .tempAndEventSingleBox:nth-child(2) {
+  background-color: #f2f2f2;
+  color: #2f7a3e;
+}
+
+.tempAndEventSingleRow .tempAndEventSingleBox {
+  flex: 1;
+}
+
+.tempAndEventSingleBox {
+  padding: 74px 86px;
+}
+
+.tempAndEventSingleBox p {
+  margin: 0;
+}
+
+.tempAndEventLogoContainer {
+  text-align: center;
+}
+
+.tempAndEventLogo {
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.tempAndEventSingleBoxTitle {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 34px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 25px !important;
+}
+
+.tempAndEventSingleBoxDesc {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  padding: 0;
+}
+
+.tempAndEventsTopContainerUpper-seeker {
+  max-width: 681px;
+  height: auto;
+  position: relative;
+  top: 7%;
+  left: 8%;
+  padding-left: 10px;
+  margin-top: 150px;
+}
+
+.tempAndEventsTopContainerUpperTitle-events {
+  margin-top: -30px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  margin-bottom: 65px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.tempAndEventstopContainer-seeker {
+  width: 680px;
+  height: auto;
+  background: #22ae49;
+  position: relative;
+  top: 3%;
+  left: 8%;
+  padding: 39px 27px;
+  padding-bottom: 60px;
+  overflow: hidden;
+}
+
+/* adjust widths of the desc texts  */
+
+.tempAndEventSingleRow:nth-child(1)
+  .tempAndEventSingleBox:nth-child(2)
+  .tempAndEventSingleBoxDesc {
+  max-width: 342px;
+  margin: 0 auto;
+}
+
+.tempAndEventSingleRow:nth-child(2)
+  .tempAndEventSingleBox:nth-child(1)
+  .tempAndEventSingleBoxDesc {
+  max-width: 364px;
+  margin: 0 auto;
+}
+
+.tempAndEventSingleRow:nth-child(2)
+  .tempAndEventSingleBox:nth-child(2)
+  .tempAndEventSingleBoxDesc {
+  max-width: 492px;
+  margin: 0 auto;
+}
+
+.tempAndEventSingleRow:nth-child(3)
+  .tempAndEventSingleBox:nth-child(2)
+  .tempAndEventSingleBoxDesc {
+  margin: 0 auto;
+  max-width: 492px;
+}

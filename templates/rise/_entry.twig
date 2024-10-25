@@ -1,0 +1,242 @@
+{% extends "index.twig" %}
+
+{% set heroImage = '../../web/assets/images/riseSlider1.png' %}
+{% set historyBoxImage02 = '../../web/assets/images/riseSlider2.png' %}
+{% set historyBoxImage03 = '../../web/assets/images/riseSlider3.png' %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-events">
+            <div class="homeSLider-events">
+
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                >
+                    <div class="topContainerUpper-seeker">
+                        <p class="riseTopContainerUpperTitle-events" style="color: #fff;">
+                            {# {{entry.eventsTitle}} #}
+                            RISE PROGRAM  
+                            </br>
+                            OVERVIEW
+                        </p>
+                    </div>
+                    <div class="riseTopContainer-seeker" style="padding-bottom: 30px;">
+                       
+                        <div class="topContainerTitle-seeker" style="color: #fff;">
+                            {# {{entry.eventsInfo}} #}
+                            The Roadmap to Independent and Sustainable Employment or <strong>RISE Program</strong> by Uplift Northwest is a comprehensive four-week training initiative designed to equip individuals with the skills needed to succeed in today’s workforce. Through a blend of personal development and targeted job search training, participants gain essential skills and receive hands-on support to become job ready.
+                        </div>
+                        {% if entry.seekersButtonEnable == 'on' %}
+                            <a href="{{ entry.seekersButtonLink }}" target="_blank">
+                                {% include "components/_primaryButton.twig" with {
+                                   
+                                    name: "Early Registration",
+                                    buttonWidth: "335px"
+                                } %}
+                            </a>
+                        {% endif %}
+
+                    </div>
+                </div>
+
+                {# mobile #}
+
+                <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                    <div class="topContainerUpper-eventsMobile">
+                        <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
+                            {{entry.eventsTitle}}
+                        </p>
+                    </div>
+                    <div class="topContainer-eventsMobile">
+                        <div class="topContainerTitleHead-seeker" style="color: #fff">
+                            {{entry.seekersInfoHead}}
+                        </div>
+                        <div class="topContainerTitle-seekerMobile" style="color: #fff">
+                            {{entry.eventsInfo}}
+                        </div>
+                        <a href={{entry.seekersButtonLink}} target="_blank">
+                            {%
+                                include "components/_primaryButton.twig" with {
+                                    name: entry.seekersButton,
+                                    buttonWidth: ""
+                                }
+                            %}
+                        </a>
+                    </div>
+                </div>
+
+
+                
+
+                <div class="rightContainer-events">
+                    {# <img src="{{heroImage.url}}" alt="Impact" class="image"> #}
+                    <img src="{{ siteUrl }}assets/images/riseMain1.png" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+
+         
+
+
+        {# box 2 #}
+         <div class="boxLayout">
+            <div class="boxContainer">
+                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
+                 <img src="{{ siteUrl }}assets/images/riseMain2.png" alt="Impact" class="image">
+            </div>
+
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: "Training Structure",
+                    titleSmall: "null",
+                    info: "Over the course of four weeks, participants will dive into themes such as Growth Mindset, Emotional Intelligence, Collaboration, and Workplace Skills.
+
+                    Classes are held four hours a day, Tuesday through Friday, blending interactive activities with role-playing, group work, and projects. Friday’s sessions are devoted to job search skills, including resume writing, interview preparation, and more.",
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+           
+          
+        </div>
+
+
+
+
+
+        {# box 3 #}
+        <div class="boxLayout">
+
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: "Incentives & Graduation",
+                    titleSmall: "null",
+                    info: "Participants are incentivized weekly with rewards like gift cards and work clothes, and are eligible for support services after week one, leading up to a final graduation where they will receive a certificate, a $600 stipend, and will be eligible for temp staffing. 
+
+                    Graduates are introduced to potential employers during a job fair and have access to ongoing career support.
+                    
+                    Whether you are looking to boost your employability or make a fresh start, the RISE Program offers the tools, training, and support to help you succeed. Enrollments are limited, so apply now! Applications will be accepted online on our website starting November 4th.",
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+
+             <div class="boxContainer">
+                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
+                <img src="{{ siteUrl }}assets/images/riseMain3.png" alt="Impact" class="image">
+            </div>
+          
+        </div>
+
+
+
+
+
+        {# box 4  #}
+
+         <div class="boxLayout">
+            <div class="boxContainer" style="width:100%">
+                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
+                <img  src="{{ siteUrl }}assets/images/riseMain4.png" alt="Impact" class="image">
+            </div>
+        </div>
+
+
+
+
+   
+        {# box 5 #}
+        <div class="boxLayout">
+
+            <div class="boxContainer">
+                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
+                <img src="{{ siteUrl }}assets/images/riseMain5.png" alt="Impact" class="image">
+            </div>
+
+
+
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: "Post-Graduation Support",
+                    titleSmall: "null",
+                    info: "After the program, graduates can continue developing their skills through optional specialized classes and job-specific training, while continuing to access services such as housing assistance and case management.",
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+          
+        </div>
+
+
+        {# green box  part #}
+
+        <div class="boxContainer" style="background-color:#124F29;width:100%">
+
+            <div class="boxPadding" style="width:100%">
+                <p class="greenBgText">Whether you are looking to boost your employability or make a fresh start, <strong>the RISE Program</strong> offers the tools, training, and support to help you succeed. </p>
+                <p class="greenBgText">Enrollments are limited, so apply now! Applications will be accepted online on our website starting November 4th.</p>               
+            </div>
+
+        </div>
+
+
+
+
+       
+         {# latest news part #}
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+        
+        {# news slider  #}
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}
