@@ -1,8 +1,8 @@
 {% extends "index.twig" %}
 
-{% set heroImage = '../../web/assets/images/riseSlider1.png' %}
-{% set historyBoxImage02 = '../../web/assets/images/riseSlider2.png' %}
-{% set historyBoxImage03 = '../../web/assets/images/riseSlider3.png' %}
+{% set heroImage = entry.temporaryAndEventStaffingHeroImage.one() %}
+{% set lastBoxImage = entry.temporaryAndEventStaffingLastBoxImage.one() %}
+
 
 {% block content %}
 <div id="content">
@@ -20,16 +20,13 @@
                 >
                     <div class="tempAndEventsTopContainerUpper-seeker">
                         <p class="tempAndEventsTopContainerUpperTitle-events" style="color: #fff;">
-                            {# {{entry.eventsTitle}} #}
-                            Staffing solutions
+                            
+                            {{entry.temporayAndEventStaffingTitle}}
                         </p>
                     </div>
                     <div class="tempAndEventstopContainer-seeker" style="padding-bottom: 30px;">
                         <div class="topContainerTitle-seeker" style="color: #fff;">
-                            {# {{entry.eventsInfo}} #}
-                            Uplift Northwest offers various types of workers through our Staffing Program, connecting
-                            individuals with temporary job opportunities across multiple industries. Here are some of
-                            the key types of work we facilitate:
+                            {{entry.temporaryAndEventStaffingDescription}}
                         </div>
                         {% if entry.seekersButtonEnable == 'on' %}
                             <a href="{{ entry.seekersButtonLink }}" target="_blank">
@@ -44,29 +41,21 @@
                     </div>
                 </div>
 
-                {# mobile #}
 
+
+                {# mobile #}
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
                     <div class="topContainerUpper-eventsMobile">
                         <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
-                            {{entry.eventsTitle}}
+                           {{entry.temporayAndEventStaffingTitle}}
                         </p>
                     </div>
                     <div class="topContainer-eventsMobile">
-                        <div class="topContainerTitleHead-seeker" style="color: #fff">
-                            {{entry.seekersInfoHead}}
-                        </div>
+                        
                         <div class="topContainerTitle-seekerMobile" style="color: #fff">
-                            {{entry.eventsInfo}}
+                             {{entry.temporaryAndEventStaffingDescription}}
                         </div>
-                        <a href={{entry.seekersButtonLink}} target="_blank">
-                            {%
-                                include "components/_primaryButton.twig" with {
-                                    name: entry.seekersButton,
-                                    buttonWidth: ""
-                                }
-                            %}
-                        </a>
+                        
                     </div>
                 </div>
 
@@ -74,11 +63,12 @@
                 
 
                 <div class="rightContainer-events">
-                    {# <img src="{{heroImage.url}}" alt="Impact" class="image"> #}
-                    <img src="{{ siteUrl }}assets/images/tempAndEventMain1.png" alt="Impact" class="image">
+                    <img src="{{heroImage.url}}" alt="Impact" class="image">
                 </div>
             </div>
         </div>
+
+
 
         {# grid part #}
         <div>
@@ -90,11 +80,10 @@
                     </div>
                     
                     <p class="tempAndEventSingleBoxTitle">
-                        Hospitality and Events
+                        {{entry.temporaryAndEventStaffingGrid1Title}}
                     </p>
                     <p class="tempAndEventSingleBoxDesc">
-                        Event set up and tear down, bartenders, servers, front of the
-                        house support staff, prep cooks, line cooks, and dishwashers.
+                        {{entry.temporaryAndEventStaffingGrid1Description}}
                     </p>
                 </div>  
 
@@ -104,10 +93,10 @@
                     </div>
                     
                     <p class="tempAndEventSingleBoxTitle">
-                        Non-Profit Support Staff
+                        {{entry.temporaryAndEventStaffingGrid2Title}}
                     </p>
                     <p class="tempAndEventSingleBoxDesc">
-                        Shelter monitoring, security services, front desk support.
+                        {{entry.temporaryAndEventStaffingGrid2Description}}
                     </p>
                 </div> 
             </div>
@@ -120,10 +109,10 @@
                     </div>
                     
                     <p class="tempAndEventSingleBoxTitle">
-                        Custodial services
+                         {{entry.temporaryAndEventStaffingGrid3Title}}
                     </p>
                     <p class="tempAndEventSingleBoxDesc">
-                        Maintenance technicians, porters, janitorial, and housekeeping.
+                        {{entry.temporaryAndEventStaffingGrid3Description}}
                     </p>
                 </div>  
 
@@ -133,11 +122,10 @@
                     </div>
                     
                     <p class="tempAndEventSingleBoxTitle">
-                        Warehouse and Logistics
+                        {{entry.temporaryAndEventStaffingGrid4Title}}
                     </p>
                     <p class="tempAndEventSingleBoxDesc">
-                        Work in warehouses, including packaging, sorting,
-                        loading/unloading, and inventory management.
+                       {{entry.temporaryAndEventStaffingGrid4Description}}
                     </p>
                 </div> 
             </div>
@@ -150,11 +138,10 @@
                     </div>
                     
                     <p class="tempAndEventSingleBoxTitle">
-                        Landscaping and Outdoor Maintenance
+                        {{entry.temporaryAndEventStaffingGrid5Title}}
                     </p>
                     <p class="tempAndEventSingleBoxDesc">
-                        Lawn care, gardening, maintenance of
-                        private properties, and outdoor cleanup.
+                        {{entry.temporaryAndEventStaffingGrid5Description}}
                     </p>
                 </div>  
 
@@ -164,17 +151,17 @@
                     </div>
                     
                     <p class="tempAndEventSingleBoxTitle">
-                        Labor and Construction
+                        {{entry.temporaryAndEventStaffingGrid6Title}}
                     </p>
                     <p class="tempAndEventSingleBoxDesc">
-                        General labor tasks such as site cleanup, moving
-                        materials, and assisting with construction projects.
+                        {{entry.temporaryAndEventStaffingGrid6Description}}
                     </p>
                 </div> 
             </div>
         </div>
 
         {# form here  #}
+        {# !complete #}
 
         <div>
             {%
@@ -192,12 +179,9 @@
                     background: "#FFF",
                     titleColor: "#000",
                     infoColor: "#000",
-                    title: "Permanent Job Opportunities",
+                    title: entry.temporaryAndEventStaffingLastBoxTitle,
                     titleSmall: "null",
-                    info: "These job placements not only provide short-term income but also help workers build
-                    skills that can lead to more permanent employment. Uplift Northwest works closely with
-                    businesses in these industries to create sustainable employment opportunities for
-                    individuals facing barriers to work.",
+                    info: entry.temporaryAndEventStaffingLastBoxDescription,
                     button: "",
                     position: "right",
                     herf: "",
@@ -210,10 +194,8 @@
             %}
 
              <div class="boxContainer">
-                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
-                <img src="{{ siteUrl }}assets/images/tempAndEventMain2.png" alt="Impact" class="image">
+                <img src="{{lastBoxImage.url}}" alt="Impact" class="image">
             </div>
-
           
         </div>
 

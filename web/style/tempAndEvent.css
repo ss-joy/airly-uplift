@@ -137,3 +137,10 @@
   margin: 0 auto;
   max-width: 492px;
 }
+
+/* handle responsiveness */
+@media screen and (max-width: 767px) {
+  .tempAndEventSingleRow {
+    flex-direction: column;
+  }
+}
