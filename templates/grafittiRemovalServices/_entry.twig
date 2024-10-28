@@ -1,8 +1,9 @@
 {% extends "index.twig" %}
 
 {% set heroImage = '../../web/assets/images/riseSlider1.png' %}
-{% set historyBoxImage02 = '../../web/assets/images/riseSlider2.png' %}
-{% set historyBoxImage03 = '../../web/assets/images/riseSlider3.png' %}
+{% set mainImage = entry.grafittiRemovalMainImage.one() %}
+{% set box1Image = entry.grafittiRemovalBox1Image.one() %}
+{% set partnerImage = entry.grafittiRemovalLastSectionImage.one() %}
 
 {% block content %}
 <div id="content">
@@ -20,36 +21,18 @@
                 >
                     <div class="topContainerUpper-seeker">
                         <p class="grafittiRemovalTopContainerUpperTitle-events" style="color: #fff;">
-                            {# {{entry.eventsTitle}} #}
-                            Graffiti Removal  </br> Services
+                           
+                            
+                            {{entry.grafittiRemovalMainTitle}}
                         </p>
                         
                     </div>
                     <div class="grafittiRemovalTopContainer-seeker" style="padding-bottom: 30px;">
-                        <div class="topContainerTitleHead-seeker" style="color: #fff">
-                            {# {{entry.seekersInfoHead}} #}
-                           
-                        </div>
+                       
                         <div class="topContainerTitle-seeker" style="color: #fff;">
-                            {# {{entry.eventsInfo}} #}
-                            Uplift Northwest offers Graffiti Removal Services as part of its commitment to maintaining
-                            clean, safe, and welcoming neighborhoods in the Greater Seattle area. Through this
-                            service, trained crews efficiently remove graffiti from public and private properties using
-                            environmentally safe techniques. By addressing vandalism promptly, Uplift Northwest can
-                            help businesses and communities enhance their curb appeal while providing meaningful
-                            employment opportunities to individuals overcoming barriers to work. This service not only
-                            supports the beautification of the city but also fosters a sense of pride and ownership in
-                            the local environment.
+                           {{entry.grafittiRemovalMainDescription}}
                         </div>
                         
-                            <a href="{{ entry.seekersButtonLink }}" target="_blank">
-                                {% include "components/_primaryButton.twig" with {
-                                   
-                                    name: "Early Registration",
-                                    buttonWidth: "335px"
-                                } %}
-                            </a>
-                       
 
                     </div>
                 </div>
@@ -59,27 +42,19 @@
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
                     <div class="grafittiRemovalTopContainerUpperEventsMobile">
                         <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
-                           Graffiti Removal  </br> Services
+                           {{entry.grafittiRemovalMainTitle}}
                         </p>
                     </div>
                     <div class="grafittiRemovalTopContainerEventsMobile">
                       
                         <div class="topContainerTitle-seekerMobile" style="color: #fff">
-                             Uplift Northwest offers Graffiti Removal Services as part of its commitment to maintaining
-                            clean, safe, and welcoming neighborhoods in the Greater Seattle area. Through this
-                            service, trained crews efficiently remove graffiti from public and private properties using
-                            environmentally safe techniques. By addressing vandalism promptly, Uplift Northwest can
-                            help businesses and communities enhance their curb appeal while providing meaningful
-                            employment opportunities to individuals overcoming barriers to work. This service not only
-                            supports the beautification of the city but also fosters a sense of pride and ownership in
-                            the local environment.
+                             {{entry.grafittiRemovalMainDescription}}
                         </div>
                      
                     </div>
                 </div>
                 <div class="rightContainer-events">
-                    {# <img src="{{heroImage.url}}" alt="Impact" class="image"> #}
-                    <img src="{{ siteUrl }}assets/images/grafittiMain1.png" alt="Impact" class="image">
+                    <img src="{{mainImage.url}}" alt="Impact" class="image">
                 </div>
             </div>
         </div>
@@ -87,12 +62,11 @@
 
 
    
-        {# box 2 #}
+        {# box 1 #}
         <div class="boxLayout">
 
             <div class="boxContainer">
-                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
-                <img src="{{ siteUrl }}assets/images/grafittiMain2.png" alt="Impact" class="image">
+                <img src="{{box1Image.url}}" alt="Impact" class="image">
             </div>
 
 
@@ -102,15 +76,9 @@
                     background: "#FFF",
                     titleColor: "#114F29",
                     infoColor: "#000",
-                    title: "Eco-Friendly Graffiti Removal Solutions",
+                    title: entry.grafittiRemovalBox1Title,
                     titleSmall: "null",
-                    info: "Graffiti Removal Inc. provides specialized graffiti removal chemicals that are eco-friendly and effective on various surfaces. Their products are designed to safely
-                    remove graffiti without damaging underlying materials like brick, concrete, or metal.
-
-                    These chemicals are biodegradable and meet high safety standards, making them
-                    ideal for use in urban areas and on sensitive surfaces. Graffiti Removal Inc.
-                    prioritizes sustainability while delivering powerful solutions for graffiti
-                    cleanup.",
+                    info: entry.grafittiRemovalBox1Description,
                     button: "",
                     position: "right",
                     herf: "",
@@ -129,8 +97,8 @@
 
         {# partner part  #}
         <div class="grafittiRemovalPartnerContainer">
-            <p>Proud to Partner with Seattle Local Business <u>Miller Paint<u/></p>
-            <img src="{{ siteUrl }}assets/images/grafittiMain3.png" alt="Impact" class="image">
+            {{entry.grafittiRemovalLastSection}}
+            <img src="{{ partnerImage.url }}" alt="Impact" class="image">
         </div>
  
         
