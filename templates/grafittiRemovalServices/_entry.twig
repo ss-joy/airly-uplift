@@ -41,7 +41,7 @@
                             supports the beautification of the city but also fosters a sense of pride and ownership in
                             the local environment.
                         </div>
-                        {% if entry.seekersButtonEnable == 'on' %}
+                        
                             <a href="{{ entry.seekersButtonLink }}" target="_blank">
                                 {% include "components/_primaryButton.twig" with {
                                    
@@ -49,7 +49,7 @@
                                     buttonWidth: "335px"
                                 } %}
                             </a>
-                        {% endif %}
+                       
 
                     </div>
                 </div>
@@ -57,26 +57,24 @@
                 {# mobile #}
 
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
-                    <div class="topContainerUpper-eventsMobile">
+                    <div class="grafittiRemovalTopContainerUpperEventsMobile">
                         <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
-                            {{entry.eventsTitle}}
+                           Graffiti Removal  </br> Services
                         </p>
                     </div>
-                    <div class="topContainer-eventsMobile">
-                        <div class="topContainerTitleHead-seeker" style="color: #fff">
-                            {{entry.seekersInfoHead}}
-                        </div>
+                    <div class="grafittiRemovalTopContainerEventsMobile">
+                      
                         <div class="topContainerTitle-seekerMobile" style="color: #fff">
-                            {{entry.eventsInfo}}
+                             Uplift Northwest offers Graffiti Removal Services as part of its commitment to maintaining
+                            clean, safe, and welcoming neighborhoods in the Greater Seattle area. Through this
+                            service, trained crews efficiently remove graffiti from public and private properties using
+                            environmentally safe techniques. By addressing vandalism promptly, Uplift Northwest can
+                            help businesses and communities enhance their curb appeal while providing meaningful
+                            employment opportunities to individuals overcoming barriers to work. This service not only
+                            supports the beautification of the city but also fosters a sense of pride and ownership in
+                            the local environment.
                         </div>
-                        <a href={{entry.seekersButtonLink}} target="_blank">
-                            {%
-                                include "components/_primaryButton.twig" with {
-                                    name: entry.seekersButton,
-                                    buttonWidth: ""
-                                }
-                            %}
-                        </a>
+                     
                     </div>
                 </div>
                 <div class="rightContainer-events">

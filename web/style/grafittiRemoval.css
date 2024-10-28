@@ -15,7 +15,7 @@
   line-height: 56px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  width: 903px;
+  max-width: 903px;
 }
 
 .grafittiRemovalPartnerContainer img {
@@ -47,4 +47,23 @@
   padding: 46px 27px;
   padding-bottom: 72px !important;
   overflow: hidden;
+}
+
+.grafittiRemovalTopContainerEventsMobile {
+  padding: 46px 27px;
+  padding-bottom: 72px;
+
+  margin-bottom: 30px;
+
+  font-family: var(--font-family-roboto);
+
+  width: 80%;
+  height: auto;
+  background: #22ae49;
+}
+
+.grafittiRemovalTopContainerUpperEventsMobile {
+  width: 80%;
+  height: auto;
+  padding-right: 54px;
 }
