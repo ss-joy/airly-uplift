@@ -1,8 +1,14 @@
 {% extends "index.twig" %}
 
 {% set heroImage = '../../web/assets/images/riseSlider1.png' %}
-{% set historyBoxImage02 = '../../web/assets/images/riseSlider2.png' %}
-{% set historyBoxImage03 = '../../web/assets/images/riseSlider3.png' %}
+{% set mainImage = entry.riseMainImage.one() %}
+{% set box1Image = entry.riseInfoBox1Image.one() %}
+{% set box2Image = entry.riseInfoBox2Image.one() %}
+{% set box3Image = entry.riseInfoBox3Image.one() %}
+{% set largeCenteredImage = entry.riseInfoLargeCenteredImage.one() %}
+
+
+
 
 {% block content %}
 <div id="content">
@@ -20,15 +26,13 @@
                 >
                     <div class="topContainerUpper-seeker">
                         <p class="riseTopContainerUpperTitle-events" style="color: #fff;">
-                            RISE PROGRAM  
-                            </br>
-                            OVERVIEW
+                           {{entry.riseMainTitle}}
                         </p>
                     </div>
                     <div class="riseTopContainer-seeker" style="padding-bottom: 30px;">
                        
                         <div class="riseTopContainerTitleSeeker" style="color: #fff;">
-                            The Roadmap to Independent and Sustainable Employment or <strong>RISE Program</strong> by Uplift Northwest is a comprehensive four-week training initiative designed to equip individuals with the skills needed to succeed in today’s workforce. Through a blend of personal development and targeted job search training, participants gain essential skills and receive hands-on support to become job ready.
+                            {{entry.riseMainDescription}}
                         </div>
                             <a href="{{ entry.seekersButtonLink }}" target="_blank">
                                 {% include "components/_primaryButton.twig" with {
@@ -46,12 +50,12 @@
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
                     <div class="riseTopContainerUpperEventsMobile">
                         <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
-                            RISE PROGRAM OVERVIEW
+                            {{entry.riseMainTitle}}
                         </p>
                     </div>
                     <div class="risetopContainerEventsMobile">
                         <div class="riseTopContainerTitleSeekerMobile" style="color: #fff">
-                            The Roadmap to Independent and Sustainable Employment or <strong>RISE Program</strong> by Uplift Northwest is a comprehensive four-week training initiative designed to equip individuals with the skills needed to succeed in today’s workforce. Through a blend of personal development and targeted job search training, participants gain essential skills and receive hands-on support to become job ready.
+                            {{entry.riseMainDescription}}
 
                         </div>
                         <a href={{entry.seekersButtonLink}} target="_blank">
@@ -69,8 +73,7 @@
                 
 
                 <div class="rightContainer-events">
-                    {# <img src="{{heroImage.url}}" alt="Impact" class="image"> #}
-                    <img src="{{ siteUrl }}assets/images/riseMain1.png" alt="Impact" class="image">
+                    <img src="{{mainImage.url}}" alt="Impact" class="image">
                 </div>
             </div>
         </div>
@@ -79,11 +82,10 @@
          
 
 
-        {# box 2 #}
+        {# box 1 #}
          <div class="boxLayout">
             <div class="boxContainer">
-                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
-                 <img src="{{ siteUrl }}assets/images/riseMain2.png" alt="Impact" class="image">
+                <img src="{{box1Image.url}}" alt="Impact" class="image">
             </div>
 
              {%
@@ -91,11 +93,9 @@
                     background: "#FFF",
                     titleColor: "#005E2C",
                     infoColor: "#000",
-                    title: "Training Structure",
+                    title: entry.riseInfoBox1Title,
                     titleSmall: "null",
-                    info: "Over the course of four weeks, participants will dive into themes such as Growth Mindset, Emotional Intelligence, Collaboration, and Workplace Skills.
-
-                    Classes are held four hours a day, Tuesday through Friday, blending interactive activities with role-playing, group work, and projects. Friday’s sessions are devoted to job search skills, including resume writing, interview preparation, and more.",
+                    info: entry.riseInfoBox1Description,
                     button: "",
                     position: "right",
                     herf: "",
@@ -114,7 +114,7 @@
 
 
 
-        {# box 3 #}
+        {# box 2 #}
         <div class="boxLayout">
 
              {%
@@ -122,13 +122,9 @@
                     background: "#FFF",
                     titleColor: "#005E2C",
                     infoColor: "#000",
-                    title: "Incentives & Graduation",
+                    title: entry.riseInfoBox2Title,
                     titleSmall: "null",
-                    info: "Participants are incentivized weekly with rewards like gift cards and work clothes, and are eligible for support services after week one, leading up to a final graduation where they will receive a certificate, a $600 stipend, and will be eligible for temp staffing. 
-
-                    Graduates are introduced to potential employers during a job fair and have access to ongoing career support.
-                    
-                    Whether you are looking to boost your employability or make a fresh start, the RISE Program offers the tools, training, and support to help you succeed. Enrollments are limited, so apply now! Applications will be accepted online on our website starting November 4th.",
+                    info: entry.riseInfoBox2Description,
                     button: "",
                     position: "right",
                     herf: "",
@@ -141,8 +137,7 @@
             %}
 
              <div class="boxContainer">
-                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
-                <img src="{{ siteUrl }}assets/images/riseMain3.png" alt="Impact" class="image">
+                <img src="{{box2Image.url}}" alt="Impact" class="image">
             </div>
           
         </div>
@@ -151,12 +146,11 @@
 
 
 
-        {# box 4  #}
+        {# Large centered Image part  #}
 
          <div class="boxLayout">
             <div class="boxContainer" style="width:100%">
-                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
-                <img  src="{{ siteUrl }}assets/images/riseMain4.png" alt="Impact" class="image">
+                <img src="{{largeCenteredImage.url}}" alt="Impact" class="image">
             </div>
         </div>
 
@@ -164,24 +158,19 @@
 
 
    
-        {# box 5 #}
+        {# box 3 #}
         <div class="boxLayout">
-
             <div class="boxContainer">
-                {# <img src="{{historyBoxImage03.url}}" alt="Impact" class="image"> #}
-                <img src="{{ siteUrl }}assets/images/riseMain5.png" alt="Impact" class="image">
+                <img src="{{box3Image.url}}" alt="Impact" class="image">
             </div>
-
-
-
              {%
                 include "components/_boxWithCenteredText.twig" with {
                     background: "#FFF",
                     titleColor: "#005E2C",
                     infoColor: "#000",
-                    title: "Post-Graduation Support",
+                    title: entry.riseInfoBox3Title,
                     titleSmall: "null",
-                    info: "After the program, graduates can continue developing their skills through optional specialized classes and job-specific training, while continuing to access services such as housing assistance and case management.",
+                    info: entry.riseInfoBox3Description,
                     button: "",
                     position: "right",
                     herf: "",
@@ -197,12 +186,10 @@
 
 
         {# green box  part #}
-
         <div class="boxContainer" style="background-color:#124F29;width:100%">
 
-            <div class="boxPadding" style="width:100%">
-                <p class="greenBgText">Whether you are looking to boost your employability or make a fresh start, <strong>the RISE Program</strong> offers the tools, training, and support to help you succeed. </p>
-                <p class="greenBgText">Enrollments are limited, so apply now! Applications will be accepted online on our website starting November 4th.</p>               
+            <div class="boxPadding greenBgText" style="width:100%">
+                {{entry.riseLastSection}}
             </div>
 
         </div>
