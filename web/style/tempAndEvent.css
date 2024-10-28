@@ -104,8 +104,11 @@
   top: 3%;
   left: 8%;
   padding: 39px 27px;
-  padding-bottom: 60px;
   overflow: hidden;
+}
+
+.tempAndEventstopContainer-seeker p {
+  margin: 0;
 }
 
 /* adjust widths of the desc texts  */
@@ -138,9 +141,61 @@
   max-width: 492px;
 }
 
+.tempAndEventsTopContainerUpperTitleEventsMobile {
+  font-family: var(--font-family-roboto);
+  font-size: 38.4px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 144.444%;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  color: #ffffff;
+  width: 80%;
+
+  margin-block-start: 0.5em;
+  margin-block-end: 0.5em;
+}
+
+.tempAndEventsTopContainerEventsMobile {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+
+  width: 80%;
+  height: auto;
+  background: #22ae49;
+  padding: 39px 27px;
+  font-family: var(--font-family-roboto);
+}
+
+.tempAndEventsTopContainerEventsMobile p {
+  margin: 0;
+}
+
+.tempAndEventsTopContainerUpperEventsMobile {
+  padding-left: 0px;
+  padding-right: 54px;
+  padding-bottom: 20px;
+  width: 80%;
+  height: auto;
+}
+
 /* handle responsiveness */
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 892px) {
   .tempAndEventSingleRow {
     flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 925px) {
+  .override-global-style {
+    flex-direction: column !important;
+  }
+
+  .override-global-style .boxContainer {
+    width: 100% !important;
   }
 }

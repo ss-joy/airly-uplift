@@ -24,19 +24,10 @@
                             {{entry.temporayAndEventStaffingTitle}}
                         </p>
                     </div>
-                    <div class="tempAndEventstopContainer-seeker" style="padding-bottom: 30px;">
+                    <div class="tempAndEventstopContainer-seeker">
                         <div class="topContainerTitle-seeker" style="color: #fff;">
                             {{entry.temporaryAndEventStaffingDescription}}
                         </div>
-                        {% if entry.seekersButtonEnable == 'on' %}
-                            <a href="{{ entry.seekersButtonLink }}" target="_blank">
-                                {% include "components/_primaryButton.twig" with {
-                                   
-                                    name: "Early Registration",
-                                    buttonWidth: "335px"
-                                } %}
-                            </a>
-                        {% endif %}
 
                     </div>
                 </div>
@@ -45,12 +36,12 @@
 
                 {# mobile #}
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
-                    <div class="topContainerUpper-eventsMobile">
-                        <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
+                    <div class="tempAndEventsTopContainerUpperEventsMobile">
+                        <p class="tempAndEventsTopContainerUpperTitleEventsMobile" style="color: #fff">
                            {{entry.temporayAndEventStaffingTitle}}
                         </p>
                     </div>
-                    <div class="topContainer-eventsMobile">
+                    <div class="tempAndEventsTopContainerEventsMobile">
                         
                         <div class="topContainerTitle-seekerMobile" style="color: #fff">
                              {{entry.temporaryAndEventStaffingDescription}}
@@ -171,9 +162,7 @@
 
    
         {# box 2 #}
-        <div class="boxLayout">
-
-           
+        <div class="boxLayout override-global-style">
              {%
                 include "components/_boxWithCenteredText.twig" with {
                     background: "#FFF",
@@ -192,7 +181,6 @@
                     buttonWidth : ""
                 }
             %}
-
              <div class="boxContainer">
                 <img src="{{lastBoxImage.url}}" alt="Impact" class="image">
             </div>
