@@ -66,9 +66,17 @@
   margin-bottom: 20px;
 }
 
+.riseTopContainerTitleSeeker p {
+  margin: 0;
+}
+
 .riseTopContainerUpperEventsMobile {
   width: 80%;
   height: auto;
   align-self: flex-start;
   padding: 0px 27px;
+}
+
+.rise-box-1 .boxPaddingRightWithCenteredText {
+  max-width: 409px;
 }
