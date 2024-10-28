@@ -20,7 +20,6 @@
                 >
                     <div class="topContainerUpper-seeker">
                         <p class="riseTopContainerUpperTitle-events" style="color: #fff;">
-                            {# {{entry.eventsTitle}} #}
                             RISE PROGRAM  
                             </br>
                             OVERVIEW
@@ -28,11 +27,9 @@
                     </div>
                     <div class="riseTopContainer-seeker" style="padding-bottom: 30px;">
                        
-                        <div class="topContainerTitle-seeker" style="color: #fff;">
-                            {# {{entry.eventsInfo}} #}
+                        <div class="riseTopContainerTitleSeeker" style="color: #fff;">
                             The Roadmap to Independent and Sustainable Employment or <strong>RISE Program</strong> by Uplift Northwest is a comprehensive four-week training initiative designed to equip individuals with the skills needed to succeed in today’s workforce. Through a blend of personal development and targeted job search training, participants gain essential skills and receive hands-on support to become job ready.
                         </div>
-                        {% if entry.seekersButtonEnable == 'on' %}
                             <a href="{{ entry.seekersButtonLink }}" target="_blank">
                                 {% include "components/_primaryButton.twig" with {
                                    
@@ -40,7 +37,6 @@
                                     buttonWidth: "335px"
                                 } %}
                             </a>
-                        {% endif %}
 
                     </div>
                 </div>
@@ -48,22 +44,20 @@
                 {# mobile #}
 
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
-                    <div class="topContainerUpper-eventsMobile">
+                    <div class="riseTopContainerUpperEventsMobile">
                         <p class="topContainerUpperTitle-eventsMobile" style="color: #fff">
-                            {{entry.eventsTitle}}
+                            RISE PROGRAM OVERVIEW
                         </p>
                     </div>
-                    <div class="topContainer-eventsMobile">
-                        <div class="topContainerTitleHead-seeker" style="color: #fff">
-                            {{entry.seekersInfoHead}}
-                        </div>
-                        <div class="topContainerTitle-seekerMobile" style="color: #fff">
-                            {{entry.eventsInfo}}
+                    <div class="risetopContainerEventsMobile">
+                        <div class="riseTopContainerTitleSeekerMobile" style="color: #fff">
+                            The Roadmap to Independent and Sustainable Employment or <strong>RISE Program</strong> by Uplift Northwest is a comprehensive four-week training initiative designed to equip individuals with the skills needed to succeed in today’s workforce. Through a blend of personal development and targeted job search training, participants gain essential skills and receive hands-on support to become job ready.
+
                         </div>
                         <a href={{entry.seekersButtonLink}} target="_blank">
                             {%
                                 include "components/_primaryButton.twig" with {
-                                    name: entry.seekersButton,
+                                    name: "Early Registration",
                                     buttonWidth: ""
                                 }
                             %}
