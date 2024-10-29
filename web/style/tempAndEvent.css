@@ -202,6 +202,21 @@
 
 /* handle form styles */
 
+.tempAndEventTopContainerUpperTitleContact {
+  margin-top: -100px;
+  padding: 20px;
+  padding-bottom: 52px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+
+  line-height: 56px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
 .tempAndEventsFormTopContainer {
   width: 80%;
   height: auto;
