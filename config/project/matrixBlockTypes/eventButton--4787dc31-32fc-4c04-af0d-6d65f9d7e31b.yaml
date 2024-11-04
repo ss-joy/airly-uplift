@@ -65,6 +65,7 @@ fields:
       maxLength: 255
       types:
         - url
+        - email
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Url

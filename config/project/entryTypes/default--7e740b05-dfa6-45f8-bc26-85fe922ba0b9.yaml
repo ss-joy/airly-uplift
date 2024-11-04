@@ -108,7 +108,7 @@ fieldLayouts:
             fieldUid: 2a14bfca-1663-49fd-be10-ef76762dece6 # News List Button
             instructions: null
             label: null
-            required: true
+            required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 375b20b2-63cf-4c13-a049-1a357aa20f52
