@@ -91,6 +91,21 @@
 
 
 
+									{% case "date" %}
+										<div class="form-group tempAndEventsFieldContainer">
+											<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+											<input 
+												class="form-control tempAndEventsFormInputs" 
+												type="date" 
+												name="{{ field.name }}" 
+												id="{{ field.name }}" 
+												min="{{ "now"|date("Y-m-d") }}"  
+												value="{{ values[field.name] ?? '' }}" 
+											/>
+										</div>
+
+
+
 									{% default %}
 										<div class="form-group tempAndEventsFieldContainer">
 											<label class="tempAndEventsFormLabels">{{field.label}}</label>
