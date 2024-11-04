@@ -2,19 +2,20 @@
     <link rel="stylesheet" href="{{siteUrl}}style/tempAndEventsSlide.css" type="text/css">
 {% endblock %}
 
-<div class="twmpAndEventsSliderContainer">
-
-    <div class="wrapper">
-        <div class="carousel">
-            {% for brand in entry.temporaryAndEventStaffingBrandsImageSlider.all() %}
-                {% set brandPhoto = brand.image.one() %}
-                <img src="{{brandPhoto.url}}" alt="img" draggable="false">
-            {% endfor %}
+<div class="tempAndEventsSliderWrapper">
+    <div class="twmpAndEventsSliderContainer">
+        <div class="wrapper">
+            <div class="carousel">
+                {% for brand in entry.temporaryAndEventStaffingBrandsImageSlider.all() %}
+                    {% set brandPhoto = brand.image.one() %}
+                    <img src="{{brandPhoto.url}}" alt="img" draggable="false">
+                {% endfor %}
+            </div>
         </div>
-    </div>
-    <div class="twmpAndEventsSliderBox">
-        <a id="left" class="prev">&#10094;</a>
-        <a id="right" class="next">&#10095;</a>
+        <div class="twmpAndEventsSliderBox">
+            <a id="left" class="prev">&#10094;</a>
+            <a id="right" class="next">&#10095;</a>
+        </div>
     </div>
 </div>
 
