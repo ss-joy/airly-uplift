@@ -217,6 +217,12 @@
   color: #ffffff;
 }
 
+@media screen and (max-width: 767px) {
+  .tempAndEventTopContainerUpperTitleContact {
+    margin-top: 0;
+  }
+}
+
 .tempAndEventsFormTopContainer {
   width: 80%;
   height: auto;
