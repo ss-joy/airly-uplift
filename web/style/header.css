@@ -7,7 +7,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 50px;
+    padding: 0 40px;
     background: #fff;
     position: sticky;
     top: 0;
@@ -16,6 +16,9 @@ header {
 header .header-left {
     display: flex;
     align-items: center;
+    flex-grow: 1;
+    justify-content: space-between;
+
 }
 header .header-left .logo {
     width: 80px;
@@ -27,6 +30,7 @@ header .header-left .logo {
 .nav-bar ul {
     display: flex;
     list-style: none;
+    padding-left: 0;
 }
 .nav-bar ul li {
     height: 80px;
@@ -57,6 +61,11 @@ header .header-left .logo {
 .nav-bar ul li:hover {
     background: rgba(34, 174, 73, 0.209244);
 }
+
+.nav-bar div ul{
+    gap:12px;
+}
+
 .nav-bar .login-signup {
     display: none;
 }
@@ -103,7 +112,7 @@ header .header-right .hamburger div {
     border: none;
     outline: none;
     color: #000;
-    padding: 14px 16px;
+    padding: 14px 0;
     background-color: inherit;
     margin: 0;
     height: 80px;
@@ -213,6 +222,7 @@ header .header-right .hamburger div {
         display: flex;
         align-items: center;
         justify-content: space-between;
+        padding: 14px 16px;
       }
 
     .dropdown a {
