@@ -23,7 +23,7 @@
 
 
 {% block content %}
-<div id="content">
+<div id="content" class="publicWorksContent">
        
 
 
@@ -99,7 +99,7 @@
                 <p class="pubGrid2p1">{{entry.publicWorksServiceTwoTitle}}</p>
                {{entry.publicWorksServiceTwoDescription}}
             </div>
-            <div>
+            <div class="publicWorksJobTraining">
                 <img src="{{ siteUrl }}assets/logo/building-magnifying-glass.svg" alt="Impact" class="publicWorksServicesGridImage">
                 <p class="pubGrid3p1">{{entry.publicWorksServiceThreeTitle}}</p>
                 {{entry.publicWorksServiceThreeDescription}}
@@ -110,13 +110,14 @@
 
 
         {# logo list part  #}
-        <section class="pubWorksLogoList">
+        <div class="pubWorksLogoListWrapper">
+            <section class="pubWorksLogoList">
             <img src="{{logoGridImage1.url}}" alt="Impact">
             <img src="{{logoGridImage2.url}}" alt="Impact">
             <img src="{{logoGridImage3.url}}" alt="Impact">
             <img src="{{logoGridImage4.url}}" alt="Impact">
-
         </section>
+        </div>
 
 
 
@@ -167,14 +168,14 @@
                 <p>{{entry.publicWorksSupportTwoTitle}}</p>
                 {{entry.publicWorksSupportTwoDescription}}
             </div>
-            <div>
+            <div class="publicWorksWorkForceDep">
                 <img src="{{ siteUrl }}assets/logo/screwdriver-wrench-white.png" alt="Impact" class="publicWorksServicesGridImage">
                 <p>{{entry.publicWorksSupportThreeTitle}}</p>
                {{entry.publicWorksSupportThreeDescription}}
             </div>
         </section>
 
-
+        {# form  #}
         <div>
             {%
                 include "components/_inquireMoreInfo.twig"

@@ -1,15 +1,27 @@
+.publicWorksContent {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media screen and (min-width: 550px) {
+  .publicWorksContent {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+}
+
+/* hero section  */
 .publicWorksHero {
-  text-transform: uppercase;
-  height: 168px;
   color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 48px;
+  font-size: 28px;
   font-style: normal;
   font-weight: 700;
-  line-height: 56px;
+  line-height: 40px; /* 142.857% */
   letter-spacing: 2px;
   text-transform: uppercase;
+  height: 120px;
 
   display: flex;
   align-items: center;
@@ -20,8 +32,102 @@
   background-size: cover;
 }
 
-.publicWorksMainSection {
-  height: 285px !important;
+@media screen and (min-width: 768px) {
+  .publicWorksHero {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    height: 168px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksHero {
+    text-transform: uppercase;
+    height: 168px;
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+  }
+}
+
+/* first box */
+
+.boxLayout.publicWorksMainSection {
+  flex-direction: column-reverse;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksMainSection {
+    flex-direction: row;
+  }
+}
+
+.publicWorksMainSection .boxPaddingRightWithCenteredText {
+  padding: 40px 30px;
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksMainSection .boxPaddingRightWithCenteredText {
+    padding: 64.6px 77.5px;
+  }
+}
+
+.publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
+  margin: 0 !important;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
+    font-size: 16px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
+    font-size: 18px;
+  }
+}
+
+.publicWorksMainSection .boxPaddingRightWithCenteredText h1 {
+  display: none;
+}
+
+.publicWorksMainSection .boxContainer img {
+  object-fit: cover;
+  height: 100%;
+}
+
+.publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
+  padding: 0;
 }
 
 .publicWorksMainSection div:nth-of-type(1) {
@@ -36,23 +142,233 @@
   padding-left: 77.5px;
 }
 
+@media screen and (min-width: 1440px) {
+  .publicWorksMainSection {
+    height: 285px !important;
+  }
+}
+
+/* 
+
+
+litter service  
+
+
+*/
+.boxLayout.publicWorksLitterService {
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksLitterService {
+    height: 677px;
+    flex-direction: row;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksLitterService.boxLayout {
+    max-height: 677px;
+  }
+}
+
+.boxLayout.publicWorksLitterService .boxContainer:nth-of-type(2) {
+  height: 620px;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksLitterService .boxContainer:nth-of-type(2) {
+    height: 100%;
+  }
+}
+
+.boxLayout.publicWorksLitterService .boxContainer .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksLitterService .boxContainer .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.publicWorksLitterService .boxContainer .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+}
+
+.boxLayout.publicWorksLitterService .boxContainer .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksLitterService .boxContainer .boxInfo {
+    font-size: 17px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.publicWorksLitterService .boxContainer .boxInfo {
+    font-size: 18px;
+  }
+}
+
 .publicWorksLitterService .boxContainer .boxInfo {
   max-width: 443px;
 }
 
+.boxLayout.publicWorksLitterService
+  .boxContainer
+  .boxPaddingRightWithCenteredText {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksLitterService
+    .boxContainer
+    .boxPaddingRightWithCenteredText {
+    padding-left: 26px;
+    padding-right: 20px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.publicWorksLitterService
+    .boxContainer
+    .boxPaddingRightWithCenteredText {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+}
+
+.publicWorksLitterService .boxContainer img {
+  height: 620px;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksLitterService .boxContainer img {
+    height: 100%;
+  }
+}
+
+/* 
+
+
+grid part  
+
+
+*/
+
 .publicWorksGrid {
   display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksGrid {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid {
+    display: flex;
+    flex-wrap: nowrap;
+  }
 }
 
 .publicWorksGrid > * {
   flex: 1;
   text-align: center;
   font-family: Roboto;
-  padding: 88px 28px;
+  padding: 44px 16px;
+  height: 364px;
+  box-sizing: border-box;
 }
 
 .publicWorksServicesGridImage {
-  height: 50px;
+  height: 36px;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksGrid > * {
+    flex: 1;
+    text-align: center;
+    font-family: Roboto;
+    padding: 48px 28px;
+    height: 364px;
+    box-sizing: border-box;
+  }
+}
+
+@media screen and (min-width: 882px) {
+  .publicWorksGrid > * {
+    height: auto;
+    padding: 88px 28px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid > * {
+    padding: 88px 28px;
+  }
+  .publicWorksServicesGridImage {
+    height: 50px;
+  }
+}
+/* code to make the 3rd box go on to the 2nd line  */
+@media screen and (min-width: 768px) {
+  .publicWorksGrid .publicWorksJobTraining {
+    min-width: 43%;
+    max-width: 43%;
+    margin: 0px 300px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid .publicWorksJobTraining {
+    min-width: auto;
+    max-width: none;
+    margin: 0px 0px;
+  }
+}
+/* code to make the 3rd box go on to the 2nd line  */
+
+/* center the description texts */
+.publicWorksGrid div p:nth-of-type(2) {
+  margin: 0 auto !important;
 }
 
 .publicWorksGrid div:nth-of-type(1) {
@@ -67,115 +383,446 @@
   background-color: #2f7a3e;
 }
 
+/* font adjustments  */
+
+/* for mobile screen  */
 .publicWorksGrid div:nth-of-type(1) p:nth-of-type(1) {
   color: #2f7a3e;
   text-align: center;
   font-family: Roboto;
-  font-size: 34px;
+  font-size: 24px;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
   text-transform: uppercase;
-  margin-top: 20px;
-  margin-bottom: 25px;
 }
 
 .publicWorksGrid div:nth-of-type(1) p:nth-of-type(1) + p {
   color: #2f7a3e;
   text-align: center;
   font-family: Roboto;
-  font-size: 18px;
+  font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 26px;
-  margin: 0;
-  max-width: 386px;
+  line-height: 26px; /* 162.5% */
 }
 
 .publicWorksGrid div:nth-of-type(2) p:nth-of-type(1) {
-  color: white;
+  color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 34px;
+  font-size: 24px;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
   text-transform: uppercase;
-  margin-top: 20px;
-  margin-bottom: 25px;
 }
 
 .publicWorksGrid div:nth-of-type(2) p:nth-of-type(1) + p {
-  color: white;
+  color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 18px;
+  font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 26px;
-  margin: 0;
-  max-width: 386px;
+  line-height: 26px; /* 162.5% */
 }
 
 .publicWorksGrid div:nth-of-type(3) p:nth-of-type(1) {
-  color: white;
+  color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 34px;
+  font-size: 24px;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
   text-transform: uppercase;
-  margin-top: 20px;
-  margin-bottom: 25px;
 }
 
 .publicWorksGrid div:nth-of-type(3) p:nth-of-type(1) + p {
-  color: white;
+  color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 18px;
+  font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 26px;
-  margin: 0;
-  max-width: 386px;
+  line-height: 26px; /* 162.5% */
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksGrid div:nth-of-type(1) p:nth-of-type(1) {
+    color: #2f7a3e;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  .publicWorksGrid div:nth-of-type(1) p:nth-of-type(1) + p {
+    color: #2f7a3e;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .publicWorksGrid div:nth-of-type(2) p:nth-of-type(1) {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  .publicWorksGrid div:nth-of-type(2) p:nth-of-type(1) + p {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .publicWorksGrid div:nth-of-type(3) p:nth-of-type(1) {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  .publicWorksGrid div:nth-of-type(3) p:nth-of-type(1) + p {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid div:nth-of-type(1) p:nth-of-type(1) {
+    color: #2f7a3e;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 25px;
+  }
+
+  .publicWorksGrid div:nth-of-type(1) p:nth-of-type(1) + p {
+    color: #2f7a3e;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    margin: 0;
+    max-width: 386px;
+  }
+
+  .publicWorksGrid div:nth-of-type(2) p:nth-of-type(1) {
+    color: white;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 25px;
+  }
+
+  .publicWorksGrid div:nth-of-type(2) p:nth-of-type(1) + p {
+    color: white;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    margin: 0;
+    max-width: 386px;
+  }
+
+  .publicWorksGrid div:nth-of-type(3) p:nth-of-type(1) {
+    color: white;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 25px;
+  }
+
+  .publicWorksGrid div:nth-of-type(3) p:nth-of-type(1) + p {
+    color: white;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    margin: 0;
+    max-width: 386px;
+  }
+}
+
+/* 
+
+
+logo list  
+
+
+*/
+
+.pubWorksLogoListWrapper {
+  box-sizing: border-box;
+  height: 275px;
+  overflow: hidden;
 }
 
 .pubWorksLogoList {
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  gap: 180.26px;
-  padding: 90px 64px;
+  gap: 30px;
+  padding: 54px 0px;
+  width: 100%;
+  height: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .pubWorksLogoListWrapper {
+    box-sizing: border-box;
+    height: 275px;
+    position: relative;
+  }
+
+  .pubWorksLogoList {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 54px 64px;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: -145px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .pubWorksLogoListWrapper {
+    box-sizing: border-box;
+    height: 275px;
+    overflow: hidden;
+  }
+
+  .pubWorksLogoList {
+    box-sizing: border-box;
+    width: 100%;
+    position: static;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .pubWorksLogoList {
+    gap: 100px;
+    padding: 90px 64px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .pubWorksLogoList {
+    gap: 180.26px;
+    padding: 90px 64px;
+  }
 }
 
 .pubWorksLogoList > img {
   height: 95px;
 }
 
+/* 
+
+
+center large image  
+
+
+*/
+
 .publicWorksCenterImage {
   width: 100%;
   height: 663px;
 }
 
+/* 
+
+
+hygiene part  
+
+
+*/
+
+.boxLayout.publicWorksMobileHygiene {
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksMobileHygiene {
+    flex-direction: row;
+  }
+}
+
+.boxLayout.publicWorksMobileHygiene .boxContainer:nth-of-type(1),
+.boxLayout.publicWorksMobileHygiene .boxContainer:nth-of-type(2) {
+  height: 620px;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksMobileHygiene {
+    height: 677px;
+  }
+  .boxLayout.publicWorksMobileHygiene .boxContainer:nth-of-type(1),
+  .boxLayout.publicWorksMobileHygiene .boxContainer:nth-of-type(2) {
+    height: 100%;
+  }
+}
+
 .publicWorksMobileHygiene h1 {
   color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksMobileHygiene
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    font-size: 17px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.publicWorksMobileHygiene
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksMobileHygiene h1 {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .publicWorksMobileHygiene h1 {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
 }
 
 .publicWorksMobileHygiene p {
   max-width: 472px;
 }
 
+.boxLayout.publicWorksMobileHygiene .boxPaddingRightWithCenteredText {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksMobileHygiene .boxPaddingRightWithCenteredText {
+    padding-left: 30px;
+    padding-right: 22px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.publicWorksMobileHygiene .boxPaddingRightWithCenteredText {
+    padding-left: 71px;
+    padding-right: 120px;
+  }
+}
+
+/* 
+  
+
+
+
+grid 2 
+
+
+
+
+*/
+
 .publicWorksGrid2 {
   display: flex;
-  height: 455px;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid2 {
+    height: 455px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksGrid2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
 }
 
 .publicWorksGrid2 > * {
   flex: 1;
   text-align: center;
   font-family: Roboto;
-  padding: 0 28px;
+  padding: 48px 30px;
   color: white;
 
   display: flex;
@@ -183,6 +830,25 @@
   align-items: center;
   justify-content: center;
 }
+
+/* code to make the 3rd box go on to the 2nd line  */
+@media screen and (min-width: 768px) {
+  .publicWorksGrid2 .publicWorksWorkForceDep {
+    min-width: 43%;
+    max-width: 43%;
+    margin: 0px 300px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid2 .publicWorksWorkForceDep {
+    min-width: auto;
+    max-width: none;
+    margin: 0px 0px;
+  }
+}
+/* code to make the 3rd box go on to the 2nd line  */
+
 .publicWorksGrid2 div:nth-of-type(1) {
   background-color: #2f7a3e;
 }
@@ -193,19 +859,50 @@
   background-color: #4caa49;
 }
 
+/* font setup  */
+
 .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1),
 .publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1),
 .publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(1) {
   color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 34px;
+  font-size: 24px;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
   text-transform: uppercase;
-  margin-top: 20px;
-  margin-bottom: 25px;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1),
+  .publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1),
+  .publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(1) {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1),
+  .publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1),
+  .publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(1) {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 25px;
+  }
 }
 
 .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1) + p,
@@ -214,11 +911,26 @@
   color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 18px;
+  font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 26px;
+  line-height: 26px; /* 162.5% */
   margin: 0;
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1) + p,
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(2) + p,
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(3) + p {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    margin: 0;
+  }
 }
 
 .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(2) {
@@ -229,4 +941,121 @@
 }
 .publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(2) {
   max-width: 345px;
+}
+
+/* 
+
+
+handle form style  
+
+
+*/
+
+.publicWorksForm.container-WordOrder {
+  padding-bottom: 0px !important;
+}
+
+.publicWorksFormTopContainer {
+  width: 80%;
+  height: auto;
+  background: #22ae49;
+  position: relative;
+  top: 60px;
+  padding: 25px 16px;
+  margin: 0 auto;
+  margin-bottom: 128px;
+  max-width: 1126px;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksFormTopContainer {
+    width: 85%;
+    padding: 30px;
+    top: 77px;
+    margin-bottom: 140px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorksFormTopContainer {
+    top: 118px;
+    padding: 27px 27px;
+    margin-bottom: 208px;
+  }
+}
+
+.publicWorkstopContainerUpper-contact {
+  width: 80%;
+  height: auto;
+  position: relative;
+  top: 50px;
+  left: -16px;
+  margin: 0 auto;
+  max-width: 1126px;
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorkstopContainerUpper-contact {
+    width: 85%;
+    top: 64px;
+    left: -30px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .publicWorkstopContainerUpper-contact {
+    width: 85%;
+    top: 100px;
+    left: -27px;
+  }
+}
+
+.publicWorkstopContainerUpper-contact .publicWorksFormTitle {
+  margin: 0;
+}
+
+.tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
+  padding: 0;
+}
+
+.tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
+    font-size: 48px;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .publicWorksFormTopContainer label {
+    font-size: 22px;
+  }
 }

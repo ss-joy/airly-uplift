@@ -1,7 +1,7 @@
 .tempAndEventsSliderWrapper {
   position: relative;
   width: 100%;
-  height: 310px;
+  height: 232px;
 }
 
 .twmpAndEventsSliderContainer {
@@ -56,7 +56,8 @@
   position: absolute;
   justify-content: center;
   z-index: 99;
-  margin-top: -91px;
+  margin-top: 34px;
+  display: none;
 }
 .twmpAndEventsSliderBox a:hover {
   text-decoration: none;
@@ -99,9 +100,18 @@
   margin-bottom: 0 !important;
 }
 
-/* .tempAndEventTopContainerUpperTitleContact {
-  background-color: red !important;
-} */
+@media screen and (min-width: 768px) {
+  .twmpAndEventsSliderBox {
+    display: flex;
+  }
+
+  .tempAndEventsSliderWrapper {
+    position: relative;
+    width: 100%;
+    height: 434px;
+  }
+}
+
 @media screen and (max-width: 900px) {
   .twmpAndEventsSliderContainer .carousel img {
     width: calc(100% / 2);

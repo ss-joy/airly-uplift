@@ -18,7 +18,7 @@
 	<div id="content">
 		<div class="homeSLiderContainer-contact">
 			<div class="homeSLider-contact">
-				<div class="container-WordOrder" 
+				<div class="container-WordOrder publicWorksForm" 
                         style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
                         -webkit-background-size: cover;
                         -moz-background-size: cover;
@@ -26,12 +26,12 @@
                         background-size: cover;
                         "
 					>
-					<div class="topContainerUpper-contact">
-						<p class="tempAndEventTopContainerUpperTitleContact" style="color: #fff;">
-							{{entry.temporaryAndEventStaffingFormTitle}}
+					<div class="publicWorkstopContainerUpper-contact">
+						<p class="tempAndEventTopContainerUpperTitleContact publicWorksFormTitle" style="color: #fff;">
+							{{entry.publicWorkFormTitle}}
 						</p>
 					</div>
-					<div class="tempAndEventsFormTopContainer">
+					<div class="publicWorksFormTopContainer">
 						<div class="topContainerTitle-events" style="color: #fff;">
 							{{ form.open() }}
 							{{ wheelformErrors['form'] is defined ? errorList(wheelformErrors['form']) }}
