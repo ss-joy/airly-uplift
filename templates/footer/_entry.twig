@@ -47,31 +47,28 @@
     <div>
     <hr class="pcHr" style="width:80%;text-align:center;">
     <hr class="mobileHr2" style="width:90%;text-align:center;">
-            <div class="footer-topmiddle">
-            {% for setSocialLink in common.socialLinks.all() %}
-                {% set setSocialLogo = setSocialLink.socialLogo.one() %}
-                <div>
-                    <a href="{{setSocialLink.socialLink}}" target="_blank" rel="noopener noreferrer">
-                        <img src="{{setSocialLogo.url}}" alt="Impact" class="socialLogo-footer">
-                    </a>
-                </div>
-            {% endfor %}
-        </div>
+            
     <div class="bottomFooter">
-        <div class="footer-left">
+
+        <a class="copyrightMobile">
+            {{footer.footerCopyrightText}}
+        </a>
+
+        <div class="footer-left lrg">
             <div class="footer-logo">
                 {# <img src="{{siteUrl}}/assets/logo/Uplift-logo-footer.svg" alt=""> #}
                 <img src="{{footerLogo.url}}" alt="Impact">
             </div>
             <div class="footer-vl"></div>
             <div class="footer-address">
+                {# <a class="copyrightMobile">
+                    {{footer.footerCopyrightText}}
+                </a> #}
                 <a>
                     {{footer.footeraddress}}
                 </a>
-                <a class="copyrightMobile">
-                    {{footer.footerCopyrightText}}
-                </a>
             </div>
+            
         </div>
         
         {# social  #}
@@ -87,8 +84,21 @@
         </div>
         
         <hr class="mobileHr" style="width:100%;text-align:center;">
-        <div class="footer-right">
-            <a style="padding-bottom: 5px">
+
+        <div class="footer-topmiddle">
+            {% for setSocialLink in common.socialLinks.all() %}
+                {% set setSocialLogo = setSocialLink.socialLogo.one() %}
+                <div>
+                    <a href="{{setSocialLink.socialLink}}" target="_blank" rel="noopener noreferrer">
+                        <img src="{{setSocialLogo.url}}" alt="Impact" class="socialLogo-footer">
+                    </a>
+                </div>
+            {% endfor %}
+        </div>
+
+        
+        <div class="footer-right lar">
+            <a>
                 {{footer.footerSubsricbeText}}
             </a>
             {# <input type="text" id="lname" name="lname" placeholder={{footer.footerEmailPlaceholder}}>
@@ -118,7 +128,9 @@
                                 />
                             </div>
                             <div>
-                                <button class="btn btn-success footerSubmitButton" id="submit">&#10095;</button>
+                                <button class="btn btn-success footerSubmitButton" id="submit">
+                                    <img src="{{ siteUrl }}assets/logo/arrow-right.png" alt="Impact">
+                                </button>
                             </div>
                         </div>
                     {% endswitch %}
@@ -133,10 +145,11 @@
                 {% endif %}
             </form>
 
-            <a class="copyrightDesktop" style="padding-top: 20px">
+            <a class="copyrightDesktop" style="padding-top: 13px">
                 {{footer.footerCopyrightText}}
             </a>
         </div>
+
     </div>
 </footer>
 
