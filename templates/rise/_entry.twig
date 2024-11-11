@@ -11,8 +11,76 @@
 
 
 {% block content %}
-<div id="content">
-        <div class="homeSLiderContainer-events">
+<div id="content" class="risePageContent">
+
+
+        <div class="homeSLiderContainer-events riseHero">
+            <div class="homeSLider-events">
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    "
+                >
+                    <div class="tempAndEventsTopContainerUpper-seeker">
+                        <p class="tempAndEventsTopContainerUpperTitle-events" style="color: #fff;">
+                            
+                            {{entry.riseMainTitle}}
+                        </p>
+                    </div>
+                    <div class="tempAndEventstopContainer-seeker">
+                        <div class="topContainerTitle-seeker" style="color: #fff;">
+                            {{entry.riseMainDescription}}
+                        </div>
+                        <a href="https://www.tfaforms.com/5151579" target="_blank">
+                            {% include "components/_primaryButton.twig" with {
+                                name: 'APPLY',
+                                buttonWidth: "335px"
+                            } %}
+                        </a>
+                    </div>
+                   
+                </div>
+
+                <div class="rightContainer-events">
+                    <img src="{{mainImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+       
+
+
+      
+
+
+         {# for mobile and tablet screen  #}
+        <section class="riseHeroForMobile">
+            <div style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                <p>
+                    {{entry.riseMainTitle}}
+                </p>
+
+                    {{entry.riseMainDescription}}
+
+                {# <a href="https://www.tfaforms.com/5151579" target="_blank">
+                    {% include "components/_primaryButton.twig" with {
+                        name: 'APPLY',
+                        buttonWidth: "335px"
+                    } %}
+                </a> #}
+
+            </div>
+         
+                 <img src="{{mainImage.url}}" alt="Impact" >
+          
+        </section>
+
+
+{# old code  #}
+        {# <div class="homeSLiderContainer-events">
             <div class="homeSLider-events">
 
                 <div class="leftContainer-events"
@@ -34,10 +102,10 @@
                         <div class="riseTopContainerTitleSeeker" style="color: #fff;">
                             {{entry.riseMainDescription}}
                         </div>
-                            <a href="{{ entry.seekersButtonLink }}" target="_blank">
+                            <a href="https://www.tfaforms.com/5151579" target="_blank">
                                 {% include "components/_primaryButton.twig" with {
                                    
-                                    name: "Early Registration",
+                                    name: "APPLY",
                                     buttonWidth: "335px"
                                 } %}
                             </a>
@@ -45,7 +113,7 @@
                     </div>
                 </div>
 
-                {# mobile #}
+                mobile
 
                 <div class="leftContainer-eventsMobile" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
                     <div class="riseTopContainerUpperEventsMobile">
@@ -76,14 +144,14 @@
                     <img src="{{mainImage.url}}" alt="Impact" class="image">
                 </div>
             </div>
-        </div>
+        </div> #}
 
 
          
 
 
-        {# box 1 #}
-         <div class="boxLayout rise-box-1">
+        {# training structure #}
+         <div class="boxLayout riseTrainingStructure">
             <div class="boxContainer">
                 <img src="{{box1Image.url}}" alt="Impact" class="image">
             </div>
@@ -96,14 +164,14 @@
                     title: entry.riseInfoBox1Title,
                     titleSmall: "null",
                     info: entry.riseInfoBox1Description,
-                    button: "",
+                    button: "APPLY",
                     position: "right",
-                    herf: "",
+                    herf: "https://www.tfaforms.com/5151579",
                     hash: "",
                     makeGift: "",
                     target: "",
                     casing: "",
-                    buttonWidth : ""
+                    buttonWidth : "100%"
                 }
             %}
            
@@ -114,8 +182,12 @@
 
 
 
-        {# box 2 #}
-        <div class="boxLayout">
+        {# rise Incentives #}
+        <div class="boxLayout riseIncentives">
+
+            <div class="boxContainer">
+                <img src="{{box2Image.url}}" alt="Impact" class="image">
+            </div>
 
              {%
                 include "components/_boxWithCenteredText.twig" with {
@@ -125,9 +197,9 @@
                     title: entry.riseInfoBox2Title,
                     titleSmall: "null",
                     info: entry.riseInfoBox2Description,
-                    button: "",
+                    button: "APPLY",
                     position: "right",
-                    herf: "",
+                    herf: "https://www.tfaforms.com/5151579",
                     hash: "",
                     makeGift: "",
                     target: "",
@@ -136,9 +208,7 @@
                 }
             %}
 
-             <div class="boxContainer">
-                <img src="{{box2Image.url}}" alt="Impact" class="image">
-            </div>
+            
           
         </div>
 
@@ -148,7 +218,7 @@
 
         {# Large centered Image part  #}
 
-         <div class="boxLayout">
+         <div class="boxLayout riseCenterLargeImage">
             <div class="boxContainer" style="width:100%">
                 <img src="{{largeCenteredImage.url}}" alt="Impact" class="image">
             </div>
@@ -158,8 +228,8 @@
 
 
    
-        {# box 3 #}
-        <div class="boxLayout">
+        {# post graduation #}
+        <div class="boxLayout risePostGraduation">
             <div class="boxContainer">
                 <img src="{{box3Image.url}}" alt="Impact" class="image">
             </div>
@@ -171,9 +241,9 @@
                     title: entry.riseInfoBox3Title,
                     titleSmall: "null",
                     info: entry.riseInfoBox3Description,
-                    button: "",
+                    button: "APPLY",
                     position: "right",
-                    herf: "",
+                    herf: "https://www.tfaforms.com/5151579",
                     hash: "",
                     makeGift: "",
                     target: "",

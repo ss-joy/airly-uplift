@@ -1,14 +1,146 @@
-.greenBgText {
-  color: white !important;
-  background-color: #124f29;
+.risePageContent {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* handle hero section for mobile screen  */
+.riseHeroForMobile {
+  display: flex;
+  flex-direction: column-reverse;
+  overflow: hidden;
+}
+.riseHeroForMobile > * {
+  flex: 1;
+  min-width: 50%;
+}
+
+.riseHeroForMobile div {
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 768px;
+  position: relative;
+}
+.riseHeroForMobile p:nth-of-type(1) {
+  color: #fff;
   font-family: Roboto;
   font-size: 28px;
-  font-style: italic;
-  font-weight: 400px;
-  line-height: 50px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
   letter-spacing: 2px;
   text-transform: uppercase;
-  text-align: center;
+
+  position: absolute;
+  top: 244px;
+  left: 16px;
+  width: 288px;
+}
+
+.riseHeroForMobile p:nth-of-type(2) {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+  background-color: #22ae49;
+
+  position: absolute;
+  top: 356px;
+  left: 16px;
+  padding: 20px;
+  width: 248px;
+}
+
+.riseHeroForMobile img {
+  object-fit: cover;
+  height: 540px;
+  margin-left: -106px;
+}
+
+/* handle hero section for tablet screen  */
+@media screen and (min-width: 768px) {
+  .riseHeroForMobile {
+    flex-direction: row;
+  }
+
+  .riseHeroForMobile img {
+    object-fit: cover;
+    height: 768px;
+    margin-left: 0px;
+  }
+  .riseHeroForMobile div {
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 677px;
+  }
+  .riseHeroForMobile p:nth-of-type(1) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: absolute;
+    top: 220px;
+    left: 30px;
+    width: 353px;
+  }
+
+  .riseHeroForMobile p:nth-of-type(2) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    background-color: #22ae49;
+    position: absolute;
+    top: 320px;
+    left: 30px;
+    padding: 29px 23px;
+    width: 580px;
+  }
+}
+
+/* handle hero section for large screen  */
+@media screen and (min-width: 1440px) {
+  .riseHeroForMobile {
+    display: none;
+  }
+}
+
+.riseHero img {
+  object-fit: cover;
+  height: 564px;
+  object-position: top;
+}
+
+.homeSLiderContainer-events.riseHero {
+  display: none;
+}
+@media screen and (min-width: 1440px) {
+  .homeSLiderContainer-events.riseHero {
+    display: block;
+  }
+}
+
+.rightContainer-events img {
+  height: 100%;
+}
+
+.tempAndEventstopContainer-seeker .boxButton {
+  margin-top: 20px;
+}
+/* hero code ends here  */
+
+@media screen and (min-width: 550px) {
+  .risePageContent {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
 }
 
 .riseTopContainerUpperTitle-events {
@@ -77,6 +209,385 @@
   padding: 0px 27px;
 }
 
-.rise-box-1 .boxPaddingRightWithCenteredText {
-  max-width: 409px;
+/*
+
+training structure
+
+*/
+
+.riseTrainingStructure.boxLayout {
+  flex-direction: column;
+}
+
+.riseTrainingStructure
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.riseTrainingStructure
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+}
+.riseTrainingStructure .boxPaddingRightWithCenteredText {
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 59px;
+}
+
+@media screen and (min-width: 768px) {
+  .riseTrainingStructure.boxLayout {
+    flex-direction: row;
+  }
+  .riseTrainingStructure .boxPaddingRightWithCenteredText {
+    max-width: 409px;
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    color: #114f29;
+    font-family: var(--font-family-roboto);
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+  .riseTrainingStructure .boxPaddingRightWithCenteredText {
+    padding-left: 26px;
+  }
+
+  .riseTrainingStructure .boxContainer:nth-of-type(1) img {
+    object-fit: cover;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .riseTrainingStructure.boxLayout {
+    flex-direction: row;
+  }
+
+  .riseTrainingStructure.boxLayout
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    color: #005e2c;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 144.444% */
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    padding-left: 45px;
+  }
+}
+
+/*
+
+
+incentives
+
+*/
+
+.boxLayout.riseIncentives {
+  flex-direction: column;
+}
+
+.riseIncentives .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.riseIncentives
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+}
+.riseIncentives .boxPaddingRightWithCenteredText {
+  padding-right: 16px;
+  padding-left: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.riseIncentives {
+    flex-direction: row-reverse;
+  }
+  .riseTrainingStructure .boxPaddingRightWithCenteredText {
+    max-width: 409px;
+  }
+
+  .riseIncentives .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .riseIncentives .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+  .riseIncentives .boxPaddingRightWithCenteredText {
+    padding-right: 12px;
+  }
+  .riseIncentives .boxContainer:nth-of-type(2) img {
+    object-fit: cover;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.riseIncentives {
+    flex-direction: row-reverse;
+  }
+  .riseIncentives .boxTitle {
+    color: #005e2c;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  .riseIncentives .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 144.444% */
+  }
+
+  .riseIncentives .boxPaddingRightWithCenteredText {
+    padding-right: 55.55px;
+    padding-left: 55.55px;
+  }
+}
+
+/*
+
+post graduation
+
+*/
+
+.risePostGraduation.boxLayout {
+  flex-direction: column-reverse;
+}
+
+.risePostGraduation
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.risePostGraduation
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+}
+.risePostGraduation .boxPaddingRightWithCenteredText {
+  padding-right: 16px;
+  padding-left: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .risePostGraduation.boxLayout {
+    flex-direction: row;
+  }
+  .risePostGraduation
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .risePostGraduation
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .risePostGraduation .boxContainer:nth-of-type(1) img {
+    object-fit: cover;
+  }
+  .risePostGraduation .boxPaddingRightWithCenteredText {
+    padding-right: 26px;
+    padding-left: 16px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .risePostGraduation.boxLayout {
+    flex-direction: row;
+  }
+  .risePostGraduation
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    color: #005e2c;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .risePostGraduation
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 144.444% */
+  }
+  .risePostGraduation .boxPaddingRightWithCenteredText {
+    padding-left: 45px;
+  }
+}
+
+/*
+
+center image
+
+
+*/
+
+.riseCenterLargeImage img {
+  height: 884px;
+  object-fit: cover;
+}
+
+/*
+
+green text part
+
+*/
+
+.greenBgText {
+  color: white !important;
+  background-color: #124f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 400px;
+  line-height: 50px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.greenBgText {
+  padding: 40px 16px;
+  text-align: start;
+  font-size: 22px;
+}
+.greenBgText p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .greenBgText {
+    font-size: 22px;
+  }
 }
