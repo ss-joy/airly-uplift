@@ -1,3 +1,193 @@
+.grafittiContent {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media screen and (min-width: 550px) {
+  .grafittiContent {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+}
+
+/*
+
+hero section
+
+*/
+
+/* hero for screen 1440px  */
+.grafittiHero {
+  display: none;
+}
+
+.grafittiHero {
+  box-sizing: border-box;
+  height: 677px;
+}
+
+.grafittiHero .homeSLider-events {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.grafittiHero .leftContainer-events,
+.grafittiHero .rightContainer-events {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 1440px) {
+  .grafittiHero {
+    display: block;
+  }
+}
+
+/* hero for mobile and tab  */
+.grafittiHeroForMobile {
+  box-sizing: border-box;
+  height: 1308px;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow: hidden;
+}
+
+.grafittiHeroForMobile > * {
+  box-sizing: border-box;
+  /* height: 100%; */
+  /* flex: 1; */
+  /* min-width: 50%; */
+}
+
+.grafittiHeroForMobile div {
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  height: 768px;
+}
+
+.grafittiHeroForMobile img {
+  object-fit: cover;
+  object-position: top;
+  height: 540px;
+}
+
+.grafittiHero .tempAndEventsTopContainerUpper-seeker {
+  top: 5.69%;
+}
+
+.grafittiHero .tempAndEventstopContainer-seeker {
+  top: -1%;
+}
+
+.grafittiHeroForMobile p:nth-of-type(1) {
+  box-sizing: border-box;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  position: absolute;
+  top: 3px;
+  left: 16px;
+}
+
+.grafittiHeroForMobile p:nth-of-type(2) {
+  box-sizing: border-box;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+  background-color: #22ae49;
+
+  position: absolute;
+  top: 106px;
+  left: 16px;
+  padding: 20px;
+  /* max-width: 288px; */
+  /* width: calc(auto - 162px); */
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.grafittiHeroForMobile img {
+  display: block;
+  object-fit: cover;
+  /* margin-left: -106px; */
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .grafittiHeroForMobile > * {
+    box-sizing: border-box;
+    height: 100%;
+    flex: 1;
+    min-width: 50%;
+  }
+  .grafittiHeroForMobile > * {
+    height: 677px;
+  }
+
+  .grafittiHeroForMobile {
+    flex-direction: row;
+    height: 677px;
+  }
+
+  .grafittiHeroForMobile img {
+    object-fit: cover;
+    height: 100%;
+    margin-left: 0px;
+  }
+  .grafittiHeroForMobile div {
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 677px;
+  }
+  .grafittiHeroForMobile p:nth-of-type(1) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: absolute;
+    top: 144px;
+    left: 30px;
+    width: 353px;
+  }
+
+  .grafittiHeroForMobile p:nth-of-type(2) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    background-color: #22ae49;
+    position: absolute;
+    top: 264px;
+    left: 30px;
+    padding: 29px 23px;
+    min-width: 600px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .grafittiHeroForMobile {
+    display: none;
+  }
+}
+
+/* //till here heo  */
+
 .grafittiRemovalPartnerContainer {
   background-color: #124f29;
   display: flex;

@@ -462,6 +462,13 @@ Grid
   padding: 0;
 }
 
+@media screen and (min-width: 768px) {
+  .tempAndEventsFormTitle {
+    position: relative;
+    left: -12px;
+  }
+}
+
 .tempAndEventsFormTitle p {
   margin: 0;
   width: 100%;
