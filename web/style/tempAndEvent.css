@@ -1,5 +1,4 @@
-.tempAndEventContent,
-.tempAndEventsParmenentJobs {
+.tempAndEventContent {
   padding-left: 20px;
   padding-right: 20px;
 }
@@ -12,7 +11,12 @@
   }
 }
 
-/* handle hero section for mobile screen  */
+/* 
+
+handle hero section for mobile screen  
+
+*/
+
 .tempAndEventHeroForMobile {
   display: flex;
   flex-direction: column-reverse;
@@ -40,7 +44,7 @@
   text-transform: uppercase;
 
   position: absolute;
-  top: 244px;
+  top: 225px;
   left: 16px;
   width: 288px;
 }
@@ -55,27 +59,32 @@
   background-color: #22ae49;
 
   position: absolute;
-  top: 356px;
+  top: 323px;
   left: 16px;
   padding: 20px;
   width: 248px;
 }
 
 .tempAndEventHeroForMobile img {
+  display: block;
   object-fit: cover;
   height: 540px;
   margin-left: -106px;
 }
 
-/* handle hero section for tablet screen  */
 @media screen and (min-width: 768px) {
+  .tempAndEventHeroForMobile > * {
+    box-sizing: border-box;
+  }
+
   .tempAndEventHeroForMobile {
     flex-direction: row;
+    height: 677px;
   }
 
   .tempAndEventHeroForMobile img {
     object-fit: cover;
-    height: 768px;
+    height: 100%;
     margin-left: 0px;
   }
   .tempAndEventHeroForMobile div {
@@ -114,7 +123,6 @@
   }
 }
 
-/* handle hero section for large screen  */
 @media screen and (min-width: 1440px) {
   .tempAndEventHeroForMobile {
     display: none;
@@ -126,6 +134,7 @@
   height: 564px;
   object-position: top;
 }
+
 /*
 
 
@@ -386,6 +395,32 @@ Grid
 
 
 */
+.form-group.tempAndEventsFieldContainer {
+  position: relative;
+}
+
+/* custom date picker icon  */
+.form-group.tempAndEventsFieldContainer .coverInput {
+  display: block;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 50px;
+  left: 150px;
+  background-color: white;
+}
+
+/* custom time picker icon */
+
+.form-group.tempAndEventsFieldContainer .timeCoverInput {
+  display: block;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 52px;
+  left: 107px;
+  background-color: white;
+}
 
 .tempAndEventTopContainerUpperTitleContact {
   margin-top: -100px;
@@ -493,7 +528,7 @@ Grid
     top: 10px;
     padding: 30px;
 
-    margin-bottom: 52px;
+    margin-bottom: 72px;
   }
 }
 

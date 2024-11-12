@@ -90,7 +90,8 @@
 
 
 										{% case "date" %}
-											<div class="form-group tempAndEventsFieldContainer">
+											<div class="form-group tempAndEventsFieldContainer hasDatePicker">
+												<img src="{{siteUrl}}/assets/logo/calendar-input-cover.svg" alt="" class="coverInput">
 												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
 												<input 
 													class="form-control tempAndEventsFormInputs" 
@@ -101,6 +102,23 @@
 													value="{{ values[field.name] ?? '' }}" 
 												/>
 											</div>
+
+										
+									
+										{% case "time" %}
+										<div class="form-group tempAndEventsFieldContainer hasTimePicker">
+											<img src="{{siteUrl}}/assets/logo/clock-input-cover.svg" alt="" class="timeCoverInput">
+											<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+											<input 
+												class="form-control tempAndEventsFormInputs" 
+												type="time" 
+												name="{{ field.name }}" 
+												id="{{ field.name }}" 
+												value="{{ values[field.name] ?? '' }}" 
+											/>
+										</div>
+
+
 
 
 										{% default %}
@@ -133,4 +151,25 @@
 		</div>
 	</div>
 </div>
+
+<script>
+	const datePickerIcon = document.querySelector('.hasDatePicker img');
+	
+
+	const datePickerInput = document.querySelector('.tempAndEventsFormTopContainer input[type="date"]');
+
+	datePickerIcon.addEventListener('click',()=>{
+		datePickerInput.showPicker();
+	})
+
+
+
+	const timePickerIcon = document.querySelector('.hasTimePicker img');
+	const timePickerInput = document.querySelector('.tempAndEventsFormTopContainer input[type="time"]');
+	timePickerIcon.addEventListener('click',()=>{
+		timePickerInput.showPicker();
+	})
+
+
+</script>
 {% endblock %}
