@@ -54,9 +54,6 @@ hero section
 
 .grafittiHeroForMobile > * {
   box-sizing: border-box;
-  /* height: 100%; */
-  /* flex: 1; */
-  /* min-width: 50%; */
 }
 
 .grafittiHeroForMobile div {
@@ -87,7 +84,7 @@ hero section
   font-size: 28px;
   font-style: normal;
   font-weight: 700;
-  line-height: 40px; /* 142.857% */
+  line-height: 40px;
   letter-spacing: 2px;
   text-transform: uppercase;
 
@@ -103,15 +100,12 @@ hero section
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 26px; /* 162.5% */
+  line-height: 26px;
   background-color: #22ae49;
 
   position: absolute;
   top: 106px;
-  left: 16px;
   padding: 20px;
-  /* max-width: 288px; */
-  /* width: calc(auto - 162px); */
   margin-left: 16px;
   margin-right: 16px;
 }
@@ -119,7 +113,6 @@ hero section
 .grafittiHeroForMobile img {
   display: block;
   object-fit: cover;
-  /* margin-left: -106px; */
   width: 100%;
 }
 
@@ -177,6 +170,8 @@ hero section
     left: 30px;
     padding: 29px 23px;
     min-width: 600px;
+    margin-left: 0;
+    margin-right: 0;
   }
 }
 
@@ -186,7 +181,111 @@ hero section
   }
 }
 
-/* //till here heo  */
+/*
+
+eco friendly soln
+
+
+*/
+
+.ecoFriendlygrafittiRemoval {
+  height: 1240px;
+}
+
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(1) img {
+  height: 620px;
+}
+
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) {
+  height: 620px;
+}
+
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+}
+
+.ecoFriendlygrafittiRemoval
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText {
+  padding: 0;
+  padding-left: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .ecoFriendlygrafittiRemoval.boxLayout {
+    box-sizing: border-box;
+    height: 620px;
+  }
+  .ecoFriendlygrafittiRemoval.boxLayout > * {
+    height: 100%;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxTitle {
+    width: 582px;
+  }
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: auto;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .ecoFriendlygrafittiRemoval
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    padding: 0;
+    padding-left: 26px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .ecoFriendlygrafittiRemoval.boxLayout {
+    box-sizing: border-box;
+    height: 620px;
+  }
+  .ecoFriendlygrafittiRemoval.boxLayout > * {
+    height: 100%;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxTitle {
+    width: 582px;
+  }
+}
+
+/*
+partner part
+
+*/
 
 .grafittiRemovalPartnerContainer {
   background-color: #124f29;
@@ -199,13 +298,35 @@ hero section
   color: #fff;
   text-align: center;
   font-family: Roboto;
-  font-size: 36px;
+  font-size: 28px;
   font-style: italic;
   font-weight: 600;
-  line-height: 56px;
+  line-height: 40px; /* 142.857% */
   letter-spacing: 2px;
   text-transform: uppercase;
-  max-width: 903px;
+}
+@media screen and (min-width: 768px) {
+  .grafittiRemovalPartnerContainer p {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+    margin-top: 50px;
+    margin-bottom: 16px;
+    max-width: 602px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .grafittiRemovalPartnerContainer p {
+    max-width: 903px;
+  }
 }
 
 .grafittiRemovalPartnerContainer img {
@@ -213,6 +334,8 @@ hero section
   height: 235px;
   margin-bottom: 40px;
 }
+
+/* end of partner */
 
 .grafittiRemovalTopContainerUpperTitle-events {
   margin-top: 33px;
@@ -230,7 +353,6 @@ hero section
   width: 680px;
   height: auto;
   background: #22ae49;
-  /* position: absolute; */
   position: relative;
   top: 3%;
   left: 8%;
@@ -258,13 +380,12 @@ hero section
   padding-right: 54px;
 }
 
-@media screen and (min-width: 1440px) {
-  .grafitti-box-1 .boxTitle {
-    width: 582px;
-  }
-}
+/* 
 
-/* handle form styles  */
+handle form styles  
+
+*/
+
 .grafittiRemovalFormInputs {
   display: flex;
   padding: 12px 15px;
@@ -314,4 +435,45 @@ hero section
   top: 0;
   left: 0;
   opacity: 0 !important;
+}
+
+@media screen and (min-width: 1440px) {
+  .container-WordOrder.grafittiRemovalForm {
+    height: 1180px;
+  }
+}
+
+/* custom radio button  */
+.grafittiRemovalForm input[type="radio"] {
+  opacity: 0;
+}
+.grafittiRemovalForm input[type="radio"] + label {
+  position: relative;
+}
+.grafittiRemovalForm input[type="radio"] + label::before {
+  content: "";
+  height: 23px;
+  width: 23px;
+  border: 3px solid rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -34px;
+  border-radius: 50%;
+}
+
+.grafittiRemovalForm input[type="radio"]:checked + label::after {
+  content: "";
+  height: 20px;
+  width: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -30px;
+  border-radius: 50%;
+}
+
+.grafittiRemovalForm .filePreviewer {
+  display: none;
 }
