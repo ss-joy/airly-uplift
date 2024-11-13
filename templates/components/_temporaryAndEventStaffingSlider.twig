@@ -1,28 +1,28 @@
 {% block stylesheets %}
-    <link rel="stylesheet" href="{{siteUrl}}style/tempAndEventsSlide.css" type="text/css">
+    <link rel="stylesheet" href="{{siteUrl}}style/hireSlider.css" type="text/css">
 {% endblock %}
 
-<div class="tempAndEventsSliderWrapper">
-    <div class="twmpAndEventsSliderContainer">
-        <div class="wrapper">
-            <div class="carousel">
-                {% for brand in entry.temporaryAndEventStaffingBrandsImageSlider.all() %}
-                    {% set brandPhoto = brand.image.one() %}
-                    <img src="{{brandPhoto.url}}" alt="img" draggable="false">
-                {% endfor %}
-            </div>
+
+
+<div class="hireSliderContainer tempAndEventsSliderContainer">
+    <div class="wrapper">
+        <div class="carousel">
+            {% for brand in entry.temporaryAndEventStaffingBrandsImageSlider.all() %}
+                {% set brandPhoto = brand.image.one() %}
+                <img src="{{brandPhoto.url}}" alt="img" draggable="false">
+            {% endfor %}
         </div>
-        <div class="twmpAndEventsSliderBox">
-            <a id="left" class="prev">&#10094;</a>
-            <a id="right" class="next">&#10095;</a>
-        </div>
+    </div>
+    <div class="hireSliderBox">
+        <a id="left" class="prev">&#10094;</a>
+        <a id="right" class="next">&#10095;</a>
     </div>
 </div>
 
 <script>
     const carousel = document.querySelector(".carousel"),
     firstImg = carousel.querySelectorAll("img")[0],
-    arrowIcons = document.querySelectorAll(".twmpAndEventsSliderBox a");
+    arrowIcons = document.querySelectorAll(".hireSliderBox a");
     let isDragStart = false, isDragging = false, prevPageX, prevScrollLeft, positionDiff;
     const showHideIcons = () => {
         // showing and hiding prev/next icon according to carousel scroll left value
