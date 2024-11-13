@@ -266,8 +266,33 @@ header .header-right .hamburger div {
     }
 }
 
+.login-signup .donateModal{
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+}
+
+
+.hideForLargeScreen{
+
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 18px !important;
+    font-style: normal;
+    font-weight: 700 !important;
+    line-height: normal;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+}
+
 @media screen and (min-width:561px){
     .hideForLargeScreen{
         display: none !important;
+        
     }
 }
