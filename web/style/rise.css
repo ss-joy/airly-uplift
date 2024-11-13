@@ -2,23 +2,83 @@
   padding-left: 20px;
   padding-right: 20px;
 }
+@media screen and (min-width: 550px) {
+  .risePageContent {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+}
 
+.riseHero {
+  height: 564px;
+}
+.riseHero .homeSLider-events {
+  height: 100%;
+}
+.riseHero .homeSLider-events > * {
+  height: 100%;
+}
+
+.riseHero .tempAndEventsTopContainerUpper-seeker {
+  max-width: 593px;
+  top: -6%;
+  left: 9%;
+}
+
+.riseHero .tempAndEventstopContainer-seeker {
+  top: -13%;
+  padding-left: 41px 27px;
+}
+
+.riseHero .tempAndEventstopContainer-seeker .topContainerTitle-seeker {
+  margin-bottom: 20px;
+}
+
+.riseHero .rightContainer-events img {
+  object-fit: cover;
+  margin-left: 0px;
+}
 /* handle hero section for mobile screen  */
 .riseHeroForMobile {
   display: flex;
   flex-direction: column-reverse;
   overflow: hidden;
+  height: 1308px;
 }
 .riseHeroForMobile > * {
-  flex: 1;
-  min-width: 50%;
+  /* flex: 1;
+  min-width: 50%; */
+}
+.riseHeroForMobile img {
+  height: 540px;
+  object-fit: cover;
 }
 
 .riseHeroForMobile div {
+  box-sizing: border-box;
   background-repeat: no-repeat;
   background-size: cover;
-  min-height: 768px;
   position: relative;
+  height: 768px;
+}
+
+.riseHeroForMobile div .riseHeroDescAndButtonContainer {
+  /* border: 4px solid red; */
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+  background-color: #22ae49;
+
+  position: absolute;
+  top: calc(223px - 10px);
+  left: 16px;
+  width: 288px;
+  box-sizing: border-box;
+  padding: 20px;
+  height: 430px;
 }
 .riseHeroForMobile p:nth-of-type(1) {
   color: #fff;
@@ -26,12 +86,12 @@
   font-size: 28px;
   font-style: normal;
   font-weight: 700;
-  line-height: 40px; /* 142.857% */
+  line-height: 40px;
   letter-spacing: 2px;
   text-transform: uppercase;
 
   position: absolute;
-  top: 244px;
+  top: calc(127px - 31px);
   left: 16px;
   width: 288px;
 }
@@ -42,37 +102,46 @@
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 26px; /* 162.5% */
+  line-height: 26px;
   background-color: #22ae49;
-
-  position: absolute;
-  top: 356px;
-  left: 16px;
-  padding: 20px;
-  width: 248px;
+  top: 0;
+  left: 0px;
+  width: 100%;
 }
 
 .riseHeroForMobile img {
   object-fit: cover;
-  height: 540px;
-  margin-left: -106px;
+}
+
+.riseHeroForMobile div a button {
+  width: 100% !important;
+}
+@media screen and (min-width: 768px) {
+  .riseHeroForMobile div a button {
+    width: 335px !important;
+  }
 }
 
 /* handle hero section for tablet screen  */
 @media screen and (min-width: 768px) {
   .riseHeroForMobile {
     flex-direction: row;
+    box-sizing: border-box;
+    height: 677px;
   }
+  .riseHeroForMobile > * {
+    box-sizing: border-box;
+    height: 100%;
+    flex: 1;
 
+    min-width: 50%;
+  }
   .riseHeroForMobile img {
-    object-fit: cover;
-    height: 768px;
-    margin-left: 0px;
+    height: 100%;
   }
   .riseHeroForMobile div {
     background-repeat: no-repeat;
     background-size: cover;
-    height: 677px;
   }
   .riseHeroForMobile p:nth-of-type(1) {
     color: #fff;
@@ -84,12 +153,31 @@
     letter-spacing: 2px;
     text-transform: uppercase;
     position: absolute;
-    top: 220px;
+    top: calc(148px - 34px);
     left: 30px;
     width: 353px;
   }
+  .riseHeroForMobile div .riseHeroDescAndButtonContainer {
+    /* border: 4px solid red; */
+    color: #fff;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+    background-color: #22ae49;
+
+    position: absolute;
+    top: calc(223px - -24px);
+    left: 30px;
+    width: 601px;
+    box-sizing: border-box;
+    padding: 20px;
+    height: 281px;
+  }
 
   .riseHeroForMobile p:nth-of-type(2) {
+    box-sizing: border-box;
     color: #fff;
     font-family: Roboto;
     font-size: 16px;
@@ -97,11 +185,6 @@
     font-weight: 400;
     line-height: 26px;
     background-color: #22ae49;
-    position: absolute;
-    top: 320px;
-    left: 30px;
-    padding: 29px 23px;
-    width: 580px;
   }
 }
 
@@ -110,12 +193,10 @@
   .riseHeroForMobile {
     display: none;
   }
-}
-
-.riseHero img {
-  object-fit: cover;
-  height: 564px;
-  object-position: top;
+  .riseHeroForMobile > * {
+    flex: 1;
+    min-width: 50%;
+  }
 }
 
 .homeSLiderContainer-events.riseHero {
@@ -127,86 +208,8 @@
   }
 }
 
-.rightContainer-events img {
-  height: 100%;
-}
-
 .tempAndEventstopContainer-seeker .boxButton {
   margin-top: 20px;
-}
-/* hero code ends here  */
-
-@media screen and (min-width: 550px) {
-  .risePageContent {
-    padding-left: 0px;
-    padding-right: 0px;
-  }
-}
-
-.riseTopContainerUpperTitle-events {
-  margin-top: 77px;
-  font-family: var(--font-family-roboto);
-  font-style: normal;
-  font-weight: 700;
-  font-size: 48px;
-  line-height: 56px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: #ffffff;
-}
-
-.riseTopContainer-seeker {
-  width: 680px;
-  height: auto;
-  background: #22ae49;
-  position: relative;
-  top: 3%;
-  left: 8%;
-  padding-top: 41px;
-  padding-bottom: 60px;
-  padding-left: 27px;
-  padding-right: 27px;
-  overflow: hidden;
-}
-
-.riseTopContainerTitleSeekerMobile {
-  font-family: var(--font-family-roboto);
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 160%;
-  color: #ffffff;
-  margin-bottom: 20px;
-}
-.risetopContainerEventsMobile {
-  padding-top: 41px;
-  padding-bottom: 60px;
-  padding-left: 27px;
-  padding-right: 27px;
-  margin-bottom: 30px;
-  width: 80%;
-  height: auto;
-  background: #22ae49;
-}
-.riseTopContainerTitleSeeker {
-  font-family: var(--font-family-roboto);
-  font-style: normal;
-  font-weight: 400;
-  font-size: 18px;
-  line-height: 26px;
-  color: #ffffff;
-  margin-bottom: 20px;
-}
-
-.riseTopContainerTitleSeeker p {
-  margin: 0;
-}
-
-.riseTopContainerUpperEventsMobile {
-  width: 80%;
-  height: auto;
-  align-self: flex-start;
-  padding: 0px 27px;
 }
 
 /*
@@ -217,6 +220,40 @@ training structure
 
 .riseTrainingStructure.boxLayout {
   flex-direction: column;
+  box-sizing: border-box;
+  height: 1240px;
+}
+
+.riseTrainingStructure.boxLayout .boxContainer:nth-of-type(1) img {
+  height: 620px;
+  object-fit: cover;
+}
+
+.riseTrainingStructure.boxLayout .boxContainer:nth-of-type(2) {
+  box-sizing: border-box;
+  height: 620px;
+}
+
+.riseTrainingStructure
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText {
+  gap: 20px;
+}
+
+.riseTrainingStructure
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxTitle {
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+.riseTrainingStructure
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo
+  p:nth-of-type(1) {
+  margin-bottom: 20px;
 }
 
 .riseTrainingStructure
@@ -244,18 +281,51 @@ training structure
   font-weight: 400;
   line-height: 26px; /* 162.5% */
 }
+
+.riseTrainingStructure
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo
+  p {
+  margin: 0;
+}
+
 .riseTrainingStructure .boxPaddingRightWithCenteredText {
   padding-left: 16px;
   padding-right: 16px;
   padding-top: 59px;
 }
 
+.riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
+  font-size: 14px;
+  font-weight: 900;
+}
 @media screen and (min-width: 768px) {
   .riseTrainingStructure.boxLayout {
     flex-direction: row;
+    height: 620px;
   }
+  .riseTrainingStructure.boxLayout > * {
+    box-sizing: border-box;
+    height: 1005;
+  }
+
   .riseTrainingStructure .boxPaddingRightWithCenteredText {
     max-width: 409px;
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 20px;
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo
+    p:nth-of-type(1) {
+    margin-bottom: 28px;
   }
 
   .riseTrainingStructure
@@ -270,6 +340,8 @@ training structure
     line-height: 40px; /* 117.647% */
     letter-spacing: 2px;
     text-transform: uppercase;
+    margin: 0;
+    margin-bottom: 20px;
   }
 
   .riseTrainingStructure
@@ -294,7 +366,9 @@ training structure
 
 @media screen and (min-width: 1440px) {
   .riseTrainingStructure.boxLayout {
+    box-sizing: border-box;
     flex-direction: row;
+    height: 620px;
   }
 
   .riseTrainingStructure.boxLayout
@@ -309,6 +383,8 @@ training structure
     line-height: 56px; /* 116.667% */
     letter-spacing: 2px;
     text-transform: uppercase;
+    margin: 0;
+    margin-bottom: 28px;
   }
 
   .riseTrainingStructure
@@ -321,6 +397,19 @@ training structure
     font-style: normal;
     font-weight: 400;
     line-height: 26px; /* 144.444% */
+  }
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo
+    p:nth-of-type(1) {
+    margin-bottom: 28px;
+  }
+
+  .riseTrainingStructure
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 30px;
   }
 
   .riseTrainingStructure
@@ -339,8 +428,20 @@ incentives
 
 .boxLayout.riseIncentives {
   flex-direction: column;
+  box-sizing: border-box;
+  height: 1319px;
+}
+.boxLayout.riseIncentives > * {
+  box-sizing: border-box;
 }
 
+.boxLayout.riseIncentives
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo
+  p {
+  margin: 0;
+}
 .riseIncentives .boxTitle {
   color: #114f29;
   font-family: Roboto;
@@ -350,6 +451,7 @@ incentives
   line-height: 40px; /* 142.857% */
   letter-spacing: 2px;
   text-transform: uppercase;
+  margin: 0;
 }
 
 .riseIncentives
@@ -364,16 +466,73 @@ incentives
   line-height: 26px; /* 162.5% */
 }
 .riseIncentives .boxPaddingRightWithCenteredText {
-  padding-right: 16px;
-  padding-left: 16px;
+  padding: 0px 16px;
+}
+
+.riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.riseIncentives .boxContainer:nth-of-type(1) img {
+  object-fit: cover;
+  height: 620px;
+}
+
+.boxLayout.riseIncentives .boxContainer:nth-of-type(2) {
+  height: 699px;
+}
+.boxLayout.riseIncentives .boxContainer:nth-of-type(2) .boxTitle {
+  margin-bottom: 20px;
+}
+.boxLayout.riseIncentives
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText {
+  gap: 20px;
+}
+
+.boxLayout.riseIncentives
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo
+  p:nth-of-type(1) {
+  margin-bottom: 20px;
 }
 
 @media screen and (min-width: 768px) {
   .boxLayout.riseIncentives {
     flex-direction: row-reverse;
+    height: 720px;
+  }
+
+  .boxLayout.riseIncentives > * {
+    height: 100%;
+    box-sizing: border-box;
+  }
+  .riseIncentives .boxContainer:nth-of-type(1) img {
+    object-fit: cover;
+    height: 100%;
   }
   .riseTrainingStructure .boxPaddingRightWithCenteredText {
     max-width: 409px;
+  }
+
+  .boxLayout.riseIncentives
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 20px;
+  }
+
+  .boxLayout.riseIncentives .boxContainer:nth-of-type(2) .boxTitle {
+    margin-bottom: 20px;
+  }
+
+  .boxLayout.riseIncentives
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo
+    p:nth-of-type(1) {
+    margin-bottom: 20px;
   }
 
   .riseIncentives .boxTitle {
@@ -406,8 +565,20 @@ incentives
 @media screen and (min-width: 1440px) {
   .boxLayout.riseIncentives {
     flex-direction: row-reverse;
+    height: 703px;
   }
-  .riseIncentives .boxTitle {
+
+  .boxLayout.riseIncentives > * {
+    height: 100%;
+    box-sizing: border-box;
+  }
+  .boxLayout.riseIncentives
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 30px;
+  }
+
+  .boxLayout.riseIncentives .boxContainer:nth-of-type(2) .boxTitle {
     color: #005e2c;
     font-family: Roboto;
     font-size: 48px;
@@ -415,6 +586,7 @@ incentives
     font-weight: 700;
     line-height: normal;
     text-transform: uppercase;
+    margin-bottom: 28px;
   }
 
   .riseIncentives .boxInfo {
@@ -426,9 +598,21 @@ incentives
     line-height: 26px; /* 144.444% */
   }
 
+  .boxLayout.riseIncentives
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo
+    p:nth-of-type(1) {
+    margin-bottom: 28px;
+  }
+
   .riseIncentives .boxPaddingRightWithCenteredText {
     padding-right: 55.55px;
     padding-left: 55.55px;
+  }
+
+  .riseIncentives .boxContainer:nth-of-type(2) img {
+    object-fit: cover;
   }
 }
 
@@ -440,6 +624,36 @@ post graduation
 
 .risePostGraduation.boxLayout {
   flex-direction: column-reverse;
+  box-sizing: border-box;
+  height: 1240px;
+}
+
+.risePostGraduation.boxLayout > * {
+  box-sizing: border-box;
+}
+
+.risePostGraduation.boxLayout .boxContainer:nth-of-type(2) {
+  height: 620px;
+}
+
+.risePostGraduation.boxLayout .boxContainer:nth-of-type(1) img {
+  height: 620px;
+  object-fit: cover;
+}
+
+.risePostGraduation.boxLayout
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxTitle {
+  margin: 0;
+}
+
+.risePostGraduation.boxLayout
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxInfo
+  p {
+  margin: 0;
 }
 
 .risePostGraduation
@@ -472,9 +686,28 @@ post graduation
   padding-left: 16px;
 }
 
+.risePostGraduation.boxLayout
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText {
+  gap: 20px;
+}
+
+.risePostGraduation.boxLayout
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText
+  .boxTitle {
+  margin-bottom: 20px;
+}
+
 @media screen and (min-width: 768px) {
   .risePostGraduation.boxLayout {
     flex-direction: row;
+    height: 620px;
+  }
+
+  .risePostGraduation.boxLayout > * {
+    box-sizing: border-box;
+    height: 100%;
   }
   .risePostGraduation
     .boxContainer:nth-of-type(2)
@@ -506,14 +739,33 @@ post graduation
     object-fit: cover;
   }
   .risePostGraduation .boxPaddingRightWithCenteredText {
-    padding-right: 26px;
-    padding-left: 16px;
+    padding-left: 26px;
+    padding-right: 0px;
+  }
+
+  .risePostGraduation.boxLayout
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 20px;
+  }
+
+  .risePostGraduation.boxLayout
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    margin-bottom: 20px;
   }
 }
 
 @media screen and (min-width: 1440px) {
   .risePostGraduation.boxLayout {
     flex-direction: row;
+    height: 620px;
+  }
+
+  .risePostGraduation.boxLayout > * {
+    height: 100%;
+    box-sizing: border-box;
   }
   .risePostGraduation
     .boxContainer:nth-of-type(2)
@@ -543,6 +795,19 @@ post graduation
   .risePostGraduation .boxPaddingRightWithCenteredText {
     padding-left: 45px;
   }
+
+  .risePostGraduation.boxLayout
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 30px;
+  }
+
+  .risePostGraduation.boxLayout
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    margin-bottom: 28px;
+  }
 }
 
 /*
@@ -564,23 +829,26 @@ green text part
 */
 
 .greenBgText {
-  color: white !important;
-  background-color: #124f29;
+  box-sizing: border-box;
+  color: #fff;
   font-family: Roboto;
-  font-size: 28px;
+  font-size: 22px;
   font-style: italic;
-  font-weight: 400px;
-  line-height: 50px;
+  font-weight: 400;
+  line-height: 35px; /* 159.091% */
   letter-spacing: 2px;
   text-transform: uppercase;
-  text-align: center;
-}
+  background-color: #124f29;
+  width: 100%;
 
-.greenBgText {
   padding: 40px 16px;
   text-align: start;
   font-size: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
 }
+
 .greenBgText p {
   margin-top: 0;
   margin-bottom: 0;
@@ -588,6 +856,66 @@ green text part
 
 @media screen and (min-width: 768px) {
   .greenBgText {
+    text-align: center;
+    text-transform: uppercase;
     font-size: 22px;
+    text-align: center;
+    padding: 40px;
+    line-height: 50px;
+    text-align: center;
+    gap: 55px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .greenBgText {
+    text-align: center;
+    font-size: 28px;
+    line-height: 50px;
+
+    padding-top: 77px;
+    padding-bottom: 76px;
+    padding-left: 85px;
+    padding-right: 85px;
+  }
+}
+/*
+
+
+apply button styles 
+
+*/
+
+@media screen and (min-width: 768px) {
+  .boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
+  .boxLayout.riseTrainingStructure .boxPaddingRightWithCenteredText a button {
+    width: 338px;
+    box-sizing: border-box;
+    padding-left: 81px;
+    padding-right: 81px;
+  }
+
+  .boxLayout.risePostGraduation .boxPaddingRightWithCenteredText a button {
+    width: 338px !important;
+    box-sizing: border-box;
+    padding-left: 81px;
+    padding-right: 81px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
+  .boxLayout.riseTrainingStructure .boxPaddingRightWithCenteredText a button {
+    width: 335px;
+    box-sizing: border-box;
+    padding-left: 81px;
+    padding-right: 81px;
+  }
+
+  .boxLayout.risePostGraduation .boxPaddingRightWithCenteredText a button {
+    width: 335px !important;
+    box-sizing: border-box;
+    padding-left: 81px;
+    padding-right: 81px;
   }
 }
