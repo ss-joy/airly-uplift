@@ -391,7 +391,12 @@ footer {
 
 }
 
-    
+@media screen and (min-width:550px){
+    footer{
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
 
 @media screen and (min-width:1439px) {
     .topFooter nav ul{

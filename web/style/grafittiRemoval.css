@@ -276,6 +276,31 @@ eco friendly soln
   .ecoFriendlygrafittiRemoval.boxLayout > * {
     height: 100%;
   }
+  .ecoFriendlygrafittiRemoval
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    padding: 0;
+    padding-left: 45px;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 144.444% */
+  }
 
   .ecoFriendlygrafittiRemoval .boxTitle {
     width: 582px;

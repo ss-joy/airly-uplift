@@ -191,6 +191,7 @@ litter service
   line-height: 40px;
   letter-spacing: 2px;
   text-transform: uppercase;
+  width: 304px;
 }
 
 @media screen and (min-width: 768px) {
@@ -216,6 +217,7 @@ litter service
     line-height: 56px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    width: 543px;
   }
 }
 
@@ -677,6 +679,7 @@ center large image
 .publicWorksCenterImage {
   width: 100%;
   height: 663px;
+  object-fit: cover;
 }
 
 /* 
@@ -689,6 +692,10 @@ hygiene part
 
 .boxLayout.publicWorksMobileHygiene {
   flex-direction: column;
+}
+
+.boxLayout.publicWorksMobileHygiene img {
+  object-fit: cover;
 }
 
 @media screen and (min-width: 768px) {
@@ -903,11 +910,18 @@ grid 2
     margin-top: 20px;
     margin-bottom: 25px;
   }
+
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1) {
+    width: 262px;
+  }
+  .publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1) {
+    width: 372px;
+  }
 }
 
 .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1) + p,
-.publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(2) + p,
-.publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(3) + p {
+.publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1) + p,
+.publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(1) + p {
   color: #fff;
   text-align: center;
   font-family: Roboto;
@@ -918,10 +932,25 @@ grid 2
   margin: 0;
 }
 
+@media screen and (min-width: 768px) {
+  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1) + p,
+  .publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1) + p,
+  .publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(1) + p {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+    margin: 0;
+  }
+}
+
 @media screen and (min-width: 1440px) {
   .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(1) + p,
-  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(2) + p,
-  .publicWorksGrid2 div:nth-of-type(1) p:nth-of-type(3) + p {
+  .publicWorksGrid2 div:nth-of-type(2) p:nth-of-type(1) + p,
+  .publicWorksGrid2 div:nth-of-type(3) p:nth-of-type(1) + p {
     color: #fff;
     text-align: center;
     font-family: Roboto;
@@ -978,7 +1007,7 @@ handle form style
 
 @media screen and (min-width: 1440px) {
   .publicWorksFormTopContainer {
-    top: 118px;
+    top: 128px;
     padding: 27px 27px;
     margin-bottom: 208px;
   }
@@ -1016,6 +1045,7 @@ handle form style
 
 .tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
   padding: 0;
+  width: 288px;
 }
 
 .tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
@@ -1039,12 +1069,14 @@ handle form style
     line-height: 40px; /* 117.647% */
     letter-spacing: 2px;
     text-transform: uppercase;
+    width: 599px;
   }
 }
 
 @media screen and (min-width: 1440px) {
   .tempAndEventTopContainerUpperTitleContact.publicWorksFormTitle {
     font-size: 48px;
+    width: 820px;
   }
 }
 

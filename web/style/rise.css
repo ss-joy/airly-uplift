@@ -578,6 +578,12 @@ incentives
     gap: 30px;
   }
 
+  .riseIncentives
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    font-size: 18px;
+  }
   .boxLayout.riseIncentives .boxContainer:nth-of-type(2) .boxTitle {
     color: #005e2c;
     font-family: Roboto;
@@ -885,6 +891,21 @@ green text part
 apply button styles 
 
 */
+
+.boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
+.boxLayout.riseTrainingStructure .boxPaddingRightWithCenteredText a button {
+  width: 248px;
+  box-sizing: border-box;
+  padding-left: 81px;
+  padding-right: 81px;
+}
+
+.boxLayout.risePostGraduation .boxPaddingRightWithCenteredText a button {
+  width: 248px !important;
+  box-sizing: border-box;
+  padding-left: 81px;
+  padding-right: 81px;
+}
 
 @media screen and (min-width: 768px) {
   .boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
