@@ -123,8 +123,8 @@ custom css for handling stuffing page carousel
   .hireSliderContainer.tempAndEventsSliderContainer img {
     height: auto;
     width: auto;
-    max-width: 300px;
-    max-height: 200px;
+    max-width: 200px;
+    max-height: 180px;
     padding-left: 57.5px;
     padding-right: 57.5px;
   }
