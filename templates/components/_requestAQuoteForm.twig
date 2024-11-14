@@ -276,6 +276,7 @@
                                              <div class="form-control grafittiRemovalFormInputs" style="background-color:#FFF; gap:12px">
                                                 
                                                  <div class="grafittiRemovalFileUploadContainer">
+                            						<img src="{{siteUrl}}assets\logo\circle-xmark-regular.svg" alt="" class="remove-image-icon">
                                                     <img src='{{siteUrl}}\assets\logo\file-upload.png' class="customFilePickerIcon"/>
 													<img class="filePreviewer">
                                                     <p>
@@ -332,6 +333,7 @@
 	const filePicker = document.querySelector(".grafittiRemovalForm input[type='file']");
 	const filePreviewer = document.querySelector(".grafittiRemovalForm .filePreviewer");
     const filePickerIcon = document.querySelector(".grafittiRemovalForm .customFilePickerIcon");
+	const fileDeleteButton = document.querySelector(".grafittiRemovalForm .remove-image-icon")
 
 
 	filePicker.addEventListener('change',(e)=>{
@@ -343,8 +345,19 @@
 		const pickedFile = files[0];
 		filePreviewer.src = URL.createObjectURL(pickedFile);
 
-		filePreviewer.style.display = 'block'
-		filePickerIcon.style.display = 'none'
+		filePreviewer.style.display = 'block';
+		filePickerIcon.style.display = 'none';
+		fileDeleteButton.style.display = 'block';
+
+	})
+
+	fileDeleteButton.addEventListener('click',()=>{
+		console.log("yo");
+		filePicker.value = '';
+		filePreviewer.style.display = 'none';
+		fileDeleteButton.style.display = 'none';
+		filePickerIcon.style.display = 'block';
+
 
 	})
 

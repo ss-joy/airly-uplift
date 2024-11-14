@@ -429,6 +429,7 @@ handle form styles
   border: 0;
 }
 
+/* file upload  */
 .grafittiRemovalFileUploadContainer {
   position: relative;
   display: flex;
@@ -442,6 +443,20 @@ handle form styles
 .grafittiRemovalFileUploadContainer img {
   width: 48px;
   height: 48px;
+}
+
+.grafittiRemovalFileUploadContainer .remove-image-icon {
+  width: 40px;
+  height: 20px;
+  position: absolute;
+  top: 8px;
+  left: 50.5%;
+  z-index: 3;
+  display: none;
+}
+
+.grafittiRemovalFileUploadContainer .remove-image-icon:hover {
+  cursor: pointer;
 }
 
 .grafittiRemovalFileUploadContainer p {
