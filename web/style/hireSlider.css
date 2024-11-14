@@ -86,65 +86,6 @@
     width: 100%;
 }
 
-/* 
-
-
-custom css for handling stuffing page carousel 
-
-
-*/
-
-.hireSliderContainer.tempAndEventsSliderContainer .hireSliderBox{
-  width: 104%;
-}
-
-
-
-.hireSliderContainer.tempAndEventsSliderContainer img{
-  margin-bottom: 0px;
-  max-width: 200px;
-  max-height: 100px;
- 
-}
-
-@media screen and (min-width:768px){
-  .hireSliderContainer.tempAndEventsSliderContainer img{
-    margin-bottom: 40px;
-    padding-top: 100px;
-    padding-bottom: 85px;
-  }
-  .hireSliderContainer.tempAndEventsSliderContainer .hireSliderBox{
-    width: 113%;
-  }
-}
-
-
-@media screen and (min-width:1440px){
-  .hireSliderContainer.tempAndEventsSliderContainer img {
-    height: auto;
-    width: auto;
-    max-width: 200px;
-    max-height: 180px;
-    padding-left: 57.5px;
-    padding-right: 57.5px;
-  }
-  
-  .hireSliderContainer.tempAndEventsSliderContainer .hireSliderBox{
-    width: 105%;
-  }
-  
-}
-
-@media screen and (min-width:1920px){
-  .hireSliderContainer.tempAndEventsSliderContainer .hireSliderBox{
-    width: 105%;
-  }
-}
-
-/* end here  */
-
-
-
   @media screen and (max-width: 900px) {
     .carousel img{
       width: calc(100% / 2);
