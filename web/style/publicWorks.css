@@ -85,37 +85,11 @@
   flex-direction: column-reverse;
 }
 
-@media screen and (min-width: 768px) {
-  .boxLayout.publicWorksMainSection {
-    flex-direction: row;
-  }
-}
-
-.publicWorksMainSection .boxPaddingRightWithCenteredText {
-  padding: 40px 30px;
-}
-
-@media screen and (min-width: 1440px) {
-  .publicWorksMainSection .boxPaddingRightWithCenteredText {
-    padding: 64.6px 77.5px;
-  }
-}
-
 .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
   margin: 0 !important;
 }
 
-@media screen and (min-width: 768px) {
-  .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
-    font-size: 16px;
-  }
-}
 
-@media screen and (min-width: 1440px) {
-  .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
-    font-size: 18px;
-  }
-}
 
 .publicWorksMainSection .boxPaddingRightWithCenteredText h1 {
   display: none;
@@ -142,11 +116,34 @@
   padding-left: 77.5px;
 }
 
+
+@media screen and (min-width: 768px) {
+  .boxLayout.publicWorksMainSection {
+    flex-direction: row;
+  }
+  .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
+    font-size: 16px;
+  }
+}
+
+.publicWorksMainSection .boxPaddingRightWithCenteredText {
+  padding: 40px 30px;
+}
+
 @media screen and (min-width: 1440px) {
+  .publicWorksMainSection .boxPaddingRightWithCenteredText {
+    padding: 64.6px 77.5px;
+  }
+  .publicWorksMainSection .boxPaddingRightWithCenteredText .boxInfo p {
+    font-size: 18px;
+  }
+
   .publicWorksMainSection {
     height: 285px !important;
   }
 }
+
+
 
 /* 
 
