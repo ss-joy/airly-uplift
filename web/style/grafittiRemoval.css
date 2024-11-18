@@ -249,7 +249,7 @@ eco friendly soln
     line-height: 40px; /* 117.647% */
     letter-spacing: 2px;
     text-transform: uppercase;
-    width: auto;
+    width: 342px;
   }
 
   .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
@@ -293,6 +293,7 @@ eco friendly soln
     line-height: 56px; /* 116.667% */
     letter-spacing: 2px;
     text-transform: uppercase;
+    width: 618px;
   }
   .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
     color: #000;
