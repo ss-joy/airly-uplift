@@ -864,6 +864,8 @@ image slider
 
 .tempAndEventsSliderContainer .hireSliderBox {
   display: none;
+  bottom: 0;
+  left:20px;
 }
 
 @media screen and (min-width: 768px) {
@@ -913,5 +915,8 @@ image slider
     max-height: 180px;
     padding-left: 57.5px;
     padding-right: 57.5px;
+  }
+  .tempAndEventsSliderContainer .hireSliderBox{
+    left:60px
   }
 }
