@@ -300,11 +300,16 @@ litter service
 .publicWorksLitterService .boxContainer img {
   height: 620px;
   object-fit: cover;
+  object-position: 55%;
+
 }
 
 @media screen and (min-width: 768px) {
   .publicWorksLitterService .boxContainer img {
     height: 100%;
+  }
+  .publicWorksLitterService .boxContainer img {
+   object-position: 70%;
   }
 }
 
