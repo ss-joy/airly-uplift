@@ -707,6 +707,7 @@ center large image
   width: 100%;
   height: 663px;
   object-fit: cover;
+  display: block;
 }
 
 /* 
