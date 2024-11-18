@@ -734,10 +734,15 @@ permanent job part
 
 .boxLayout.tempAndEventsParmenentJobs {
   height: 1240px;
+  flex-direction: column;
 }
 
 .boxLayout.tempAndEventsParmenentJobs > * {
   box-sizing: border-box;
+}
+
+.boxLayout.tempAndEventsParmenentJobs .boxContainer{
+  width: 100%;
 }
 
 @media screen and (min-width: 768px) {
@@ -746,9 +751,6 @@ permanent job part
   }
 }
 
-.tempAndEventsParmenentJobs {
-  flex-direction: column;
-}
 
 .tempAndEventsParmenentJobs > * {
   flex: 1;
@@ -790,6 +792,10 @@ permanent job part
     padding-left: 30px;
     padding-right: 22px;
     padding-bottom: 152px;
+  }
+
+  .boxLayout.tempAndEventsParmenentJobs{
+    flex-direction: row;
   }
 }
 

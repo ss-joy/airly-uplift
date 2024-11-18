@@ -188,8 +188,15 @@ eco friendly soln
 
 */
 
-.ecoFriendlygrafittiRemoval {
+.boxLayout.ecoFriendlygrafittiRemoval {
   height: 1240px;
+  flex-direction: column;
+}
+
+.boxLayout.ecoFriendlygrafittiRemova{
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 50%;
 }
 
 .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(1) img {
@@ -228,7 +235,26 @@ eco friendly soln
   padding-left: 16px;
 }
 
+
+@media screen and (min-width: 767px){
+.ecoFriendlygrafittiRemoval .boxContainer{
+  width: 100%;
+}
+}
+
 @media screen and (min-width: 768px) {
+  .boxLayout.ecoFriendlygrafittiRemoval > *{
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 50%;
+  }
+
+  .boxLayout.ecoFriendlygrafittiRemoval {
+    height: 1240px;
+    flex-direction: row;
+  }
+
+  
   .ecoFriendlygrafittiRemoval.boxLayout {
     box-sizing: border-box;
     height: 620px;

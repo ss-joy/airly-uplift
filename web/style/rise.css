@@ -224,6 +224,10 @@ training structure
   height: 1240px;
 }
 
+.riseTrainingStructure.boxLayout .boxContainer{
+  width: 100%;
+}
+
 .riseTrainingStructure.boxLayout .boxContainer:nth-of-type(1) img {
   height: 620px;
   object-fit: cover;
@@ -446,6 +450,10 @@ incentives
   box-sizing: border-box;
 }
 
+.boxLayout.riseIncentives .boxContainer{
+  width: 100%;
+}
+
 .boxLayout.riseIncentives
   .boxContainer:nth-of-type(2)
   .boxPaddingRightWithCenteredText
@@ -644,6 +652,10 @@ post graduation
   flex-direction: column-reverse;
   box-sizing: border-box;
   height: 1240px;
+}
+
+.risePostGraduation.boxLayout .boxContainer{
+  width: 100%;
 }
 
 .risePostGraduation.boxLayout > * {

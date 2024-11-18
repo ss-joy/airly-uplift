@@ -88,6 +88,10 @@
 
 }
 
+.boxLayout.publicWorksMainSection .boxContainer{
+  width: 100%;
+}
+
 .boxLayout.publicWorksMainSection > *{
   box-sizing: border-box;
 }
@@ -129,6 +133,13 @@
 .publicWorksMainSection .boxPaddingRightWithCenteredText {
   padding: 40px 16px;
 }
+@media screen and (mix-width: 767px) {
+  .boxLayout.publicWorksMainSection {
+    box-sizing: border-box;
+    flex-direction: column-reverse;
+  }
+}
+
 @media screen and (min-width: 768px) {
   .boxLayout.publicWorksMainSection{
     height: 288px;
@@ -168,6 +179,10 @@ litter service
 */
 .boxLayout.publicWorksLitterService {
   flex-direction: column;
+}
+
+.publicWorksLitterService.boxLayout .boxContainer{
+  width: 100%;
 }
 
 @media screen and (min-width: 768px) {
@@ -704,6 +719,10 @@ hygiene part
 
 .boxLayout.publicWorksMobileHygiene {
   flex-direction: column;
+}
+
+.boxLayout.publicWorksMobileHygiene .boxContainer{
+  width: 100%;
 }
 
 .boxLayout.publicWorksMobileHygiene img {
