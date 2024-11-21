@@ -1,3 +1,12 @@
+/* rise-page global styles for the apply buttons */
+.rise-page-application-closed-header button {
+  background-color: #ffa74d;
+}
+
+.rise-page-application-closed-header button:disabled {
+  cursor: not-allowed;
+}
+
 .risePageContent {
   padding-left: 20px;
   padding-right: 20px;
@@ -224,7 +233,7 @@ training structure
   height: 1240px;
 }
 
-.riseTrainingStructure.boxLayout .boxContainer{
+.riseTrainingStructure.boxLayout .boxContainer {
   width: 100%;
 }
 
@@ -303,7 +312,16 @@ training structure
 .riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
   font-size: 14px;
   font-weight: 900;
+  background-color: #ffcd99;
+  padding: 0px 38px;
+  width: 285px;
+  box-sizing: border-box;
 }
+
+.riseTrainingStructure .boxContainer:nth-of-type(2) div a button:disabled {
+  cursor: not-allowed;
+}
+
 @media screen and (min-width: 768px) {
   .riseTrainingStructure.boxLayout {
     flex-direction: row;
@@ -366,6 +384,14 @@ training structure
 
   .riseTrainingStructure .boxContainer:nth-of-type(1) img {
     object-fit: cover;
+  }
+  .riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
+    font-size: 14px;
+    font-weight: 900;
+    background-color: #ffcd99;
+    padding: 0px 77px;
+    width: 338px;
+    box-sizing: border-box;
   }
 }
 
@@ -432,6 +458,9 @@ training structure
     .boxPaddingRightWithCenteredText {
     padding-left: 45px;
   }
+  .riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
+    width: 335px;
+  }
 }
 
 /*
@@ -450,7 +479,7 @@ incentives
   box-sizing: border-box;
 }
 
-.boxLayout.riseIncentives .boxContainer{
+.boxLayout.riseIncentives .boxContainer {
   width: 100%;
 }
 
@@ -488,9 +517,16 @@ incentives
   padding: 0px 16px;
 }
 
-.riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
+.riseIncentives .boxContainer:nth-of-type(2) div a button {
   font-size: 14px;
   font-weight: 900;
+  background-color: #ffcd99;
+  padding: 0px 38px;
+  width: 285px;
+}
+
+.riseIncentives .boxContainer:nth-of-type(2) div a button:disabled {
+  cursor: not-allowed;
 }
 
 .riseIncentives .boxContainer:nth-of-type(1) img {
@@ -580,6 +616,14 @@ incentives
   .riseIncentives .boxContainer:nth-of-type(2) img {
     object-fit: cover;
   }
+
+  .riseIncentives .boxContainer:nth-of-type(2) div a button {
+    font-size: 14px;
+    font-weight: 900;
+    background-color: #ffcd99;
+    padding: 0px 77px;
+    width: 338px;
+  }
 }
 
 @media screen and (min-width: 1440px) {
@@ -640,6 +684,11 @@ incentives
   .riseIncentives .boxContainer:nth-of-type(2) img {
     object-fit: cover;
   }
+
+  /* here2  */
+  .riseIncentives .boxContainer:nth-of-type(2) div a button {
+    width: 335px;
+  }
 }
 
 /*
@@ -654,7 +703,7 @@ post graduation
   height: 1240px;
 }
 
-.risePostGraduation.boxLayout .boxContainer{
+.risePostGraduation.boxLayout .boxContainer {
   width: 100%;
 }
 
@@ -727,6 +776,19 @@ post graduation
   .boxPaddingRightWithCenteredText
   .boxTitle {
   margin-bottom: 20px;
+}
+
+.risePostGraduation .boxContainer:nth-of-type(2) div a button {
+  background-color: #ffcd99;
+  font-size: 14px;
+  font-weight: 900;
+  padding: 0px 38px;
+  width: 285px;
+  box-sizing: border-box;
+}
+
+.risePostGraduation .boxContainer:nth-of-type(2) div a button:disabled {
+  cursor: not-allowed;
 }
 
 @media screen and (min-width: 768px) {
@@ -910,60 +972,5 @@ green text part
     padding-bottom: 76px;
     padding-left: 85px;
     padding-right: 85px;
-  }
-}
-/*
-
-
-apply button styles 
-
-*/
-
-.boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
-.boxLayout.riseTrainingStructure .boxPaddingRightWithCenteredText a button {
-  width: 248px;
-  box-sizing: border-box;
-  padding-left: 81px;
-  padding-right: 81px;
-}
-
-.boxLayout.risePostGraduation .boxPaddingRightWithCenteredText a button {
-  width: 248px !important;
-  box-sizing: border-box;
-  padding-left: 81px;
-  padding-right: 81px;
-}
-
-@media screen and (min-width: 768px) {
-  .boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
-  .boxLayout.riseTrainingStructure .boxPaddingRightWithCenteredText a button {
-    width: 338px;
-    box-sizing: border-box;
-    padding-left: 81px;
-    padding-right: 81px;
-  }
-
-  .boxLayout.risePostGraduation .boxPaddingRightWithCenteredText a button {
-    width: 338px !important;
-    box-sizing: border-box;
-    padding-left: 81px;
-    padding-right: 81px;
-  }
-}
-
-@media screen and (min-width: 1440px) {
-  .boxLayout.riseIncentives .boxPaddingRightWithCenteredText a button,
-  .boxLayout.riseTrainingStructure .boxPaddingRightWithCenteredText a button {
-    width: 335px;
-    box-sizing: border-box;
-    padding-left: 81px;
-    padding-right: 81px;
-  }
-
-  .boxLayout.risePostGraduation .boxPaddingRightWithCenteredText a button {
-    width: 335px !important;
-    box-sizing: border-box;
-    padding-left: 81px;
-    padding-right: 81px;
   }
 }

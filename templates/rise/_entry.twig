@@ -35,12 +35,21 @@
                         <div class="topContainerTitle-seeker" style="color: #fff;">
                             {{entry.riseMainDescription}}
                         </div>
-                        <a href="https://www.tfaforms.com/5151579" target="_blank">
-                            {% include "components/_primaryButton.twig" with {
-                                name: 'APPLY',
-                                buttonWidth: "335px"
-                            } %}
-                        </a>
+                        {% if entry.riseApplicationStatus == 1 %}
+                            <a href="https://www.tfaforms.com/5151579" target="_blank" class="rise-page-application-closed-header">
+                                {% include "components/_primaryButton.twig" with {
+                                    name: 'APPLY',
+                                    buttonWidth: "335px"
+                                } %}
+                            </a>
+                        {% else %}
+                            <a href="#" target="_blank" class="rise-page-application-closed-header">
+                                {% include "components/_primaryButton.twig" with {
+                                    name: 'application closed',
+                                    buttonWidth: "335px"
+                                } %}
+                            </a>
+                        {% endif %}
                     </div>
                    
                 </div>
@@ -50,11 +59,6 @@
                 </div>
             </div>
         </div>
-       
-
-
-      
-
 
          {# for mobile and tablet screen  #}
         <section class="riseHeroForMobile">
@@ -69,12 +73,23 @@
                     </p>
 
                     <div>
-                        <a href="https://www.tfaforms.com/5151579" target="_blank">
-                            {% include "components/_primaryButton.twig" with {
-                                name: 'APPLY',
-                                buttonWidth: "335px"
-                            } %}
+
+                        {% if entry.riseApplicationStatus == 1 %}
+                            <a href="https://www.tfaforms.com/5151579" target="_blank">
+                                {% include "components/_primaryButton.twig" with {
+                                    name: 'APPLY',
+                                    buttonWidth: "335px"
+                                } %}
                         </a>
+                        {% else %}
+                                <a href="#" target="_blank" class="rise-page-application-closed-header">
+                                    {% include "components/_primaryButton.twig" with {
+                                        name: 'application closed',
+                                        buttonWidth: "335px"
+                                    } %}
+                            </a>
+                        {% endif %}
+                       
                     </div>
                 </section>
             </div>
@@ -96,24 +111,48 @@
                 <img src="{{box1Image.url}}" alt="Impact" class="image">
             </div>
 
-             {%
-                include "components/_boxWithCenteredText.twig" with {
-                    background: "#FFF",
-                    titleColor: "#005E2C",
-                    infoColor: "#000",
-                    title: entry.riseInfoBox1Title,
-                    titleSmall: "null",
-                    info: entry.riseInfoBox1Description,
-                    button: "APPLY",
-                    position: "right",
-                    herf: "https://www.tfaforms.com/5151579",
-                    hash: "",
-                    makeGift: "",
-                    target: "",
-                    casing: "",
-                    buttonWidth : ""
-                }
-            %}
+            {% if entry.riseApplicationStatus == 1 %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#FFF",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox1Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox1Description,
+                        button: "APPLY",
+                        position: "right",
+                        herf: "https://www.tfaforms.com/5151579",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                        
+            {% else %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#FFF",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox1Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox1Description,
+                        button: "APPLICATION CLOSED",
+                        position: "right",
+                        herf: "#",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+            {% endif %}
+
+            
            
           
         </div>
@@ -129,24 +168,51 @@
                 <img src="{{box2Image.url}}" alt="Impact" class="image">
             </div>
 
-             {%
-                include "components/_boxWithCenteredText.twig" with {
-                    background: "#FFF",
-                    titleColor: "#005E2C",
-                    infoColor: "#000",
-                    title: entry.riseInfoBox2Title,
-                    titleSmall: "null",
-                    info: entry.riseInfoBox2Description,
-                    button: "APPLY",
-                    position: "right",
-                    herf: "https://www.tfaforms.com/5151579",
-                    hash: "",
-                    makeGift: "",
-                    target: "",
-                    casing: "",
-                    buttonWidth : ""
-                }
-            %}
+
+
+
+            {% if entry.riseApplicationStatus == 1 %}
+               {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#FFF",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox2Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox2Description,
+                        button: "APPLY",
+                        position: "right",
+                        herf: "https://www.tfaforms.com/5151579",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                        
+            {% else %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#FFF",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox2Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox2Description,
+                        button: "APPLICATION CLOSED",
+                        position: "right",
+                        herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+            {% endif %}
+
+
         </div>
 
 
@@ -170,24 +236,52 @@
             <div class="boxContainer">
                 <img src="{{box3Image.url}}" alt="Impact" class="image">
             </div>
-             {%
-                include "components/_boxWithCenteredText.twig" with {
-                    background: "#FFF",
-                    titleColor: "#005E2C",
-                    infoColor: "#000",
-                    title: entry.riseInfoBox3Title,
-                    titleSmall: "null",
-                    info: entry.riseInfoBox3Description,
-                    button: "APPLY",
-                    position: "right",
-                    herf: "https://www.tfaforms.com/5151579",
-                    hash: "",
-                    makeGift: "",
-                    target: "",
-                    casing: "",
-                    buttonWidth : "100%"
-                }
-            %}
+
+
+            {% if entry.riseApplicationStatus == 1 %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#FFF",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox3Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox3Description,
+                        button: "APPLY",
+                        position: "right",
+                        herf: "https://www.tfaforms.com/5151579",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : "100%"
+                    }
+                %}
+                        
+            {% else %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#FFF",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox3Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox3Description,
+                        button: "APPLICATION CLOSED",
+                        position: "right",
+                        herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "",
+                        casing: "",
+                        buttonWidth : "100%"
+                    }
+                %}
+            {% endif %}
+
+
+
+            
           
         </div>
 
@@ -224,8 +318,18 @@
 
     </div>
 <script>
-    const riseHeroMobile = document.querySelector('.riseHeroForMobile')
-    console.log(riseHeroMobile)
-//   const applyButtonForRiseHeroMobile=    
+        
+        {# button disabling logic #}
+        {% if entry.riseApplicationStatus != 1 %}
+            
+        const buttonsToDisable = document.querySelectorAll(`.rise-page-application-closed-header button,
+            .riseTrainingStructure .boxContainer:nth-of-type(2) div a button,
+            .riseIncentives .boxContainer:nth-of-type(2) div a button,
+            .risePostGraduation .boxContainer:nth-of-type(2) div a button`)
+        buttonsToDisable.forEach((singleButton)=>{
+            singleButton.disabled  = true;
+        })          
+        {% endif %}
+
 </script>
 {% endblock %}
