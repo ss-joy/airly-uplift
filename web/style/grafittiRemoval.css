@@ -193,7 +193,7 @@ eco friendly soln
   flex-direction: column;
 }
 
-.boxLayout.ecoFriendlygrafittiRemova{
+.boxLayout.ecoFriendlygrafittiRemova {
   box-sizing: border-box;
   flex: 1;
   min-width: 50%;
@@ -236,15 +236,14 @@ eco friendly soln
   padding-left: 16px;
 }
 
-
-@media screen and (min-width: 767px){
-.ecoFriendlygrafittiRemoval .boxContainer{
-  width: 100%;
-}
+@media screen and (min-width: 767px) {
+  .ecoFriendlygrafittiRemoval .boxContainer {
+    width: 100%;
+  }
 }
 
 @media screen and (min-width: 768px) {
-  .boxLayout.ecoFriendlygrafittiRemoval > *{
+  .boxLayout.ecoFriendlygrafittiRemoval > * {
     box-sizing: border-box;
     flex: 1;
     min-width: 50%;
@@ -255,7 +254,6 @@ eco friendly soln
     flex-direction: row;
   }
 
-  
   .ecoFriendlygrafittiRemoval.boxLayout {
     box-sizing: border-box;
     height: 620px;
@@ -341,7 +339,11 @@ eco friendly soln
 partner part
 
 */
-
+.grafittiRemovalPartnerContainer img {
+  width: 204px;
+  height: 170px;
+  margin-bottom: 36px;
+}
 .grafittiRemovalPartnerContainer {
   background-color: #124f29;
   display: flex;
@@ -359,6 +361,8 @@ partner part
   line-height: 40px; /* 142.857% */
   letter-spacing: 2px;
   text-transform: uppercase;
+  margin-top: 78px;
+  margin-bottom: 77px;
 }
 @media screen and (min-width: 768px) {
   .grafittiRemovalPartnerContainer p {
@@ -372,22 +376,26 @@ partner part
     letter-spacing: 2px;
     text-transform: uppercase;
     margin: 0;
-    margin-top: 50px;
+    margin-top: 73px;
     margin-bottom: 16px;
     max-width: 602px;
+  }
+
+  .grafittiRemovalPartnerContainer img {
+    width: 282px;
+    height: 235px;
+    margin-bottom: 73px;
   }
 }
 
 @media screen and (min-width: 1440px) {
   .grafittiRemovalPartnerContainer p {
     max-width: 903px;
+    margin-top: 50px;
   }
-}
-
-.grafittiRemovalPartnerContainer img {
-  width: 680px;
-  height: 235px;
-  margin-bottom: 40px;
+  .grafittiRemovalPartnerContainer img {
+    margin-bottom: 20px;
+  }
 }
 
 /* end of partner */
