@@ -18,7 +18,7 @@ handle hero section for mobile screen
 */
 
 .tempAndEventHeroForMobile {
-  height: 1308px;
+  height: 940px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column-reverse;
@@ -46,7 +46,7 @@ handle hero section for mobile screen
   text-transform: uppercase;
 
   position: absolute;
-  top: 225px;
+  top: 13px;
   left: 16px;
   width: 288px;
 }
@@ -61,7 +61,7 @@ handle hero section for mobile screen
   background-color: #22ae49;
 
   position: absolute;
-  top: 323px;
+  top: 120px;
   left: 16px;
   padding: 20px;
   width: 248px;
@@ -70,7 +70,7 @@ handle hero section for mobile screen
 .tempAndEventHeroForMobile > img {
   display: block;
   object-fit: cover;
-  height: 540px;
+  height: 1024px;
 }
 
 @media screen and (min-width: 768px) {
@@ -435,6 +435,17 @@ Grid
   height: 20px;
   position: absolute;
   top: 52px;
+  left: 72px;
+  background-color: white;
+}
+
+/* hides the default clock icon  */
+.form-group.tempAndEventsFieldContainer .timeCoverInput + div {
+  display: block;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 52px;
   left: 107px;
   background-color: white;
 }
@@ -741,7 +752,7 @@ permanent job part
   box-sizing: border-box;
 }
 
-.boxLayout.tempAndEventsParmenentJobs .boxContainer{
+.boxLayout.tempAndEventsParmenentJobs .boxContainer {
   width: 100%;
 }
 
@@ -750,7 +761,6 @@ permanent job part
     height: 677px;
   }
 }
-
 
 .tempAndEventsParmenentJobs > * {
   flex: 1;
@@ -794,7 +804,7 @@ permanent job part
     padding-bottom: 152px;
   }
 
-  .boxLayout.tempAndEventsParmenentJobs{
+  .boxLayout.tempAndEventsParmenentJobs {
     flex-direction: row;
   }
 }
@@ -871,7 +881,7 @@ image slider
 .tempAndEventsSliderContainer .hireSliderBox {
   display: none;
   bottom: 0;
-  left:20px;
+  left: 20px;
 }
 
 @media screen and (min-width: 768px) {
@@ -922,7 +932,7 @@ image slider
     padding-left: 57.5px;
     padding-right: 57.5px;
   }
-  .tempAndEventsSliderContainer .hireSliderBox{
-    left:60px
+  .tempAndEventsSliderContainer .hireSliderBox {
+    left: 60px;
   }
 }
