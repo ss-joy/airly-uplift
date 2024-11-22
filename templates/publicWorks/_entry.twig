@@ -8,11 +8,6 @@
 {% set litterServiceImage = entry.publicWorksLitterServiceImage.one() %}
 
 
-{% set logoGridImage1 = entry.publicWorksLogosGridLogo1.one() %}
-{% set logoGridImage2 = entry.publicWorksLogosGridLogo2.one() %}
-{% set logoGridImage3 = entry.publicWorksLogosGridLogo3.one() %}
-{% set logoGridImage4 = entry.publicWorksLogosGridLogo4.one() %}
-
 
 {% set centerLargeImage = entry.publicWorksCenterLargeImage.one() %}
 
@@ -109,14 +104,11 @@
 
 
 
-        {# logo list part  #}
-        <div class="pubWorksLogoListWrapper">
-            <section class="pubWorksLogoList">
-            <img src="{{logoGridImage1.url}}" alt="Impact">
-            <img src="{{logoGridImage2.url}}" alt="Impact">
-            <img src="{{logoGridImage3.url}}" alt="Impact">
-            <img src="{{logoGridImage4.url}}" alt="Impact">
-        </section>
+
+         <div class="publciWorksSliderContainer">
+            {%
+                include "components/_publicWorksSlider.twig"
+            %}
         </div>
 
 

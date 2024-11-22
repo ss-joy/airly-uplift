@@ -623,77 +623,65 @@ grid part
 
 /* 
 
-
-logo list  
-
+image slider part  
 
 */
 
-.pubWorksLogoListWrapper {
-  box-sizing: border-box;
-  height: 275px;
-  overflow: hidden;
+.publciWorksSliderContainer .hireSliderBox {
+  display: none;
+  bottom: 0;
+  left: 20px;
 }
 
-.pubWorksLogoList {
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  gap: 30px;
-  padding: 54px 0px;
-  width: 100%;
+.hireSliderContainer.publciWorksSliderContainer {
+  height: 202px;
+  width: 100vw;
+  position: relative;
+  left: -20px;
+}
+
+.hireSliderContainer.publciWorksSliderContainer img {
+  margin-bottom: 0px;
+  max-width: 180px;
+  max-height: 95px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.hireSliderContainer.publciWorksSliderContainer .wrapper {
   height: 100%;
 }
 
 @media screen and (min-width: 768px) {
-  .pubWorksLogoListWrapper {
-    box-sizing: border-box;
-    height: 275px;
-    position: relative;
+  .hireSliderContainer.publciWorksSliderContainer {
+    height: 282px;
   }
-
-  .pubWorksLogoList {
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    padding: 54px 64px;
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    left: -145px;
-  }
-}
-@media screen and (min-width: 1024px) {
-  .pubWorksLogoListWrapper {
-    box-sizing: border-box;
-    height: 275px;
-    overflow: hidden;
-  }
-
-  .pubWorksLogoList {
-    box-sizing: border-box;
-    width: 100%;
-    position: static;
-  }
-}
-
-@media screen and (min-width: 768px) {
-  .pubWorksLogoList {
-    gap: 100px;
-    padding: 90px 64px;
+  .hireSliderContainer.publciWorksSliderContainer img {
+    padding-top: 50px;
+    padding-bottom: 35px;
+    max-width: 200px;
+    max-height: 100px;
+    padding-left: 50px;
+    padding-right: 50px;
   }
 }
 
 @media screen and (min-width: 1440px) {
-  .pubWorksLogoList {
-    gap: 180.26px;
-    padding: 90px 64px;
+  .hireSliderContainer.publciWorksSliderContainer {
+    left: -60px;
   }
-}
 
-.pubWorksLogoList > img {
-  height: 95px;
+  .hireSliderContainer.publciWorksSliderContainer img {
+    height: auto;
+    width: auto;
+    max-width: 200px;
+    max-height: 180px;
+    padding-left: 90px;
+    padding-right: 90px;
+  }
+  .publciWorksSliderContainer .hireSliderBox {
+    left: 60px;
+  }
 }
 
 /* 
