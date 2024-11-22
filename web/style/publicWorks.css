@@ -85,18 +85,17 @@
   box-sizing: border-box;
   flex-direction: column-reverse;
   height: 576px;
-
 }
 
-.boxLayout.publicWorksMainSection .boxContainer{
+.boxLayout.publicWorksMainSection .boxContainer {
   width: 100%;
 }
 
-.boxLayout.publicWorksMainSection > *{
+.boxLayout.publicWorksMainSection > * {
   box-sizing: border-box;
 }
 
-.boxLayout.publicWorksMainSection .boxContainer:nth-of-type(1){
+.boxLayout.publicWorksMainSection .boxContainer:nth-of-type(1) {
   height: 288px;
 }
 
@@ -141,7 +140,7 @@
 }
 
 @media screen and (min-width: 768px) {
-  .boxLayout.publicWorksMainSection{
+  .boxLayout.publicWorksMainSection {
     height: 288px;
   }
   .boxLayout.publicWorksMainSection {
@@ -168,8 +167,6 @@
   }
 }
 
-
-
 /* 
 
 
@@ -181,7 +178,7 @@ litter service
   flex-direction: column;
 }
 
-.publicWorksLitterService.boxLayout .boxContainer{
+.publicWorksLitterService.boxLayout .boxContainer {
   width: 100%;
 }
 
@@ -199,7 +196,7 @@ litter service
 }
 
 .boxLayout.publicWorksLitterService .boxContainer:nth-of-type(2) {
-  height: 620px;
+  height: 284px;
 }
 
 @media screen and (min-width: 768px) {
@@ -301,7 +298,6 @@ litter service
   height: 620px;
   object-fit: cover;
   object-position: 55%;
-
 }
 
 @media screen and (min-width: 768px) {
@@ -309,7 +305,7 @@ litter service
     height: 100%;
   }
   .publicWorksLitterService .boxContainer img {
-   object-position: 70%;
+    object-position: 70%;
   }
 }
 
@@ -725,25 +721,30 @@ hygiene part
 
 .boxLayout.publicWorksMobileHygiene {
   flex-direction: column;
+  height: 904px;
 }
 
-.boxLayout.publicWorksMobileHygiene .boxContainer{
+.boxLayout.publicWorksMobileHygiene .boxContainer {
   width: 100%;
 }
 
 .boxLayout.publicWorksMobileHygiene img {
   object-fit: cover;
+  height: 620px;
 }
 
 @media screen and (min-width: 768px) {
   .boxLayout.publicWorksMobileHygiene {
     flex-direction: row;
   }
+  .boxLayout.publicWorksMobileHygiene img {
+    height: 100%;
+  }
 }
 
 .boxLayout.publicWorksMobileHygiene .boxContainer:nth-of-type(1),
 .boxLayout.publicWorksMobileHygiene .boxContainer:nth-of-type(2) {
-  height: 620px;
+  height: 284px;
 }
 
 @media screen and (min-width: 768px) {
