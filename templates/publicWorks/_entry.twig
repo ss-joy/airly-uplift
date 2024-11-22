@@ -205,4 +205,15 @@
 
 
     </div>
+
+<script type="module">
+
+    {# page title changing logic  #}
+    const path = window.location.href;
+    console.log(path);
+    if(path.includes('public-works')){
+        document.title = 'Public Works';
+    }
+
+</script>
 {% endblock %}

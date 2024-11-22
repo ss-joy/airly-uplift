@@ -317,7 +317,7 @@
 
 
     </div>
-<script>
+<script type="module">
         
         {# button disabling logic #}
         {% if entry.riseApplicationStatus != 1 %}
@@ -330,6 +330,14 @@
             singleButton.disabled  = true;
         })          
         {% endif %}
+
+
+
+        {# page title changing logic  #}
+        const path = window.location.href;
+        if(path.includes('rise')){
+            document.title = 'RISE';
+        }
 
 </script>
 {% endblock %}
