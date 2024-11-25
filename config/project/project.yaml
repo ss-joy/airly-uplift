@@ -1,4 +1,4 @@
-dateModified: 1730181342
+dateModified: 1732512260
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -57,6 +57,7 @@ fs:
 meta:
   __names__:
     00ae3258-798b-4afc-b690-207f0a6f9078: 'Partner Image Box 02' # Partner Image Box 02
+    0b00f8e8-a8a6-42c7-b898-c887e9dae161: 'Sub Nav URL' # Sub Nav URL
     0bf700ef-1759-4b15-ab6e-d790a0a6255a: 'Leadership Name' # Leadership Name
     0cf31715-4d0c-47f2-b3b5-640a947f2339: 'Home Box 02 Title' # Home Box 02 Title
     00d0c20a-fdf9-45b7-86d3-8bbbb6885353: 'Events Button Link' # Events Button Link

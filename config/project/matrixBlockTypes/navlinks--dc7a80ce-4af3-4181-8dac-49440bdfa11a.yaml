@@ -99,7 +99,7 @@ fields:
     searchable: false
     settings:
       blockTypeFields: 0
-      changedFieldIndicator: 430037939
+      changedFieldIndicator: 832585030
       columns:
         __assoc__:
           -
@@ -111,6 +111,13 @@ fields:
                   - ''
           -
             - 6fd95216-984a-4afa-b7a2-a919412c5969 # Sub Nav Destination
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - 981f4f88-bdad-43bb-ac0f-f90a71c317e8 # Sub Smooth Scrolling
             -
               __assoc__:
                 -
