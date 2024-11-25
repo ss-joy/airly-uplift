@@ -18,24 +18,25 @@ handle hero section for mobile screen
 */
 
 .tempAndEventHeroForMobile {
-  height: 940px;
+  height: 900px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column-reverse;
   overflow: hidden;
 }
+
 .tempAndEventHeroForMobile > * {
   box-sizing: border-box;
-  /* flex-shrink: 0; */
 }
 
-.tempAndEventHeroForMobile > div {
+.tempAndEventHeroForMobile .tempAndEventsHeroMobileInfoContainer {
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
   height: 768px;
+  padding: 40px 16px;
 }
-.tempAndEventHeroForMobile p:nth-of-type(1) {
+.tempAndEventHeroForMobile .tempAndEventsHeroMobileTitle {
   color: #fff;
   font-family: Roboto;
   font-size: 28px;
@@ -44,14 +45,12 @@ handle hero section for mobile screen
   line-height: 40px; /* 142.857% */
   letter-spacing: 2px;
   text-transform: uppercase;
-
-  position: absolute;
-  top: 13px;
-  left: 16px;
   width: 288px;
+  margin: 0;
 }
 
 .tempAndEventHeroForMobile p:nth-of-type(2) {
+  box-sizing: border-box;
   color: #fff;
   font-family: Roboto;
   font-size: 16px;
@@ -59,12 +58,10 @@ handle hero section for mobile screen
   font-weight: 400;
   line-height: 26px; /* 162.5% */
   background-color: #22ae49;
-
-  position: absolute;
-  top: 120px;
-  left: 16px;
   padding: 20px;
-  width: 248px;
+  width: 100%;
+  margin: 0;
+  margin-top: 16px;
 }
 
 .tempAndEventHeroForMobile > img {
@@ -74,6 +71,9 @@ handle hero section for mobile screen
 }
 
 @media screen and (min-width: 768px) {
+  .tempAndEventHeroForMobile .tempAndEventsHeroMobileInfoContainer {
+    padding: 30px;
+  }
   .tempAndEventHeroForMobile {
     flex-direction: row;
     height: 677px;
@@ -95,7 +95,7 @@ handle hero section for mobile screen
     background-size: cover;
     height: 100%;
   }
-  .tempAndEventHeroForMobile p:nth-of-type(1) {
+  .tempAndEventHeroForMobile .tempAndEventsHeroMobileTitle {
     color: #fff;
     font-family: Roboto;
     font-size: 34px;
@@ -104,9 +104,7 @@ handle hero section for mobile screen
     line-height: 40px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    position: absolute;
-    top: 220px;
-    left: 30px;
+    margin-top: 220px;
     width: 353px;
   }
 
@@ -118,11 +116,9 @@ handle hero section for mobile screen
     font-weight: 400;
     line-height: 26px;
     background-color: #22ae49;
-    position: absolute;
-    top: 348px;
-    left: 30px;
     padding: 29px 23px;
     width: 580px;
+    margin-top: 20px;
   }
 }
 
