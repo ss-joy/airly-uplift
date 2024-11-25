@@ -39,10 +39,6 @@
   padding-left: 41px 27px;
 }
 
-.riseHero .tempAndEventstopContainer-seeker .topContainerTitle-seeker {
-  margin-bottom: 20px;
-}
-
 .riseHero .rightContainer-events img {
   object-fit: cover;
   margin-left: 0px;
@@ -54,25 +50,24 @@
   overflow: hidden;
   height: 1133px;
 }
-.riseHeroForMobile > * {
-  /* flex: 1;
-  min-width: 50%; */
-}
+
 .riseHeroForMobile img {
   height: 703px;
   object-fit: cover;
 }
 
-.riseHeroForMobile div {
+.riseHeroForMobile .riseHeroMobileInfoContainer {
   box-sizing: border-box;
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
   height: 768px;
+  padding: 40px 16px;
 }
 
-.riseHeroForMobile div .riseHeroDescAndButtonContainer {
-  /* border: 4px solid red; */
+.riseHeroForMobile
+  .riseHeroMobileInfoContainer
+  .riseHeroDescAndButtonContainer {
   color: #fff;
   font-family: Roboto;
   font-size: 16px;
@@ -80,16 +75,12 @@
   font-weight: 400;
   line-height: 26px; /* 162.5% */
   background-color: #22ae49;
-
-  position: absolute;
-  top: calc(223px - 87px);
-  left: 16px;
-  width: 288px;
+  width: 100%;
   box-sizing: border-box;
   padding: 20px;
-  height: 430px;
+  margin-top: 16px;
 }
-.riseHeroForMobile p:nth-of-type(1) {
+.riseHeroForMobile .riseHeroMobileTitle {
   color: #fff;
   font-family: Roboto;
   font-size: 28px;
@@ -98,14 +89,11 @@
   line-height: 40px;
   letter-spacing: 2px;
   text-transform: uppercase;
-
-  position: absolute;
-  top: calc(127px - 123px);
-  left: 16px;
   width: 288px;
+  margin: 0;
 }
 
-.riseHeroForMobile p:nth-of-type(2) {
+.riseHeroForMobile .riseHeroDescAndButtonContainer p {
   color: #fff;
   font-family: Roboto;
   font-size: 16px;
@@ -116,6 +104,8 @@
   top: 0;
   left: 0px;
   width: 100%;
+  margin: 0;
+  margin-bottom: 20px;
 }
 
 .riseHeroForMobile img {
@@ -125,14 +115,34 @@
 .riseHeroForMobile div a button {
   width: 100% !important;
 }
-@media screen and (min-width: 768px) {
-  .riseHeroForMobile div a button {
-    width: 335px !important;
-  }
-}
 
 /* handle hero section for tablet screen  */
 @media screen and (min-width: 768px) {
+  .riseHeroForMobile
+    .riseHeroMobileInfoContainer
+    .riseHeroDescAndButtonContainer {
+    margin-top: 20px;
+  }
+
+  .riseHeroForMobile
+    .riseHeroMobileInfoContainer
+    .riseHeroDescAndButtonContainer {
+    padding: 30px 22px;
+    color: #fff;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+    background-color: #22ae49;
+    width: 601px;
+  }
+  .riseHeroForMobile .riseHeroMobileInfoContainer {
+    padding: 30px;
+  }
+  .riseHeroForMobile div a button {
+    width: 335px !important;
+  }
   .riseHeroForMobile {
     flex-direction: row;
     box-sizing: border-box;
@@ -148,11 +158,11 @@
   .riseHeroForMobile img {
     height: 100%;
   }
-  .riseHeroForMobile div {
+  .riseHeroForMobile .riseHeroMobileInfoContainer {
     background-repeat: no-repeat;
     background-size: cover;
   }
-  .riseHeroForMobile p:nth-of-type(1) {
+  .riseHeroForMobile .riseHeroMobileTitle {
     color: #fff;
     font-family: Roboto;
     font-size: 34px;
@@ -161,31 +171,11 @@
     line-height: 40px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    position: absolute;
-    top: calc(148px - 34px);
-    left: 30px;
+    margin-top: 148px;
     width: 353px;
   }
-  .riseHeroForMobile div .riseHeroDescAndButtonContainer {
-    /* border: 4px solid red; */
-    color: #fff;
-    font-family: Roboto;
-    font-size: 16px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 26px; /* 162.5% */
-    background-color: #22ae49;
 
-    position: absolute;
-    top: calc(223px - -24px);
-    left: 30px;
-    width: 601px;
-    box-sizing: border-box;
-    padding: 20px;
-    height: 281px;
-  }
-
-  .riseHeroForMobile p:nth-of-type(2) {
+  .riseHeroForMobile .riseHeroDescAndButtonContainer p {
     box-sizing: border-box;
     color: #fff;
     font-family: Roboto;
