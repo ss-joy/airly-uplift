@@ -68,6 +68,7 @@ handle hero section for mobile screen
   display: block;
   object-fit: cover;
   height: 1024px;
+  object-position: 56% 0%;
 }
 
 @media screen and (min-width: 768px) {
@@ -85,9 +86,8 @@ handle hero section for mobile screen
   }
 
   .tempAndEventHeroForMobile img {
-    object-fit: cover;
     height: 100%;
-    margin-left: 0px;
+    object-position: 50% 0%;
   }
 
   .tempAndEventHeroForMobile div {
