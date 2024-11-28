@@ -449,13 +449,13 @@ handle form styles
 
 */
 
+/* file upload  */
 .grafittiRemovalFormInputs {
   display: flex;
   padding: 12px 15px;
   align-items: center;
   gap: 8px;
   align-self: stretch;
-
   color: #111;
   font-family: var(--font-family-roboto);
   font-size: 18px;
@@ -465,7 +465,6 @@ handle form styles
   border: 0;
 }
 
-/* file upload  */
 .grafittiRemovalFileUploadContainer {
   position: relative;
   display: flex;
@@ -476,17 +475,28 @@ handle form styles
   padding: 12px 15px;
 }
 
+.grafittiRemovalFileUploadContainer .filePreviewsContainer {
+  display: flex;
+  gap: 4px;
+}
+
+.filePreviewImageContainer {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
 .grafittiRemovalFileUploadContainer img {
   width: 48px;
   height: 48px;
 }
 
 .grafittiRemovalFileUploadContainer .remove-image-icon {
-  width: 40px;
+  width: 20px;
   height: 20px;
   position: absolute;
-  top: 8px;
-  left: 50.5%;
+  top: -10px;
+  right: -10px;
   z-index: 3;
   display: none;
 }
@@ -554,4 +564,18 @@ handle form styles
 
 .grafittiRemovalForm .filePreviewer {
   display: none;
+}
+
+/* form error style  */
+.grafittiRemovalForm ul li {
+  color: rgb(255, 130, 1);
+}
+
+.grafittiRemovalForm ul {
+  margin-bottom: 0;
+}
+
+.grafittiRemovalForm .grafittiRemovalFileUploadContainer ul {
+  padding-left: 0;
+  list-style: none;
 }

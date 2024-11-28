@@ -1,0 +1,206 @@
+
+
+
+{% block content %}
+	<div id="content">
+		<div class="homeSLiderContainer-contact tempAndEventsFormStyleOverride">
+			<div class="homeSLider-contact">
+				<div class="container-WordOrder grafittiRemovalForm" 
+                        style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                        "
+					>
+
+						<div class="tempAndEventsFormTitle">
+							<p class="tempAndEventTopContainerUpperTitleContact" style="color: #fff;">
+								{{entry.grafittiRemovalFormTitle}}
+							</p>
+						</div>
+					    <div class="tempAndEventsFormTopContainer">
+							<div class="topContainerTitle-events" style="color: #fff;">
+								
+                                {# free form plugin renders the form here  #}
+
+                                {% set form = freeform.form("requestAQuote") %}
+
+                                {{ form.renderTag({
+                                    returnUrl: "contact/success",
+                                    disable: ["submitButtons"]
+                                }) }}
+
+                                    {% for field in form.layout.fields %}
+
+
+                                        {% switch field.type %}
+                                        
+                                            {% case 'radios' %}
+                                                <div class="form-group tempAndEventsFieldContainer" style="gap:12px">
+                                                    <label class="tempAndEventsFormLabels">{{ field.label }}</label>
+                                                
+
+                                                    {% for item in field.options %}
+                                                        <div class="form-control tempAndEventsFormInputs" style="background-color:#FFF;gap:12px">
+                                                            <input 
+                                                                type="radio" 
+                                                                name="{{ field.handle }}" 
+                                                                value="{{ item.value }}" 
+                                                                id="{{ field.handle }}-{{ loop.index }}" 
+                                                                {{ field.value == item.value ? 'checked="checked"' : '' }}
+                                                            />
+                                                            <label class="hasRadioButton" style="opacity:0.4" for="{{ field.handle }}-{{ loop.index }}">{{ item.label }}</label>
+                                                        </div>
+                                                    {% endfor %}
+                                                </div>
+
+                                            
+                                            
+                                            
+                                            {% case 'file' %}
+                                                <div class="form-group tempAndEventsFieldContainer" style="gap:12px">
+                                                    <label class="tempAndEventsFormLabels">{{ field.label }}</label>
+                                                    <div class="form-control grafittiRemovalFormInputs" style="background-color:#FFF; gap:12px">
+                                                        
+                                                    
+                                                        <div class="grafittiRemovalFileUploadContainer">
+                                                            <img src="{{siteUrl}}\assets\logo\file-upload.png" class="customFilePickerIcon"/>
+                                                            {# <div class="filePreviewsContainer"></div> #}
+                                                            <p>Upload Picture</p>
+                                                            <input 
+                                                                type="file" 
+                                                                name="{{ field.handle }}[]" 
+                                                                id="{{ field.handle }}" 
+                                                                style="opacity: 1; display: inline;" 
+                                                                multiple
+                                                            />
+                                                        </div>
+                                                    
+                                                    
+                                                    
+                                                    </div>
+                                                </div>
+
+
+                                            {% default %}
+                                                <div class="form-group tempAndEventsFieldContainer">
+                                                    <label class="tempAndEventsFormLabels">{{field.label}}</label>
+                                                    <input class="form-control tempAndEventsFormInputs" placeholder="{{ field.label }}" type="{{ field.type }}" name="{{ field.handle }}" id="{{ field.handle }}" value="{{ field.value }}">
+                                                </div>
+
+                                            {% if field.hasErrors %}
+                                                <div class="error-message">{{ field.errors | join(', ') }}</div>
+                                            {% endif %}
+
+
+
+                                        {% endswitch %}
+                                    
+                                    {% endfor %}
+
+							        <button type="submit" class="btn btn-success contactFromButton-WorkOrder temp-and-events-override-default-btn" id="submit">Submit</button>
+                                {{ form.renderClosingTag }}
+					        </div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script type="module">
+	
+
+
+    const filePickerInput = document.querySelector(".grafittiRemovalForm input[type='file']");
+    const filePreviewContainer = document.querySelector(".grafittiRemovalForm .grafittiRemovalFileUploadContainer");
+    const filePickerIcon = document.querySelector(".grafittiRemovalForm .customFilePickerIcon");
+    const filePickerText  =document.querySelector(".grafittiRemovalForm .grafittiRemovalFileUploadContainer p");
+    const form  = document.querySelector(".grafittiRemovalForm form");
+   
+
+
+    function renderImagePreviews(files){
+        filePickerIcon.style.display = 'none';
+        filePickerInput.style.display = 'none';
+        filePickerText.style.display = 'none';
+       
+
+
+        {# remove existing preview images #}
+        const existingPreviewImages = document.querySelectorAll(".filePreviewImageContainer");
+        existingPreviewImages.forEach(image => image.remove());
+
+         if(files.length===0){
+            filePickerIcon.style.display = 'block';
+            filePickerInput.style.display = 'block';
+            filePickerText.style.display = 'block';
+            return;
+        }
+
+
+        const filesArray = Array.from(files);
+        filesArray.forEach((file,index)=>{
+
+            {# add single preview image container  #}
+            const previewImageContainer = document.createElement("div");
+            previewImageContainer.classList.add("filePreviewImageContainer");
+            filePreviewContainer.appendChild(previewImageContainer)
+
+
+
+
+            {# add single preview image delete button  #}
+            const fileDeleteButton = document.createElement("img");
+            fileDeleteButton.src = "{{siteUrl}}assets/logo/circle-xmark-regular.svg";
+            fileDeleteButton.classList.add("remove-image-icon");
+            fileDeleteButton.id = index;
+            previewImageContainer.appendChild(fileDeleteButton)
+            fileDeleteButton.style.display = 'block';
+
+            
+            
+            {# insert images inside each image preview container  #}
+            const previewImage = document.createElement("img");
+            previewImage.classList.add("filePreview");  
+            previewImage.src = URL.createObjectURL(file);
+            previewImageContainer.appendChild(previewImage);
+
+
+            
+            {# add file deletion logic #}
+            fileDeleteButton.addEventListener('click',(e)=>{
+                const tempFileArray = Array.from(files);
+                const filteredTempFileArray = tempFileArray.filter((file,index)=> index != e.target.id);
+                const dataTransfer = new DataTransfer();
+                filteredTempFileArray.forEach(file => dataTransfer.items.add(file));
+                filePickerInput.files = dataTransfer.files;
+
+                {# call the render meth with new files list  #}
+                renderImagePreviews(filePickerInput.files)
+            })
+        })
+    }
+
+
+    filePickerInput.addEventListener('change', (e) => {
+        let files = filePickerInput.files;
+        if (!files || files.length === 0) {
+            console.log("No files were found!");
+            return;
+        }
+
+        renderImagePreviews(files);
+    });
+
+    
+
+
+    {# override default button styles  #}
+    const defaultFormSubmitButton = document.querySelector("form button[type='submit']");
+    defaultFormSubmitButton.classList.add("btn", "btn-success", "contactFromButton-WorkOrder", "temp-and-events-override-default-btn");
+        
+
+
+</script>
+{% endblock %}

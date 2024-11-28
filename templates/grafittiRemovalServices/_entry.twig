@@ -90,13 +90,23 @@
  
 
          
-        {# form  #}
-        <div>
+        {# wheel form[old]  #}
+
+        {# <div>
             {%
                 include "components/_requestAQuoteForm.twig"
             %}
-        </div>
+        </div> #}
 
+
+
+        {# free form[new form that supports multi image upload]  #}
+
+        <div>
+            {%
+                include "components/_requestAQuoteFormFreeForm.twig"
+            %}
+        </div> 
 
         {# latest news part #}
         <div>
