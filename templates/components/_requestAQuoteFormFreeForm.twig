@@ -85,12 +85,21 @@
                                                     
                                                     </div>
                                                 </div>
+                         
+                                            {% case 'text' %}
+                                                 {% if field.type == 'text' and field.handle == 'addressOfGraffitiToBeRemoved' %}
+                                                    <div class="form-group tempAndEventsFieldContainer hasTrashIcon">
+                                                        <img src="{{siteUrl}}\assets\logo\trash-can.png" class="trashIcon"/>
+                                                        <label class="tempAndEventsFormLabels">{{field.label}}</label>
+                                                        <input class="form-control tempAndEventsFormInputs" placeholder="{{ field.placeholder }}" type="{{ field.type }}" name="{{ field.handle }}" id="{{ field.handle }}" value="{{ field.value }}">
+                                                    </div>
+                                                {% endif %}
 
 
                                             {% default %}
                                                 <div class="form-group tempAndEventsFieldContainer">
                                                     <label class="tempAndEventsFormLabels">{{field.label}}</label>
-                                                    <input class="form-control tempAndEventsFormInputs" placeholder="{{ field.label }}" type="{{ field.type }}" name="{{ field.handle }}" id="{{ field.handle }}" value="{{ field.value }}">
+                                                    <input class="form-control tempAndEventsFormInputs" placeholder="{{ field.placeholder }}" type="{{ field.type }}" name="{{ field.handle }}" id="{{ field.handle }}" value="{{ field.value }}">
                                                 </div>
 
                                             {% if field.hasErrors %}

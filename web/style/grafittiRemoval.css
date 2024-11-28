@@ -449,6 +449,19 @@ handle form styles
 
 */
 
+/* handle trash icon  */
+.hasTrashIcon {
+  position: relative;
+}
+.hasTrashIcon .trashIcon {
+  position: absolute;
+  width: 16px;
+  height: 18px;
+  top: 50%;
+  left: 160px;
+  transform: translateY(50%);
+}
+
 /* file upload  */
 .grafittiRemovalFormInputs {
   display: flex;
