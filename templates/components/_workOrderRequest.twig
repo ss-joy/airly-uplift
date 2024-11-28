@@ -90,15 +90,16 @@
 
 										{% case "date" %}
 											<div class="form-group tempAndEventsFieldContainer hasDatePicker">
-												<img src="{{siteUrl}}/assets/logo/calendar-input-cover.svg" alt="" class="coverInput">
+												<img src="{{siteUrl}}/assets/logo/calendar-input-cover.svg" alt="" class="datePickerIcon">
 												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
 												<input 
-													class="form-control tempAndEventsFormInputs" 
+													class="form-control tempAndEventsFormInputs staffingSolutionsDatePicker" 
 													type="date" 
 													name="{{ field.name }}" 
 													id="{{ field.name }}" 
 													min="{{ "now"|date("Y-m-d") }}"  
 													value="{{ values[field.name] ?? '' }}" 
+													placeholder="dd-mm-yy"
 												/>
 											</div>
 
@@ -106,15 +107,15 @@
 									
 										{% case "time" %}
 										<div class="form-group tempAndEventsFieldContainer hasTimePicker">
-											<img src="{{siteUrl}}/assets/logo/clock-input-cover.svg" alt="" class="timeCoverInput">
-											<div></div>
+											<img src="{{siteUrl}}/assets/logo/clock-input-cover.svg" alt="" class="timePickerIcon">
 											<label class="tempAndEventsFormLabels">{{ field.label }}</label>
 											<input 
-												class="form-control tempAndEventsFormInputs" 
+												class="form-control tempAndEventsFormInputs staffingSolutionsTimePicker" 
 												type="time" 
 												name="{{ field.name }}" 
 												id="{{ field.name }}" 
 												value="{{ values[field.name] ?? '' }}" 
+												placeholder="--:-- --"
 											/>
 										</div>
 
@@ -152,24 +153,57 @@
 	</div>
 </div>
 
+
+{# load this lib to handle date and time picker across multiple os and devices  #}
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+{# load this css to show the date and time pickers  #}
+	<link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+
+
 <script>
-	const datePickerIcon = document.querySelector('.hasDatePicker img');
-	
 
-	const datePickerInput = document.querySelector('.tempAndEventsFormTopContainer input[type="date"]');
+	const flatpickrDatePicker = flatpickr(".hasDatePicker input", {
+		altInput: true,
+		dateFormat: "Y-m-d H:i",
+		altFormat: "d-m-Y",
+		minDate: "today",
+	});
+	console.log(flatpickrDatePicker)
 
+	const flatpickrTimePicker = flatpickr(".hasTimePicker input", {
+		enableTime: true,
+		altInput: true,
+		noCalendar: true,
+		dateFormat: "H:i",
+	});
+
+
+
+
+	const datePickerInput = document.querySelector('.staffingSolutionsDatePicker');
+	const datePickerIcon = document.querySelector('.hasDatePicker .datePickerIcon');
 	datePickerIcon.addEventListener('click',()=>{
-		datePickerInput.showPicker();
+		flatpickrDatePicker.open()
+	})
+	datePickerInput.addEventListener('change',()=>{
+		datePickerIcon.style.left = "182px";
 	})
 
-
-
-	const timePickerIcon = document.querySelector('.hasTimePicker img');
-	const timePickerInput = document.querySelector('.tempAndEventsFormTopContainer input[type="time"]');
+	
+	const timePickerInput = document.querySelector('.staffingSolutionsTimePicker');
+	const timePickerIcon = document.querySelector('.hasTimePicker .timePickerIcon');
 	timePickerIcon.addEventListener('click',()=>{
-		timePickerInput.showPicker();
+		flatpickrTimePicker.open()
 	})
-
+	timePickerInput.addEventListener('change',()=>{
+		timePickerIcon.style.left = "108px";
+	})
 
 </script>
+
 {% endblock %}

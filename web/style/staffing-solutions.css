@@ -413,38 +413,31 @@ Grid
 }
 
 /* custom date picker icon  */
-.form-group.tempAndEventsFieldContainer .coverInput {
+.form-group.tempAndEventsFieldContainer .datePickerIcon {
   display: block;
   width: 20px;
   height: 20px;
   position: absolute;
-  top: 50px;
-  left: 150px;
+  top: 50%;
+  transform: translateY(50%);
+  left: 104px;
   background-color: white;
 }
 
 /* custom time picker icon */
 
-.form-group.tempAndEventsFieldContainer .timeCoverInput {
+.form-group.tempAndEventsFieldContainer .timePickerIcon {
   display: block;
   width: 20px;
   height: 20px;
   position: absolute;
-  top: 52px;
-  left: 72px;
+  top: 50%;
+  transform: translateY(50%);
+  left: 64px;
   background-color: white;
 }
 
 /* hides the default clock icon  */
-.form-group.tempAndEventsFieldContainer .timeCoverInput + div {
-  display: block;
-  width: 20px;
-  height: 20px;
-  position: absolute;
-  top: 52px;
-  left: 107px;
-  background-color: white;
-}
 
 .tempAndEventTopContainerUpperTitleContact {
   margin-top: -100px;
