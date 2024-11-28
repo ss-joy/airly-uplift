@@ -227,6 +227,25 @@
     {# override default button styles  #}
     const defaultFormSubmitButton = document.querySelector("form button[type='submit']");
     defaultFormSubmitButton.classList.add("btn", "btn-success", "contactFromButton-WorkOrder", "temp-and-events-override-default-btn");
+
+
+    {# handle the trash icon to clear out the address field #}
+    const grafittiRemovalAddressInput= document.querySelector("input[name='addressOfGraffitiToBeRemoved']")
+    const trashIcon = document.querySelector(".trashIcon");
+    
+    grafittiRemovalAddressInput.addEventListener('input',(e)=>{
+        if(e.target.value.length > 0){
+            trashIcon.style.right = '10px';
+            trashIcon.style.left = 'unset';
+        }else{
+            trashIcon.style.right = 'unset';
+            trashIcon.style.left = '160px';
+        }
+    })
+
+    trashIcon.addEventListener('click',()=>{
+        grafittiRemovalAddressInput.value = '';
+    })
         
 
 
