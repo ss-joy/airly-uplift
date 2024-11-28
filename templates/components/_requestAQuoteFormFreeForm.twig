@@ -235,16 +235,16 @@
     
     grafittiRemovalAddressInput.addEventListener('input',(e)=>{
         if(e.target.value.length > 0){
+            console.log('if executed')
             trashIcon.style.right = '10px';
             trashIcon.style.left = 'unset';
-        }else{
-            trashIcon.style.right = 'unset';
-            trashIcon.style.left = '160px';
         }
     })
 
     trashIcon.addEventListener('click',()=>{
         grafittiRemovalAddressInput.value = '';
+        trashIcon.style.right = 'unset';
+        trashIcon.style.left = '160px';
     })
         
 

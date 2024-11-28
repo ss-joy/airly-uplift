@@ -457,9 +457,15 @@ handle form styles
   position: absolute;
   width: 16px;
   height: 18px;
-  top: 50%;
+  top: 60%;
   left: 160px;
   transform: translateY(50%);
+}
+
+@media screen and (min-width: 417px) {
+  .hasTrashIcon .trashIcon {
+    top: 50%;
+  }
 }
 
 /* file upload  */
