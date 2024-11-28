@@ -24,7 +24,11 @@
 								
                                 {# free form plugin renders the form here  #}
 
-                                {% set form = freeform.form("requestAQuote") %}
+                                {% set form = freeform.form("requestAQuote",{
+                                    attributes:{
+                                        "data-skip-html-reload": true
+                                    }
+                                }) %}
 
                                 {{ form.renderTag({
                                     returnUrl: "contact/success",
@@ -197,6 +201,18 @@
     });
 
     
+
+    {# clearing out the image previews after form submission #}
+    form.addEventListener('freeform-ajax-success', function (event) {
+        filePickerIcon.style.display = 'block';
+        filePickerInput.style.display = 'block';
+        filePickerText.style.display = 'block';
+        filePreviewContainer.style.flexDirection = 'column';
+        
+        const existingPreviewImages = document.querySelectorAll(".filePreviewImageContainer");
+        existingPreviewImages.forEach(image => image.remove());
+    })
+
 
 
     {# override default button styles  #}
