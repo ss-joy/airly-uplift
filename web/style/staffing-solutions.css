@@ -418,11 +418,10 @@ Grid
   width: 20px;
   height: 20px;
   position: absolute;
-  top: 50%;
+  top: calc(50% - 3px);
   transform: translateY(50%);
   left: 104px;
   background-color: white;
-  border: 3px solid red;
 }
 
 /* custom time picker icon */
@@ -432,11 +431,10 @@ Grid
   width: 20px;
   height: 20px;
   position: absolute;
-  top: 50%;
+  top: calc(50% - 3px);
   transform: translateY(50%);
   left: 64px;
   background-color: white;
-  border: 3px solid red;
 }
 
 /* hides the default clock icon  */
@@ -461,6 +459,11 @@ Grid
 
 .tempAndEventsFormTopContainer input[type="time"] {
   color: rgba(0, 0, 0, 0.4);
+}
+
+/* adjust custom date and time picker font family */
+.flatpickr-calendar {
+  font-family: var(--font-family-roboto);
 }
 
 .homeSLiderContainer-contact.tempAndEventsFormStyleOverride
