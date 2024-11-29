@@ -619,6 +619,8 @@ Grid
   font-weight: 400;
   line-height: normal;
   border: 0;
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .tempAndEventsFieldContainer input::placeholder,
