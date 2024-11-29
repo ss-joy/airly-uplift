@@ -94,7 +94,7 @@
 												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
 												<input 
 													class="form-control tempAndEventsFormInputs staffingSolutionsDatePicker" 
-													type="date" 
+													type="text" 
 													name="{{ field.name }}" 
 													id="{{ field.name }}" 
 													min="{{ "now"|date("Y-m-d") }}"  
@@ -111,7 +111,7 @@
 											<label class="tempAndEventsFormLabels">{{ field.label }}</label>
 											<input 
 												class="form-control tempAndEventsFormInputs staffingSolutionsTimePicker" 
-												type="time" 
+												type="text" 
 												name="{{ field.name }}" 
 												id="{{ field.name }}" 
 												value="{{ values[field.name] ?? '' }}" 
