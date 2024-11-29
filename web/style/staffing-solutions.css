@@ -422,6 +422,7 @@ Grid
   transform: translateY(50%);
   left: 104px;
   background-color: white;
+  border: 3px solid red;
 }
 
 /* custom time picker icon */
@@ -435,6 +436,7 @@ Grid
   transform: translateY(50%);
   left: 64px;
   background-color: white;
+  border: 3px solid red;
 }
 
 /* hides the default clock icon  */
