@@ -1,0 +1,14 @@
+columnSuffix: osqrjdcd
+contentColumnType: boolean
+fieldGroup: 2f825bac-85fa-47f3-9b38-03e64e2a9599 # Rise
+handle: riseApplicationStatus
+instructions: 'Enable or Disable Rise Page Apply Button'
+name: 'Rise Application Status'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

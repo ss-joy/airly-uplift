@@ -1,0 +1,27 @@
+columnSuffix: rfvrvbgy
+contentColumnType: text
+fieldGroup: 8f21752b-5607-42a0-a9df-eaaf0c1727df # Grafitti Removal Service
+handle: grafittiRemovalLastSection
+instructions: 'Grafitti Removal Last Section'
+name: 'Grafitti Removal Last Section'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: '*'
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

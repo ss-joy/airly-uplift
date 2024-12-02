@@ -1,0 +1,27 @@
+columnSuffix: mjnjngaz
+contentColumnType: text
+fieldGroup: 2941f452-1fb1-4f23-a59a-8a8392a1d8da # Public Works
+handle: publicWorksServiceThreeDescription
+instructions: 'Add Public Works Service Three Description'
+name: 'Public Works Service Three Description'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: '*'
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

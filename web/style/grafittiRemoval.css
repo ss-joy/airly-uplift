@@ -1,0 +1,600 @@
+.grafittiContent {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media screen and (min-width: 550px) {
+  .grafittiContent {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+}
+
+/*
+
+hero section
+
+*/
+
+/* hero for screen 1440px  */
+.grafittiHero {
+  display: none;
+}
+
+.grafittiHero {
+  box-sizing: border-box;
+  height: 677px;
+}
+
+.grafittiHero .homeSLider-events {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.grafittiHero .leftContainer-events,
+.grafittiHero .rightContainer-events {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 1440px) {
+  .grafittiHero {
+    display: block;
+  }
+}
+
+/* hero for mobile and tab  */
+.grafittiHeroForMobile {
+  box-sizing: border-box;
+  height: 1308px;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow: hidden;
+}
+
+.grafittiHeroForMobile > * {
+  box-sizing: border-box;
+}
+
+.grafittiHeroForMobile div {
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  height: 768px;
+}
+
+.grafittiHeroForMobile img {
+  object-fit: cover;
+  object-position: top;
+  height: 540px;
+}
+
+.grafittiHero .tempAndEventsTopContainerUpper-seeker {
+  top: 5.69%;
+}
+
+.grafittiHero .tempAndEventstopContainer-seeker {
+  top: -1%;
+}
+
+.grafittiHeroForMobile p:nth-of-type(1) {
+  box-sizing: border-box;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  position: absolute;
+  top: 3px;
+  left: 16px;
+}
+
+.grafittiHeroForMobile p:nth-of-type(2) {
+  box-sizing: border-box;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  background-color: #22ae49;
+
+  position: absolute;
+  top: 106px;
+  padding: 20px;
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.grafittiHeroForMobile img {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .grafittiHeroForMobile > * {
+    box-sizing: border-box;
+    height: 100%;
+    flex: 1;
+    min-width: 50%;
+  }
+  .grafittiHeroForMobile > * {
+    height: 677px;
+  }
+
+  .grafittiHeroForMobile {
+    flex-direction: row;
+    height: 677px;
+  }
+
+  .grafittiHeroForMobile img {
+    object-fit: cover;
+    height: 100%;
+    margin-left: 0px;
+  }
+  .grafittiHeroForMobile div {
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 677px;
+  }
+  .grafittiHeroForMobile p:nth-of-type(1) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: absolute;
+    top: 144px;
+    left: 30px;
+    width: 353px;
+  }
+
+  .grafittiHeroForMobile p:nth-of-type(2) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    background-color: #22ae49;
+    position: absolute;
+    top: 264px;
+    left: 30px;
+    padding: 29px 23px;
+    min-width: 600px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .grafittiHeroForMobile {
+    display: none;
+  }
+}
+
+/*
+
+eco friendly soln
+
+
+*/
+
+.boxLayout.ecoFriendlygrafittiRemoval {
+  height: 1240px;
+  flex-direction: column;
+}
+
+.boxLayout.ecoFriendlygrafittiRemova {
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 50%;
+}
+
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(1) img {
+  height: 620px;
+  object-fit: cover;
+  object-position: 38%;
+}
+
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) {
+  height: 620px;
+}
+
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+}
+
+.ecoFriendlygrafittiRemoval
+  .boxContainer:nth-of-type(2)
+  .boxPaddingRightWithCenteredText {
+  padding: 0;
+  padding-left: 16px;
+}
+
+@media screen and (min-width: 767px) {
+  .ecoFriendlygrafittiRemoval .boxContainer {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.ecoFriendlygrafittiRemoval > * {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 50%;
+  }
+
+  .boxLayout.ecoFriendlygrafittiRemoval {
+    height: 1240px;
+    flex-direction: row;
+  }
+
+  .ecoFriendlygrafittiRemoval.boxLayout {
+    box-sizing: border-box;
+    height: 620px;
+  }
+  .ecoFriendlygrafittiRemoval.boxLayout > * {
+    height: 100%;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxTitle {
+    width: 582px;
+  }
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 117.647% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 342px;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .ecoFriendlygrafittiRemoval
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    padding: 0;
+    padding-left: 26px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .ecoFriendlygrafittiRemoval.boxLayout {
+    box-sizing: border-box;
+    height: 620px;
+  }
+  .ecoFriendlygrafittiRemoval.boxLayout > * {
+    height: 100%;
+  }
+  .ecoFriendlygrafittiRemoval
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    padding: 0;
+    padding-left: 45px;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxTitle {
+    color: #114f29;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 618px;
+  }
+  .ecoFriendlygrafittiRemoval .boxContainer:nth-of-type(2) .boxInfo {
+    color: #000;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 144.444% */
+    width: 494px;
+  }
+
+  .ecoFriendlygrafittiRemoval .boxTitle {
+    width: 582px;
+  }
+}
+
+/*
+partner part
+
+*/
+.grafittiRemovalPartnerContainer img {
+  width: 204px;
+  height: 170px;
+  margin-bottom: 36px;
+}
+.grafittiRemovalPartnerContainer {
+  background-color: #124f29;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grafittiRemovalPartnerContainer p {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 78px;
+  margin-bottom: 77px;
+}
+@media screen and (min-width: 768px) {
+  .grafittiRemovalPartnerContainer p {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+    margin-top: 73px;
+    margin-bottom: 16px;
+    max-width: 602px;
+  }
+
+  .grafittiRemovalPartnerContainer img {
+    width: 282px;
+    height: 235px;
+    margin-bottom: 73px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .grafittiRemovalPartnerContainer p {
+    max-width: 903px;
+    margin-top: 50px;
+  }
+  .grafittiRemovalPartnerContainer img {
+    margin-bottom: 20px;
+  }
+}
+
+/* end of partner */
+
+.grafittiRemovalTopContainerUpperTitle-events {
+  margin-top: 33px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.grafittiRemovalTopContainer-seeker {
+  width: 680px;
+  height: auto;
+  background: #22ae49;
+  position: relative;
+  top: 3%;
+  left: 8%;
+  padding: 46px 27px;
+  padding-bottom: 72px !important;
+  overflow: hidden;
+}
+
+.grafittiRemovalTopContainerEventsMobile {
+  padding: 46px 27px;
+  padding-bottom: 72px;
+
+  margin-bottom: 30px;
+
+  font-family: var(--font-family-roboto);
+
+  width: 80%;
+  height: auto;
+  background: #22ae49;
+}
+
+.grafittiRemovalTopContainerUpperEventsMobile {
+  width: 80%;
+  height: auto;
+  padding-right: 54px;
+}
+
+/* 
+
+handle form styles  
+
+*/
+
+/* handle trash icon  */
+.hasTrashIcon {
+  position: relative;
+}
+.hasTrashIcon .trashIcon {
+  position: absolute;
+  width: 16px;
+  height: 18px;
+  top: 60%;
+  left: 160px;
+  transform: translateY(50%);
+}
+
+@media screen and (min-width: 417px) {
+  .hasTrashIcon .trashIcon {
+    top: 50%;
+  }
+}
+
+/* file upload  */
+.grafittiRemovalFormInputs {
+  display: flex;
+  padding: 12px 15px;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+  color: #111;
+  font-family: var(--font-family-roboto);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  border: 0;
+}
+
+.grafittiRemovalFileUploadContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  padding: 12px 15px;
+}
+
+.grafittiRemovalFileUploadContainer .filePreviewsContainer {
+  display: flex;
+  gap: 4px;
+}
+
+.filePreviewImageContainer {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.grafittiRemovalFileUploadContainer img {
+  width: 48px;
+  height: 48px;
+}
+
+.grafittiRemovalFileUploadContainer .remove-image-icon {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  z-index: 3;
+  display: none;
+}
+
+.grafittiRemovalFileUploadContainer .remove-image-icon:hover {
+  cursor: pointer;
+}
+
+.grafittiRemovalFileUploadContainer p {
+  margin: 0;
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  opacity: 0.4;
+}
+
+.grafittiRemovalFileUploadContainer input {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0 !important;
+}
+
+@media screen and (min-width: 1440px) {
+  .container-WordOrder.grafittiRemovalForm {
+    height: 1180px;
+  }
+}
+
+/* custom radio button  */
+.grafittiRemovalForm input[type="radio"] {
+  opacity: 0;
+}
+.grafittiRemovalForm input[type="radio"] + label {
+  position: relative;
+}
+.grafittiRemovalForm input[type="radio"] + label::before {
+  content: "";
+  height: 23px;
+  width: 23px;
+  border: 3px solid rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -34px;
+  border-radius: 50%;
+}
+
+.grafittiRemovalForm input[type="radio"]:checked + label::after {
+  content: "";
+  height: 20px;
+  width: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -30px;
+  border-radius: 50%;
+}
+
+.grafittiRemovalForm .filePreviewer {
+  display: none;
+}
+
+/* form error style  */
+.grafittiRemovalForm ul li {
+  color: rgb(255, 130, 1);
+}
+
+.grafittiRemovalForm ul {
+  margin-bottom: 0;
+}
+
+.grafittiRemovalForm .grafittiRemovalFileUploadContainer ul {
+  padding-left: 0;
+  list-style: none;
+}

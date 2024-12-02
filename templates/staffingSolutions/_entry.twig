@@ -1,0 +1,236 @@
+{% extends "index.twig" %}
+
+{% set heroImage = entry.temporaryAndEventStaffingHeroImage.one() %}
+{% set lastBoxImage = entry.temporaryAndEventStaffingLastBoxImage.one() %}
+
+
+
+
+
+
+{% block content %}
+<div id="content" class="tempAndEventContent">
+       
+
+ <div class="homeSLiderContainer-events tempAndEventsHero">
+            <div class="homeSLider-events">
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    "
+                >
+                    <div class="tempAndEventsTopContainerUpper-seeker">
+                        <p class="tempAndEventsTopContainerUpperTitle-events" style="color: #fff;">
+                            
+                            {{entry.title}}
+                        </p>
+                    </div>
+                    <div class="tempAndEventstopContainer-seeker">
+                        <div class="topContainerTitle-seeker" style="color: #fff;">
+                            {{entry.temporaryAndEventStaffingDescription}}
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="rightContainer-events">
+                    <img src="{{heroImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+       
+
+
+      
+
+
+         {# for mobile and tablet screen  #}
+        <section class="tempAndEventHeroForMobile">
+            <div class="tempAndEventsHeroMobileInfoContainer" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                <p class="tempAndEventsHeroMobileTitle">
+                    {{entry.title}}
+                </p>
+                    {{entry.temporaryAndEventStaffingDescription}}
+            </div>
+                 <img class="tempAndEventsForMobileHeroImage" src="{{heroImage.url}}" alt="Impact" >
+
+        </section>
+
+
+
+        {# grid part #}
+        <div>
+            {# row 1 #}
+            <div class="tempAndEventSingleRow">
+                <div class="tempAndEventSingleBox">
+                    <div class="tempAndEventLogoContainer">
+                        <img src="{{ siteUrl }}assets/logo/calendar-circle-user.png" alt="Impact" class="tempAndEventLogo">
+                    </div>
+                    
+                    <p class="tempAndEventSingleBoxTitle">
+                        {{entry.temporaryAndEventStaffingGrid1Title}}
+                    </p>
+                    <p class="tempAndEventSingleBoxDesc">
+                        {{entry.temporaryAndEventStaffingGrid1Description}}
+                    </p>
+                </div>  
+
+                <div class="tempAndEventSingleBox">
+                    <div class="tempAndEventLogoContainer">
+                        <img src="{{ siteUrl }}assets/logo/comments-question.png" alt="Impact" class="tempAndEventLogo">
+                    </div>
+                    
+                    <p class="tempAndEventSingleBoxTitle">
+                        {{entry.temporaryAndEventStaffingGrid2Title}}
+                    </p>
+                    <p class="tempAndEventSingleBoxDesc">
+                        {{entry.temporaryAndEventStaffingGrid2Description}}
+                    </p>
+                </div> 
+            </div>
+
+            {# row 2 #}
+            <div class="tempAndEventSingleRow">
+                <div class="tempAndEventSingleBox">
+                    <div class="tempAndEventLogoContainer">
+                        <img src="{{ siteUrl }}assets/logo/screwdriver-wrench.png" alt="Impact" class="tempAndEventLogo">
+                    </div>
+                    
+                    <p class="tempAndEventSingleBoxTitle">
+                         {{entry.temporaryAndEventStaffingGrid3Title}}
+                    </p>
+                    <p class="tempAndEventSingleBoxDesc">
+                        {{entry.temporaryAndEventStaffingGrid3Description}}
+                    </p>
+                </div>  
+
+                <div class="tempAndEventSingleBox">
+                    <div class="tempAndEventLogoContainer">
+                        <img src="{{ siteUrl }}assets/logo/warehouse.png" alt="Impact" class="tempAndEventLogo">
+                    </div>
+                    
+                    <p class="tempAndEventSingleBoxTitle">
+                        {{entry.temporaryAndEventStaffingGrid4Title}}
+                    </p>
+                    <p class="tempAndEventSingleBoxDesc">
+                       {{entry.temporaryAndEventStaffingGrid4Description}}
+                    </p>
+                </div> 
+            </div>
+
+            {# row 3 #}
+            <div class="tempAndEventSingleRow">
+                <div class="tempAndEventSingleBox">
+                    <div class="tempAndEventLogoContainer">
+                        <img src="{{ siteUrl }}assets/logo/gears.png" alt="Impact" class="tempAndEventLogo">
+                    </div>
+                    
+                    <p class="tempAndEventSingleBoxTitle">
+                        {{entry.temporaryAndEventStaffingGrid5Title}}
+                    </p>
+                    <p class="tempAndEventSingleBoxDesc">
+                        {{entry.temporaryAndEventStaffingGrid5Description}}
+                    </p>
+                </div>  
+
+                <div class="tempAndEventSingleBox">
+                    <div class="tempAndEventLogoContainer">
+                        <img src="{{ siteUrl }}assets/logo/building-user.png" alt="Impact" class="tempAndEventLogo">
+                    </div>
+                    
+                    <p class="tempAndEventSingleBoxTitle">
+                        {{entry.temporaryAndEventStaffingGrid6Title}}
+                    </p>
+                    <p class="tempAndEventSingleBoxDesc">
+                        {{entry.temporaryAndEventStaffingGrid6Description}}
+                    </p>
+                </div> 
+            </div>
+        </div>
+
+
+        <div class="tempAndEventsSliderContainer">
+            {%
+                include "components/_temporaryAndEventStaffingSlider.twig"
+            %}
+        </div>
+
+        {# form here  #}
+      
+
+        <div>
+            {%
+                include "components/_workOrderRequest.twig"
+            %}
+        </div>
+
+   
+        {# parment job part #}
+        <div class="boxLayout tempAndEventsParmenentJobs">
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#114F29",
+                    infoColor: "#000",
+                    title: entry.temporaryAndEventStaffingLastBoxTitle,
+                    titleSmall: "null",
+                    info: entry.temporaryAndEventStaffingLastBoxDescription,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+             <div class="boxContainer">
+                <img src="{{lastBoxImage.url}}" alt="Impact" class="image">
+            </div>
+          
+        </div>
+
+       
+
+
+
+       
+         {# latest news part #}
+       
+        
+            <div>
+                {%
+                    include "components/_newsRectangleBox.twig" with {
+                        background: "#FF8201",
+                        titleColor: "#FFF",
+                        title: socialBox.socialRectangleBoxTitle,
+                        button1: socialBox.socialRectangleBoxButton01,
+                        button2: socialBox.socialRectangleBoxButton02
+                    }
+                %}
+            </div>
+        {# news slider  #}
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+    </div>
+
+    <script type="module">
+
+        {# page title changing logic  #}
+        const path = window.location.href;
+        console.log(path);
+        if(path.includes('staffing-solutions')){
+            document.title = 'Staffing Solutions';
+        }
+
+    </script>
+{% endblock %}

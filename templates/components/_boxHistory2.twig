@@ -1,0 +1,69 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/boxHistory1.css" type="text/css">
+{% endblock %}
+
+<div class="boxHistory1Container" style="background: {{background}}">
+    {% if position == "right" %}
+        <div class="boxHistory1PaddingRight" data-aos="fade-up" data-aos-duration="2000">
+    {% elseif position == "left" %}
+        <div class="boxHistory1PaddingLeft" data-aos="fade-up" data-aos-duration="2000">
+    {% else %}
+        <div class="boxHistory1Padding" data-aos="fade-up" data-aos-duration="2000">
+    {% endif %}
+        <div>
+            {% if button1 != "" %}
+                <h1 class="boxHistory1Title" style="color: {{titleColor}}">{{title}}</h1>
+            {% else %}
+                <h1 class="boxHistory1Title" style="color: {{titleColor}}; font-size: 34px;">{{title}}</h1>
+            {% endif %}
+            {% if info2 != "" %}
+                <div class="boxHistory1Info" style="color: {{infoColor}}">
+                    {{info2}}
+                </div>
+            {% endif %}
+            {% for checkList in ['sadsad','sadds','sdsd'] %}
+                <div class="boxHistory1List">
+                    {% if button1 != "" %}
+                        {% if type == "donation" %}
+                            <img src="{{siteUrl}}assets/images/heroslider2.jpg" alt="" class="check-circle">
+
+                        {% else %}
+                            <img src="{{siteUrl}}assets/logo/check-circle.svg" alt="" class="check-circle">
+                        {% endif %}
+                    {% else %}
+                        <img src="{{siteUrl}}assets/logo/check-circle-white.svg" alt="" class="check-circle">
+                    {% endif %}
+                    <div class="boxHistory1Info2" style="color: {{infoColor}}">
+                        {# {{checkList.checkitem}} #}
+                        check item
+                    </div>
+                </div>
+            {% endfor %}
+            <div class="boxHistory1Info" style="color: {{infoColor}}">
+                {{info}}
+            </div>
+        </div>
+        {% if button1 != "" %}
+            <div class="boxHistory1Buttons">
+                <a href="{{button1Des}}">
+                    {%
+                        include "components/_primaryButton.twig" with {
+                            name: button1,
+                            buttonWidth: ""
+                        }
+                    %}
+                </a>
+                {% if button2 != "" %}
+                    <a href="{{button2Des}}">
+                        {%
+                            include "components/_primaryButton.twig" with {
+                                name: button2,
+                                buttonWidth: ""
+                            }
+                        %}
+                    </a>
+                {% endif %}
+            </div>
+        {% endif %}
+    </div>
+</div>

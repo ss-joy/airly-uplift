@@ -1,0 +1,938 @@
+* {
+  max-width: 100%;
+}
+
+.tempAndEventContent {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media screen and (min-width: 550px) {
+  .tempAndEventContent,
+  .tempAndEventsParmenentJobs {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+}
+
+/* 
+
+handle hero section for mobile screen  
+
+*/
+
+.tempAndEventHeroForMobile {
+  height: 900px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow: hidden;
+}
+
+.tempAndEventHeroForMobile > * {
+  box-sizing: border-box;
+}
+
+.tempAndEventHeroForMobile .tempAndEventsHeroMobileInfoContainer {
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  height: 768px;
+  padding: 40px 16px;
+}
+.tempAndEventHeroForMobile .tempAndEventsHeroMobileTitle {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px; /* 142.857% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  width: 288px;
+  margin: 0;
+}
+
+.tempAndEventHeroForMobile p:nth-of-type(2) {
+  box-sizing: border-box;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+  background-color: #22ae49;
+  padding: 20px;
+  width: 100%;
+  margin: 0;
+  margin-top: 16px;
+}
+
+.tempAndEventHeroForMobile .tempAndEventsForMobileHeroImage {
+  display: block;
+  object-fit: cover;
+  height: 540px;
+  flex-shrink: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventHeroForMobile .tempAndEventsHeroMobileInfoContainer {
+    padding: 30px;
+  }
+  .tempAndEventHeroForMobile {
+    flex-direction: row;
+    height: 677px;
+  }
+  .tempAndEventHeroForMobile > * {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 50%;
+  }
+
+  .tempAndEventHeroForMobile .tempAndEventsForMobileHeroImage {
+    height: 100%;
+    object-position: 50% 0%;
+  }
+
+  .tempAndEventHeroForMobile div {
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+  }
+  .tempAndEventHeroForMobile .tempAndEventsHeroMobileTitle {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 220px;
+    width: 353px;
+  }
+
+  .tempAndEventHeroForMobile p:nth-of-type(2) {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    background-color: #22ae49;
+    padding: 29px 23px;
+    width: 580px;
+    margin-top: 20px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .tempAndEventHeroForMobile {
+    display: none;
+  }
+}
+
+.tempAndEventsHero img {
+  object-fit: cover;
+  height: 564px;
+  object-position: top;
+}
+
+.tempAndEventsHero {
+  box-sizing: border-box;
+  height: 564px;
+}
+
+.tempAndEventsHero .homeSLider-events {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.tempAndEventsHero .homeSLider-events > * {
+  height: 100%;
+}
+
+/*
+
+
+Grid 
+
+
+*/
+
+/* handle grid for mobile section */
+.tempAndEventSingleRow {
+  display: flex;
+  flex-direction: column;
+}
+
+.tempAndEventSingleBoxTitle {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventSingleBoxTitle {
+    font-size: 28px;
+  }
+}
+
+.tempAndEventSingleBoxDesc {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.tempAndEventSingleRow:nth-child(1) .tempAndEventSingleBox:nth-child(1) {
+  background-color: #2f7a3e;
+  color: #fff;
+}
+
+.tempAndEventSingleRow:nth-child(1) .tempAndEventSingleBox:nth-child(2) {
+  background-color: #224e2a;
+  color: #fff;
+}
+
+.tempAndEventSingleRow:nth-child(2) .tempAndEventSingleBox:nth-child(1) {
+  background-color: #f2f2f2;
+  color: #2f7a3e !important;
+}
+
+.tempAndEventSingleRow:nth-child(2) .tempAndEventSingleBox:nth-child(2) {
+  background-color: #4caa49;
+  color: #fff;
+}
+
+.tempAndEventSingleRow:nth-child(3) .tempAndEventSingleBox:nth-child(1) {
+  background-color: #215c2c;
+  color: #fff;
+}
+.tempAndEventSingleRow:nth-child(3) .tempAndEventSingleBox:nth-child(2) {
+  background-color: #f2f2f2;
+  color: #2f7a3e;
+}
+
+.tempAndEventSingleRow .tempAndEventSingleBox {
+  flex: 1;
+  height: 335px;
+  box-sizing: border-box;
+}
+
+.tempAndEventSingleBox {
+  padding: 44px 16px;
+}
+
+.tempAndEventSingleBox p {
+  margin: 0;
+}
+
+.tempAndEventLogo {
+  height: 36px;
+  margin-bottom: 20px;
+}
+
+/* handle grid for tablet section */
+@media screen and (min-width: 768px) {
+  .tempAndEventSingleRow {
+    display: flex;
+    flex-direction: row;
+  }
+  .tempAndEventSingleBox {
+    padding: 74px 30px;
+  }
+}
+
+.tempAndEventSingleBoxTitle {
+  margin-bottom: 16px !important;
+}
+
+/* handle grid for large section */
+@media screen and (min-width: 1440px) {
+  .tempAndEventSingleRow {
+    display: flex;
+  }
+
+  .tempAndEventSingleRow .tempAndEventSingleBox {
+    flex: 1;
+  }
+
+  .tempAndEventSingleBox {
+    padding: 74px 86px;
+  }
+
+  .tempAndEventSingleBox p {
+    margin: 0;
+  }
+  .tempAndEventLogo {
+    height: 50px;
+    margin-bottom: 20px;
+  }
+  .tempAndEventSingleBoxTitle {
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-bottom: 25px !important;
+  }
+
+  .tempAndEventSingleBoxDesc {
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    padding: 0;
+  }
+
+  .tempAndEventSingleRow:nth-child(1) .tempAndEventSingleBox:nth-child(1) {
+    background-color: #2f7a3e;
+    color: #fff;
+  }
+
+  .tempAndEventSingleRow:nth-child(1) .tempAndEventSingleBox:nth-child(2) {
+    background-color: #224e2a;
+    color: #fff;
+  }
+
+  .tempAndEventSingleRow:nth-child(2) .tempAndEventSingleBox:nth-child(1) {
+    background-color: #f2f2f2;
+    color: #2f7a3e;
+  }
+
+  .tempAndEventSingleRow:nth-child(2) .tempAndEventSingleBox:nth-child(2) {
+    background-color: #4caa49;
+    color: #fff;
+  }
+
+  .tempAndEventSingleRow:nth-child(3) .tempAndEventSingleBox:nth-child(1) {
+    background-color: #215c2c;
+    color: #fff;
+  }
+  .tempAndEventSingleRow:nth-child(3) .tempAndEventSingleBox:nth-child(2) {
+    background-color: #f2f2f2;
+    color: #2f7a3e;
+  }
+}
+
+/* adjust widths of the desc texts  */
+.tempAndEventSingleRow:nth-child(1)
+  .tempAndEventSingleBox:nth-child(2)
+  .tempAndEventSingleBoxDesc {
+  max-width: 342px;
+  margin: 0 auto;
+}
+
+.tempAndEventSingleRow:nth-child(2)
+  .tempAndEventSingleBox:nth-child(1)
+  .tempAndEventSingleBoxDesc {
+  max-width: 364px;
+  margin: 0 auto;
+}
+
+.tempAndEventSingleRow:nth-child(2)
+  .tempAndEventSingleBox:nth-child(2)
+  .tempAndEventSingleBoxDesc {
+  max-width: 492px;
+  margin: 0 auto;
+}
+
+.tempAndEventSingleRow:nth-child(3)
+  .tempAndEventSingleBox:nth-child(2)
+  .tempAndEventSingleBoxDesc {
+  margin: 0 auto;
+  max-width: 492px;
+}
+
+.tempAndEventLogoContainer {
+  text-align: center;
+}
+
+.tempAndEventsTopContainerUpper-seeker {
+  max-width: 681px;
+  height: auto;
+  position: relative;
+  top: 7%;
+  left: 8%;
+  padding-left: 10px;
+  margin-top: 150px;
+}
+
+.tempAndEventsTopContainerUpperTitle-events {
+  margin-top: -30px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  margin-bottom: 65px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.tempAndEventstopContainer-seeker {
+  width: 680px;
+  height: auto;
+  background: #22ae49;
+  position: relative;
+  top: 3%;
+  left: 10%;
+  padding: 39px 27px;
+  overflow: hidden;
+}
+
+.tempAndEventstopContainer-seeker p {
+  margin: 0;
+}
+
+.tempAndEventsTopContainerUpperEventsMobile {
+  padding-left: 0px;
+  padding-right: 54px;
+  padding-bottom: 20px;
+  width: 80%;
+  height: auto;
+}
+
+/* 
+
+
+ form 
+
+
+*/
+.form-group.tempAndEventsFieldContainer {
+  position: relative;
+}
+
+/* custom date picker icon  */
+.form-group.tempAndEventsFieldContainer .datePickerIcon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: calc(50% - 3px);
+  transform: translateY(50%);
+  left: 104px;
+  background-color: white;
+}
+
+/* custom time picker icon */
+
+.form-group.tempAndEventsFieldContainer .timePickerIcon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: calc(50% - 3px);
+  transform: translateY(50%);
+  left: 64px;
+  background-color: white;
+}
+
+/* hides the default clock icon  */
+
+.tempAndEventTopContainerUpperTitleContact {
+  margin-top: -100px;
+  padding: 0px 20px;
+  font-family: var(--font-family-roboto);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+
+  line-height: 56px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.tempAndEventsFormTopContainer input[type="date"] {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.tempAndEventsFormTopContainer input[type="time"] {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+/* adjust custom date and time picker font family */
+.flatpickr-calendar {
+  font-family: var(--font-family-roboto);
+}
+
+.homeSLiderContainer-contact.tempAndEventsFormStyleOverride
+  .container-WordOrder {
+  padding-bottom: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .tempAndEventTopContainerUpperTitleContact {
+    margin-top: 0;
+  }
+}
+
+.tempAndEventsFormTitle {
+  width: calc(80% + 32px);
+  margin: 0 auto;
+  margin-top: 50px;
+  padding: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsFormTitle {
+    position: relative;
+    left: -12px;
+  }
+}
+
+.tempAndEventsFormTitle p {
+  margin: 0;
+  width: 100%;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsFormTitle p {
+    font-size: 34px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .tempAndEventsFormTitle {
+    margin-top: 90px;
+  }
+  .tempAndEventsFormTitle p {
+    color: #fff;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .tempAndEventsFormTitle p {
+    text-align: center;
+  }
+}
+
+.tempAndEventsFormTopContainer {
+  width: 80%;
+  height: auto;
+  background: #22ae49;
+
+  position: relative;
+  top: 20px;
+  padding: 25px 16px;
+  margin-left: auto;
+  margin-right: auto;
+
+  margin-bottom: 70px;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsFormTopContainer {
+    width: 80%;
+    height: auto;
+    background: #22ae49;
+
+    position: relative;
+    top: 10px;
+    padding: 30px;
+
+    margin-bottom: 72px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .tempAndEventsFormTopContainer {
+    width: 80%;
+    height: auto;
+    background: #22ae49;
+    position: relative;
+    top: 26px;
+    padding: 27px 27px;
+    margin-bottom: 208px;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .tempAndEventsFormTopContainer {
+    max-width: 1126px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .tempAndEventsFormStyleOverride .container-WordOrder {
+    max-height: 1721px;
+  }
+}
+
+.tempAndEventsFieldContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  margin-bottom: 24px;
+}
+
+.tempAndEventsFormLabels {
+  color: #fff;
+  font-family: var(--font-family-roboto);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px;
+  margin-bottom: 12px;
+}
+@media screen and (min-width: 768px) {
+  .tempAndEventsFormLabels {
+    font-size: 22px;
+  }
+}
+
+.tempAndEventsFormInputs {
+  display: flex;
+  padding: 12px 15px;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+
+  color: #111;
+  font-family: var(--font-family-roboto);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  border: 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.tempAndEventsFieldContainer input::placeholder,
+.tempAndEventsFieldContainer textarea::placeholder {
+  opacity: 0.4;
+  color: #000;
+}
+
+.tempAndEventsFieldContainer input[type="radio"] + label {
+  color: #000;
+  font-family: var(--font-family-roboto);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.temp-and-events-override-default-btn {
+  display: block;
+  margin: 0;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .temp-and-events-override-default-btn {
+    display: block;
+    margin: 0;
+    width: 335px;
+  }
+}
+
+/* custom radio button  */
+.tempAndEventsForm input[type="radio"] {
+  opacity: 0;
+}
+.tempAndEventsForm input[type="radio"] + label {
+  position: relative;
+}
+.tempAndEventsForm input[type="radio"] + label::before {
+  content: "";
+  height: 23px;
+  width: 23px;
+  border: 3px solid rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -34px;
+  border-radius: 50%;
+}
+
+.tempAndEventsForm input[type="radio"]:checked + label::after {
+  content: "";
+  height: 20px;
+  width: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -30px;
+  border-radius: 50%;
+}
+
+.tempAndEventsForm .filePreviewer {
+  display: none;
+}
+
+/* hidden in mobile screen  */
+.tempAndEventsHero {
+  height: 564px;
+  display: none;
+}
+
+@media screen and (min-width: 1440px) {
+  .tempAndEventsHero {
+    display: block;
+  }
+
+  .tempAndEventsFormLabels {
+    color: #fff;
+    font-family: var(--font-family-roboto);
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26px;
+    margin-bottom: 12px;
+  }
+
+  .tempAndEventTopContainerUpperTitleContact {
+    font-family: var(--font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+
+    line-height: 56px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  .tempAndEventsFormStyleOverride {
+    height: auto;
+  }
+}
+
+/* 
+
+
+permanent job part  
+
+
+*/
+
+/* handle responsiveness */
+
+.boxLayout.tempAndEventsParmenentJobs {
+  height: 1240px;
+  flex-direction: column;
+}
+
+.boxLayout.tempAndEventsParmenentJobs > * {
+  box-sizing: border-box;
+}
+
+.boxLayout.tempAndEventsParmenentJobs .boxContainer {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .boxLayout.tempAndEventsParmenentJobs {
+    height: 677px;
+  }
+}
+
+.tempAndEventsParmenentJobs > * {
+  flex: 1;
+  min-width: 50%;
+}
+
+.tempAndEventsParmenentJobs
+  .boxContainer:nth-of-type(1)
+  .boxPaddingRightWithCenteredText {
+  padding-top: 160px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 152px;
+}
+
+.tempAndEventsParmenentJobs .boxContainer:nth-of-type(2) img {
+  height: 620px;
+  object-fit: cover;
+}
+
+.tempAndEventsParmenentJobs .boxContainer .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsParmenentJobs
+    .boxContainer:nth-of-type(1)
+    .boxPaddingRightWithCenteredText {
+    padding-top: 160px;
+    padding-left: 30px;
+    padding-right: 22px;
+    padding-bottom: 152px;
+  }
+
+  .boxLayout.tempAndEventsParmenentJobs {
+    flex-direction: row;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsParmenentJobs .boxContainer:nth-of-type(2) img {
+    height: 100%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsParmenentJobs .boxContainer .boxTitle {
+    font-size: 34px;
+  }
+}
+
+.tempAndEventsParmenentJobs .boxContainer .boxInfo {
+  color: #000;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsParmenentJobs .boxContainer .boxInfo {
+    font-size: 17px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .boxLayout.tempAndEventsParmenentJobs {
+    height: 620px;
+  }
+  .tempAndEventsParmenentJobs
+    .boxContainer:nth-of-type(1)
+    .boxPaddingRightWithCenteredText
+    div {
+    padding-right: 29px;
+  }
+  .tempAndEventsParmenentJobs .boxContainer .boxTitle {
+    font-size: 48px;
+    line-height: 56px;
+  }
+  .tempAndEventsParmenentJobs .boxContainer .boxInfo {
+    font-size: 18px;
+  }
+}
+
+/* for large screen  */
+@media screen and (min-width: 1920px) {
+  .tempAndEventsHero .homeSLider-events .rightContainer-events {
+    width: 63%;
+  }
+
+  .tempAndEventsHero .homeSLider-events .leftContainer-events {
+    width: 37%;
+  }
+  .tempAndEventsParmenentJobs .boxContainer .boxTitle {
+    max-width: 507px;
+  }
+  .tempAndEventsParmenentJobs .boxContainer .boxInfo {
+    max-width: 524px;
+  }
+}
+
+/*
+
+image slider
+
+*/
+
+.tempAndEventsSliderContainer .hireSliderBox {
+  display: none;
+  bottom: 0;
+  left: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .tempAndEventsSliderContainer .hireSliderBox {
+    display: flex;
+  }
+}
+
+.hireSliderContainer.tempAndEventsSliderContainer {
+  height: 189.6px;
+  width: 100vw;
+  position: relative;
+  left: -20px;
+}
+
+.hireSliderContainer.tempAndEventsSliderContainer img {
+  margin-bottom: 0px;
+  max-width: 200px;
+  max-height: 100px;
+}
+
+.hireSliderContainer.tempAndEventsSliderContainer .wrapper {
+  height: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .hireSliderContainer.tempAndEventsSliderContainer {
+    height: 334.6px;
+  }
+  .hireSliderContainer.tempAndEventsSliderContainer img {
+    margin-bottom: 40px;
+    padding-top: 100px;
+    padding-bottom: 85px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .hireSliderContainer.tempAndEventsSliderContainer {
+    height: 414.6px;
+    left: -60px;
+  }
+
+  .hireSliderContainer.tempAndEventsSliderContainer img {
+    height: auto;
+    width: auto;
+    max-width: 200px;
+    max-height: 180px;
+    padding-left: 57.5px;
+    padding-right: 57.5px;
+  }
+  .tempAndEventsSliderContainer .hireSliderBox {
+    left: 60px;
+  }
+}

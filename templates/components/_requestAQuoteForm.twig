@@ -1,0 +1,214 @@
+{% macro errorList(errors) %}
+	{% if errors %}
+		<ul class="errors">
+			{% for error in errors %}
+				<li>{{ error }}</li>
+			{% endfor %}
+		</ul>
+	{% endif %}
+{% endmacro %}
+{% from _self import errorList %}
+
+{% set form = wheelform.form({
+    id: 8,
+    redirect: '',
+}) %}
+
+{% block content %}
+	<div id="content">
+		<div class="homeSLiderContainer-contact tempAndEventsFormStyleOverride">
+			<div class="homeSLider-contact">
+				<div class="container-WordOrder grafittiRemovalForm" 
+                        style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                        "
+					>
+
+						<div class="tempAndEventsFormTitle">
+							<p class="tempAndEventTopContainerUpperTitleContact" style="color: #fff;">
+								{{entry.grafittiRemovalFormTitle}}
+							</p>
+						</div>
+					    <div class="tempAndEventsFormTopContainer">
+							<div class="topContainerTitle-events" style="color: #fff;">
+								{{ form.open() }}
+								{{ wheelformErrors['form'] is defined ? errorList(wheelformErrors['form']) }}
+								{{ wheelformErrors['recaptcha'] is defined ? errorList(wheelformErrors['recaptcha']) }}
+								{{ wheelformErrors['honeypot'] is defined ? errorList(wheelformErrors['honeypot']) }}
+
+								{% for field in form.fields %}
+									{% switch field.type %}
+										{% case "checkbox" %}
+											<div class="form-checkbox tempAndEventsFieldContainer">
+												{% for item in field.items %}
+													<div class="checkboxContainer">
+														<input class="checkbox" type="checkbox" value="{{ item }}" {{values[field.name] is defined and item in values[field.name] ? ' checked="checked"' : '' }} name="{{field.name}}[]" id=""/>
+														<label class="fieldLabel-checkbox">
+															{{item}}
+														</label>
+													</div>
+												{% endfor %}
+											</div>
+										{% case "textarea" %}
+											<div class="form-group tempAndEventsFieldContainer">
+												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+												<textarea class="form-control tempAndEventsFormInputs fieldInputArea-contact" placeholder="{{ field.placeholder }}" name="{{ field.name }}" id="">{{ values[field.name]|default('') }}</textarea>
+											</div>
+										
+										{% case "select" %}
+											<div class="form-group tempAndEventsFieldContainer">
+												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+												<select class="form-control tempAndEventsFormInputs" name="{{ field.name }}" id="">
+													{% for item in field.items %}
+														<option value="{{ item }}" {{values[field.name] is defined and item == values[field.name] ? 'selected="selected"' : '' }}>{{item}}</option>
+													{% endfor %}
+												</select>
+											</div>
+										
+
+										{% case "radio" %}
+											<div class="form-group tempAndEventsFieldContainer" style="gap:12px">
+												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+
+												{% for item in field.items %}
+													<div class="form-control tempAndEventsFormInputs" style="background-color:#FFF;gap:12px">
+														<input 
+															type="radio" 
+															name="{{ field.name }}" 
+															value="{{ item }}" 
+															id="{{ field.name }}-{{ loop.index }}" 
+															{{ values[field.name] is defined and item == values[field.name] ? 'checked="checked"' : '' }}
+														/>
+														<label class="hasRadioButton" style="opacity:0.4" for="{{ field.name }}-{{ loop.index }}">{{ item }}</label>
+													</div>
+												{% endfor %}
+											</div>
+
+
+										{% case "date" %}
+											<div class="form-group tempAndEventsFieldContainer hasDatePicker">
+												<img src="{{siteUrl}}/assets/logo/calendar-input-cover.svg" alt="" class="coverInput">
+												<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+												<input 
+													class="form-control tempAndEventsFormInputs" 
+													type="date" 
+													name="{{ field.name }}" 
+													id="{{ field.name }}" 
+													min="{{ "now"|date("Y-m-d") }}"  
+													value="{{ values[field.name] ?? '' }}" 
+												/>
+											</div>
+
+										
+									
+										{% case "time" %}
+										<div class="form-group tempAndEventsFieldContainer hasTimePicker">
+											<img src="{{siteUrl}}/assets/logo/clock-input-cover.svg" alt="" class="timeCoverInput">
+											<label class="tempAndEventsFormLabels">{{ field.label }}</label>
+											<input 
+												class="form-control tempAndEventsFormInputs" 
+												type="time" 
+												name="{{ field.name }}" 
+												id="{{ field.name }}" 
+												value="{{ values[field.name] ?? '' }}" 
+											/>
+										</div>
+
+
+										{% case "file" %}
+                                        <div class="form-group tempAndEventsFieldContainer" style="gap:12px">
+                                            <label class="tempAndEventsFormLabels">{{ field.label }}</label>
+                                             <div class="form-control grafittiRemovalFormInputs" style="background-color:#FFF; gap:12px">
+                                                
+                                                 <div class="grafittiRemovalFileUploadContainer">
+                            						<img src="{{siteUrl}}assets\logo\circle-xmark-regular.svg" alt="" class="remove-image-icon">
+                                                    <img src='{{siteUrl}}\assets\logo\file-upload.png' class="customFilePickerIcon"/>
+													<img class="filePreviewer">
+                                                    <p>
+                                                        Upload Picture
+                                                    </p>
+                                                    <input 
+                                                        type="file" 
+                                                        name="{{ field.name }}" 
+                                                        id="{{ field.name }}" 
+                                                        style="opacity: 1; display: inline;" 
+                                                    />
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+
+
+										{% default %}
+											<div class="form-group tempAndEventsFieldContainer">
+												<label class="tempAndEventsFormLabels">{{field.label}}</label>
+												<input class="form-control tempAndEventsFormInputs" placeholder="{{field.label}}" type="{{field.type}}" value="{{ values[field.name] ?? '' }}" name="{{field.name}}" id=""/>
+											</div>
+									{% endswitch %}
+									{{ wheelformErrors[field.name] is defined ? errorList(wheelformErrors[field.name]) }}
+								{% endfor %}
+
+								{% if form.recaptcha %}
+									<div>
+										<script src="https://www.google.com/recaptcha/api.js"></script>
+										<!-- Production captcha -->
+										<div class="g-recaptcha" data-sitekey="{{wheelform.getSettings('recaptcha_public')}}"></div>
+									</div>
+								{% endif %}
+
+								{% if craft.app.session.hasFlash('wheelformSuccess') %}
+									<p class="message success" style="padding-left:30px">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
+								{% endif %}
+
+							<button class="btn btn-success contactFromButton-WorkOrder temp-and-events-override-default-btn" id="submit">Submit</button>
+						</form>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script>
+	
+
+	{# handle image preview #}
+	const filePicker = document.querySelector(".grafittiRemovalForm input[type='file']");
+	const filePreviewer = document.querySelector(".grafittiRemovalForm .filePreviewer");
+    const filePickerIcon = document.querySelector(".grafittiRemovalForm .customFilePickerIcon");
+	const fileDeleteButton = document.querySelector(".grafittiRemovalForm .remove-image-icon")
+
+
+	filePicker.addEventListener('change',(e)=>{
+		let files = filePicker.files;
+		if(!files || files.length!==1){
+			console.log("no file found")
+			return;
+		}
+		const pickedFile = files[0];
+		filePreviewer.src = URL.createObjectURL(pickedFile);
+
+		filePreviewer.style.display = 'block';
+		filePickerIcon.style.display = 'none';
+		fileDeleteButton.style.display = 'block';
+
+	})
+
+	fileDeleteButton.addEventListener('click',()=>{
+		console.log("yo");
+		filePicker.value = '';
+		filePreviewer.style.display = 'none';
+		fileDeleteButton.style.display = 'none';
+		filePickerIcon.style.display = 'block';
+
+
+	})
+
+
+</script>
+{% endblock %}

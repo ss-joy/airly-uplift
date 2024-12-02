@@ -1,0 +1,143 @@
+{% extends "index.twig" %}
+
+{% set heroImage = '../../web/assets/images/riseSlider1.png' %}
+{% set mainImage = entry.grafittiRemovalMainImage.one() %}
+{% set box1Image = entry.grafittiRemovalBox1Image.one() %}
+{% set partnerImage = entry.grafittiRemovalLastSectionImage.one() %}
+
+{% block content %}
+<div id="content" class="grafittiContent">
+<div class="homeSLiderContainer-events grafittiHero">
+            <div class="homeSLider-events">
+                <div class="leftContainer-events"
+                    style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    "
+                >
+                    <div class="tempAndEventsTopContainerUpper-seeker">
+                        <p class="tempAndEventsTopContainerUpperTitle-events" style="color: #fff;">
+                            
+                             {{entry.title}}
+                        </p>
+                    </div>
+                    <div class="tempAndEventstopContainer-seeker">
+                        <div class="topContainerTitle-seeker" style="color: #fff;">
+                             {{entry.grafittiRemovalMainDescription}}
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="rightContainer-events">
+                       <img src="{{mainImage.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+       
+
+        {# for mobile and tablet screen  #}
+        <section class="grafittiHeroForMobile">
+            <div style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');">
+                <p>
+                    {{entry.title}}
+                </p>
+                    {{entry.grafittiRemovalMainDescription}}
+            </div>
+                    <img src="{{mainImage.url}}" alt="Impact" class="image">
+        </section>
+
+
+
+
+   
+        {# eco friendly solutions part #}
+        <div class="boxLayout ecoFriendlygrafittiRemoval">
+            <div class="boxContainer">
+                <img src="{{box1Image.url}}" alt="Impact" class="image">
+            </div>
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#114F29",
+                    infoColor: "#000",
+                    title: entry.grafittiRemovalBox1Title,
+                    titleSmall: "null",
+                    info: entry.grafittiRemovalBox1Description,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+        </div>
+
+
+
+
+        {# partner part  #}
+        <div class="grafittiRemovalPartnerContainer">
+            {{entry.grafittiRemovalLastSection}}
+            <img src="{{ partnerImage.url }}" alt="Impact" class="image">
+        </div>
+ 
+
+         
+        {# wheel form[old]  #}
+
+        {# <div>
+            {%
+                include "components/_requestAQuoteForm.twig"
+            %}
+        </div> #}
+
+
+
+        {# free form[new form that supports multi image upload]  #}
+
+        <div>
+            {%
+                include "components/_requestAQuoteFormFreeForm.twig"
+            %}
+        </div> 
+
+        {# latest news part #}
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+        
+        {# news slider  #}
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+</div>
+
+<script type="module">
+
+    {# page title changing logic  #}
+    const path = window.location.href;
+    if(path.includes('graffiti-removal-services')){
+        document.title = 'Graffiti Removal Services';
+    }
+
+</script>
+{% endblock %}

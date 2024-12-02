@@ -1,0 +1,211 @@
+{% extends "index.twig" %}
+
+{% set heroImage = '../../web/assets/images/riseSlider1.png' %}
+{% set mainImage = entry.publicWordsMainImage.one() %}
+{% set mainDescription = entry.publicWorksMainDescription %}
+
+
+{% set litterServiceImage = entry.publicWorksLitterServiceImage.one() %}
+
+
+
+{% set centerLargeImage = entry.publicWorksCenterLargeImage.one() %}
+
+
+{% set hygieneSectionImage = entry.publicWorksMobileHygieneImage.one() %}
+
+
+
+
+{% block content %}
+<div id="content" class="publicWorksContent">
+       
+
+
+        <div class="publicWorksHero" style="background-image: url('{{siteUrl}}/assets/images/public-works-hero.png');">
+            {{entry.title}}
+        </div>
+
+
+        <div class="boxLayout publicWorksMainSection">
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: '',
+                    titleSmall: "null",
+                    info: entry.publicWorksMainDescription,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+
+             <div class="boxContainer">
+                <img src="{{mainImage.url}}" alt="Impact">
+            </div>
+        </div>
+
+
+        {# litter service part #}
+         <div class="boxLayout publicWorksLitterService">
+            <div class="boxContainer">
+                <img src="{{litterServiceImage.url}}" alt="Impact" class="image">
+            </div>
+
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: entry.publicWorksLitterServiceTitle,
+                    titleSmall: "null",
+                    info: entry.publicWorksLitterServiceDescription,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+           
+          
+        </div>
+
+
+        {# services grid info part  #}
+        <section class="publicWorksGrid">
+            <div >
+                <img src="{{ siteUrl }}assets/logo/road-circle-check.svg" alt="Impact" class="publicWorksServicesGridImage">
+                <p class="pubGrid1p1">{{entry.publicWorksServiceOneTitle}}</p>
+                {{entry.publicWorksServiceOneDescription}}
+            </div>
+            <div >
+                <img src="{{ siteUrl }}assets/logo/seedling.svg" alt="Impact" class="publicWorksServicesGridImage">
+                <p class="pubGrid2p1">{{entry.publicWorksServiceTwoTitle}}</p>
+               {{entry.publicWorksServiceTwoDescription}}
+            </div>
+            <div class="publicWorksJobTraining">
+                <img src="{{ siteUrl }}assets/logo/building-magnifying-glass.svg" alt="Impact" class="publicWorksServicesGridImage">
+                <p class="pubGrid3p1">{{entry.publicWorksServiceThreeTitle}}</p>
+                {{entry.publicWorksServiceThreeDescription}}
+            </div>
+        </section>
+
+
+
+
+
+         <div class="publciWorksSliderContainer">
+            {%
+                include "components/_publicWorksSlider.twig"
+            %}
+        </div>
+
+
+
+        {# center large image part  #}
+        <img class="publicWorksCenterImage" src="{{centerLargeImage.url}}" alt="Impact">
+
+
+
+
+        {# mobile hygiene part #}
+        <div class="boxLayout publicWorksMobileHygiene">
+
+             {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#FFF",
+                    titleColor: "#005E2C",
+                    infoColor: "#000",
+                    title: entry.publicWorksMobileHygieneTitle,
+                    titleSmall: "null",
+                    info: entry.publicWorksMobileHygieneDescription,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+
+             <div class="boxContainer">
+                <img src="{{hygieneSectionImage.url}}" alt="Impact" class="image">
+            </div>
+          
+        </div>
+
+    
+        {# services grid 2 #}
+        <section class="publicWorksGrid2">
+            <div>
+                <img src="{{ siteUrl }}assets/logo/circle-exclamation-check.png" alt="Impact" class="publicWorksServicesGridImage">
+                <p>{{entry.publicWorksSupportOneTitle}}</p>
+                {{entry.publicWorksSupportOneDescription}}
+            </div>
+            <div>
+                <img src="{{ siteUrl }}assets/logo/cloud-check.png" alt="Impact" class="publicWorksServicesGridImage">
+                <p>{{entry.publicWorksSupportTwoTitle}}</p>
+                {{entry.publicWorksSupportTwoDescription}}
+            </div>
+            <div class="publicWorksWorkForceDep">
+                <img src="{{ siteUrl }}assets/logo/screwdriver-wrench-white.png" alt="Impact" class="publicWorksServicesGridImage">
+                <p>{{entry.publicWorksSupportThreeTitle}}</p>
+               {{entry.publicWorksSupportThreeDescription}}
+            </div>
+        </section>
+
+        {# form  #}
+        <div>
+            {%
+                include "components/_inquireMoreInfo.twig"
+            %}
+        </div>
+   
+       
+         {# latest news part #}
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+        
+        {# news slider  #}
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+
+<script type="module">
+
+    {# page title changing logic  #}
+    const path = window.location.href;
+    console.log(path);
+    if(path.includes('public-works')){
+        document.title = 'Public Works';
+    }
+
+</script>
+{% endblock %}

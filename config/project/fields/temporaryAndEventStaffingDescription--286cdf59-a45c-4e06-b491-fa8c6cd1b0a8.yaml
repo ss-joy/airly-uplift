@@ -1,0 +1,27 @@
+columnSuffix: vnpcmoqq
+contentColumnType: text
+fieldGroup: 6dd41d63-913a-4031-93c7-2f02c0c42b74 # Staffing Solutions
+handle: temporaryAndEventStaffingDescription
+instructions: 'Temporary And Event Staffing Description '
+name: 'Temporary And Event Staffing Description'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: '*'
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

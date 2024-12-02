@@ -1,0 +1,233 @@
+fieldLayouts:
+  d1c10668-d016-45fe-8c69-7fe7e707ae9b:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 71897c43-b0a1-4d68-b1b6-149ffd9b3c5f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: be6f7984-fecb-46b8-a8e4-20ddb5f18ee8
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7319c58f-a857-405f-8544-e57cbf87698f # Rise Main description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 55e3bab1-987f-4b22-89fe-c31972516cf2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 86cca15f-ed39-49ff-806e-55adfc100ec0 # Rise Main Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ad599c26-1655-4d0c-90c9-149ebb0d7e8d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2c308388-4b28-44ae-8586-6f5f5e03ff5a # Rise Application Status
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cef3ab0c-0627-40d5-9988-ae733e7a9b75
+            userCondition: null
+            warning: null
+            width: 100
+        name: Hero
+        uid: 89dd16fa-f70f-4e48-bfbc-814fd159bed9
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: eaacfcd2-1505-4147-b2da-f77f695490c1 # Rise Info box1 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a27fdf1b-a05e-4c28-9996-7c5466d486f9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 93be1c52-d567-4412-8ae2-d11855e214c0 # Rise Info box1 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ec14c88-727d-427f-8ce6-aecb44e58ca9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d6c77cf9-c483-48b9-b0af-66ef3dd28074 # Rise Info box1 Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2631f374-6d3a-46bc-80f2-365e1f265d87
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f246c7fa-4b98-49be-8dc0-46d10d6eab65 # Rise Info box2 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ba0a4de5-8923-4b30-8101-4b6c662c26f7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 15673580-6aa9-430e-86fe-9c382df63592 # Rise Info box2 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7a9f2796-bb42-4437-a008-7e7d29fda723
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5a83a74c-aee9-4a5d-8037-8cf77b5d5ddc # Rise Info box2 Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f7470c12-20fb-4a25-acc5-31e71e88570a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4a172b13-ccd6-42f2-a2db-8af48121fddc # Rise Info Box3 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0e4a1691-c807-4f70-a23a-7f7bb1cf6f3e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 528d1584-dfe4-4164-b261-b91019b4d728 # Rise Info Box3 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5f54e819-c066-4873-856d-ff6ee2324d0c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: bdd97ee7-f8c4-43db-828d-ed4f6198342b # Rise Info Box3 Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 05e83c1b-9a7c-4af1-af16-35c13087e5ef
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: baf1be06-2c39-4178-b21f-b465070fa682 # Rise Info Large Centered Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 95051679-b18f-499c-959f-bcf2fc671c8a
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Info Grid'
+        uid: f1e110ce-0045-4f65-a580-8602e81ba472
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 96fbcc05-3c44-4165-aba4-a25b8c82e235 # Rise Last Section
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cd55b16f-b59e-4028-94ec-ff36bba5fc2f
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Last Section'
+        uid: d8e11d6f-dbb6-4464-baaa-f4f9041a9c1b
+        userCondition: null
+handle: rise
+hasTitleField: true
+name: Rise
+section: 77d0cc57-8062-413c-9bb0-bc58bbd8577a # Rise
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -101,14 +101,34 @@
         </nav>
     </div>
     <div class="header-right" data-aos="fade-left" data-aos-once="true">
+         {# this will be hidden on larger screens #}
+        <a class="boxButtonDonate donateModal hideForLargeScreen"
+            style="
+                    padding-top: 10px;
+                    background: #FF8201;
+                    border-radius: 23px;
+                    color: #fff;
+                    cursor: pointer;
+                    text-align: center;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    margin: 5px 12px;
+                    padding: 0px 40px;
+                "
+            >
+            {{header.headerButtons02}}
+        </a>
         <div class="login-signup">
-            <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+            {# removed this according to the new figma design #}
+            {# <a href="{{siteUrl}}about_us/hire" style="background: #fff">
                 {%
                     include "components/_greenButton.twig" with {
                         name: header.headerButton01
                     }
                 %}
-            </a>
+            </a> #}
             <a class="boxButtonDonate donateModal"
                 style="
                         padding-top: 10px;

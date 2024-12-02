@@ -1,0 +1,19 @@
+columnSuffix: dizwpkbf
+contentColumnType: text
+fieldGroup: 6dd41d63-913a-4031-93c7-2f02c0c42b74 # Staffing Solutions
+handle: temporaryAndEventStaffingGrid5Title
+instructions: 'Temporary And Event Staffing Grid5 Title'
+name: 'Temporary And Event Staffing Grid5 Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: 'Grid5 Title'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
