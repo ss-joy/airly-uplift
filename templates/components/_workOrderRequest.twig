@@ -10,7 +10,7 @@
 {% from _self import errorList %}
 
 {% set form = wheelform.form({
-    id: 7,
+    id: 4,
     redirect: '',
 }) %}
 
@@ -99,7 +99,7 @@
 													id="{{ field.name }}" 
 													min="{{ "now"|date("Y-m-d") }}"  
 													value="{{ values[field.name] ?? '' }}" 
-													placeholder="dd-mm-yy"
+													placeholder="mm-dd-yyyy"
 												/>
 											</div>
 
@@ -169,8 +169,8 @@
 
 	const flatpickrDatePicker = flatpickr(".hasDatePicker input", {
 		altInput: true,
-		dateFormat: "Y-m-d H:i",
-		altFormat: "d-m-Y",
+		dateFormat: "m-d-Y H:i",
+		altFormat: "m-d-Y",
 		minDate: "today",
 		disableMobile: "true"
 	});
@@ -192,9 +192,7 @@
 	datePickerIcon.addEventListener('click',()=>{
 		flatpickrDatePicker.open()
 	})
-	datePickerInput.addEventListener('change',()=>{
-		datePickerIcon.style.left = "122px";
-	})
+	
 
 	
 	const timePickerInput = document.querySelector('.staffingSolutionsTimePicker');
