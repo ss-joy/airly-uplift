@@ -465,6 +465,15 @@ Grid
   color: rgba(0, 0, 0, 0.4);
 }
 
+.tempAndEventsFormTopContainer input[type="number"]::-webkit-outer-spin-button,
+.tempAndEventsFormTopContainer input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.tempAndEventsFormTopContainer input[type="number"] {
+  -moz-appearance: textfield;
+}
+
 /* adjust custom date and time picker font family */
 .flatpickr-calendar {
   font-family: var(--font-family-roboto);

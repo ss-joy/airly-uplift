@@ -174,7 +174,6 @@
 		minDate: "today",
 		disableMobile: "true"
 	});
-	console.log(flatpickrDatePicker)
 
 	const flatpickrTimePicker = flatpickr(".hasTimePicker input", {
 		enableTime: true,
@@ -203,6 +202,25 @@
 	timePickerInput.addEventListener('change',()=>{
 		timePickerIcon.style.left = "108px";
 	})
+
+
+
+	{# disbale character inputs and mouse scrolling on number type inputs#}
+	const numberInput = document.querySelector('.tempAndEventsFormTopContainer input[type="number"]');
+
+	numberInput.addEventListener("input", (e) => {
+		numberInput.value = numberInput.value.replace(/^0+/, "").replace(/[^0-9]/g, "");
+	});
+
+	numberInput.addEventListener("keydown", (event) => {
+		if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+			event.preventDefault();
+		}
+	});
+
+	numberInput.addEventListener("wheel", (event) => {
+		event.preventDefault();
+	});
 
 </script>
 
