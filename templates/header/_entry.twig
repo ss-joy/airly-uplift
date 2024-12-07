@@ -55,9 +55,26 @@
                         {% else %}
                             <li>
                                 {% set headerDestination = navlink.headerNavDestination.one() %}
-                                    <a href="{{headerDestination.url}}" class="singleNav">   
-                                        {{navlink.headerNavName}}
-                                    </a>
+                                {% set headerUrlDestination = navlink.headerUrlDestination %}
+                                {% if headerDestination %}
+                                        {% set finalHeaderUrl = headerDestination.url %}
+                                        {% set openInNewTab = false %}
+                                    {% elseif headerUrlDestination %}
+                                        {% set finalHeaderUrl = headerUrlDestination %}
+                                        {% set openInNewTab = true %}
+                                    {% else %}
+                                        {% set finalHeaderUrl = '#' %}
+                                        {% set openInNewTab = false %}
+                                    {% endif %}
+                                <a 
+                                    href="{{ finalHeaderUrl }}" 
+                                    {% if openInNewTab %}target="_blank" rel="noopener noreferrer"{% endif %}
+                                >
+                                    {{navlink.headerNavName}}
+                                </a>
+                                {# <a href="{{headerDestination.url}}" class="singleNav">   
+                                    {{navlink.headerNavName}}
+                                </a> #}
                             </li>
                         {% endif %}    
                     {% endfor %}

@@ -1,6 +1,3 @@
-
-
-
 {% block content %}
 	<div id="content">
 		<div class="homeSLiderContainer-contact tempAndEventsFormStyleOverride">
@@ -87,13 +84,30 @@
                                                 </div>
                          
                                             {% case 'text' %}
-                                                 {% if field.type == 'text' and field.handle == 'addressOfGraffitiToBeRemoved' %}
+                                                {% if field.handle == 'addressOfGraffitiToBeRemoved' %}
                                                     <div class="form-group tempAndEventsFieldContainer hasTrashIcon">
-                                                        <img src="{{siteUrl}}\assets\logo\trash-can.png" class="trashIcon"/>
-                                                        <label class="tempAndEventsFormLabels">{{field.label}}</label>
-                                                        <input class="form-control tempAndEventsFormInputs" placeholder="{{ field.placeholder }}" type="{{ field.type }}" name="{{ field.handle }}" id="{{ field.handle }}" value="{{ field.value }}">
+                                                    <img src="{{siteUrl}}assets/logo/trash-can.png" class="trashIcon" />
+                                                    <label class="tempAndEventsFormLabels">{{ field.label }}</label>
+                                                    <input class="form-control tempAndEventsFormInputs" 
+                                                        placeholder="{{ field.placeholder }}" 
+                                                        type="{{ field.type }}" 
+                                                        name="{{ field.handle }}" 
+                                                        id="{{ field.handle }}" 
+                                                        value="{{ field.value }}">
+                                                    </div>
+                                                {% else %}
+                                                    <div class="form-group tempAndEventsFieldContainer">
+                                                        <label class="tempAndEventsFormLabels">{{ field.label }}</label>
+                                                        <input class="form-control tempAndEventsFormInputs" 
+                                                            placeholder="{{ field.placeholder }}" 
+                                                            type="{{ field.type }}" 
+                                                            name="{{ field.handle }}" 
+                                                            id="{{ field.handle }}" 
+                                                            value="{{ field.value }}">
                                                     </div>
                                                 {% endif %}
+                                                
+
 
 
                                             {% default %}
@@ -130,6 +144,11 @@
     const filePickerIcon = document.querySelector(".grafittiRemovalForm .customFilePickerIcon");
     const filePickerText  =document.querySelector(".grafittiRemovalForm .grafittiRemovalFileUploadContainer p");
     const form  = document.querySelector(".grafittiRemovalForm form");
+
+    form.addEventListener('freeform-ajax-error', function (event) {
+        console.log("An error occurred while submitting the form.");
+        console.log(event)
+    });
    
 
 
@@ -246,7 +265,25 @@
         trashIcon.style.right = 'unset';
         trashIcon.style.left = '160px';
     })
-        
+
+
+
+    {# disbale character inputs and mouse scrolling on number type inputs#}
+	const numberInput = document.querySelector('.grafittiRemovalForm input[type="number"]');
+
+	numberInput.addEventListener("input", (e) => {
+		numberInput.value = numberInput.value.replace(/^0+/, "").replace(/[^0-9]/g, "");
+	});
+
+	numberInput.addEventListener("keydown", (event) => {
+		if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+			event.preventDefault();
+		}
+	});
+
+	numberInput.addEventListener("wheel", (event) => {
+		event.preventDefault();
+	});
 
 
 </script>

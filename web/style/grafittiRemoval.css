@@ -598,3 +598,11 @@ handle form styles
   padding-left: 0;
   list-style: none;
 }
+.tempAndEventsFormTopContainer input[type="number"]::-webkit-outer-spin-button,
+.tempAndEventsFormTopContainer input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.tempAndEventsFormTopContainer input[type="number"] {
+  -moz-appearance: textfield;
+}

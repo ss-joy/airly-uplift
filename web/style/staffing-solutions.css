@@ -424,7 +424,7 @@ Grid
   position: absolute;
   top: calc(50% - 3px);
   transform: translateY(50%);
-  left: 104px;
+  left: 122px;
   background-color: white;
 }
 
@@ -463,6 +463,15 @@ Grid
 
 .tempAndEventsFormTopContainer input[type="time"] {
   color: rgba(0, 0, 0, 0.4);
+}
+
+.tempAndEventsFormTopContainer input[type="number"]::-webkit-outer-spin-button,
+.tempAndEventsFormTopContainer input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.tempAndEventsFormTopContainer input[type="number"] {
+  -moz-appearance: textfield;
 }
 
 /* adjust custom date and time picker font family */

@@ -99,7 +99,7 @@
 													id="{{ field.name }}" 
 													min="{{ "now"|date("Y-m-d") }}"  
 													value="{{ values[field.name] ?? '' }}" 
-													placeholder="dd-mm-yy"
+													placeholder="mm-dd-yyyy"
 												/>
 											</div>
 
@@ -169,12 +169,11 @@
 
 	const flatpickrDatePicker = flatpickr(".hasDatePicker input", {
 		altInput: true,
-		dateFormat: "Y-m-d H:i",
-		altFormat: "d-m-Y",
+		dateFormat: "m-d-Y H:i",
+		altFormat: "m-d-Y",
 		minDate: "today",
 		disableMobile: "true"
 	});
-	console.log(flatpickrDatePicker)
 
 	const flatpickrTimePicker = flatpickr(".hasTimePicker input", {
 		enableTime: true,
@@ -192,9 +191,7 @@
 	datePickerIcon.addEventListener('click',()=>{
 		flatpickrDatePicker.open()
 	})
-	datePickerInput.addEventListener('change',()=>{
-		datePickerIcon.style.left = "122px";
-	})
+	
 
 	
 	const timePickerInput = document.querySelector('.staffingSolutionsTimePicker');
@@ -205,6 +202,25 @@
 	timePickerInput.addEventListener('change',()=>{
 		timePickerIcon.style.left = "108px";
 	})
+
+
+
+	{# disbale character inputs and mouse scrolling on number type inputs#}
+	const numberInput = document.querySelector('.tempAndEventsFormTopContainer input[type="number"]');
+
+	numberInput.addEventListener("input", (e) => {
+		numberInput.value = numberInput.value.replace(/^0+/, "").replace(/[^0-9]/g, "");
+	});
+
+	numberInput.addEventListener("keydown", (event) => {
+		if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+			event.preventDefault();
+		}
+	});
+
+	numberInput.addEventListener("wheel", (event) => {
+		event.preventDefault();
+	});
 
 </script>
 

@@ -31,6 +31,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: cc9422ed-3958-44e8-96eb-7b2afb18dafc # Header URL Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c2c65466-40db-4d1b-80cd-363ecef9a87f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: ff0e94d2-22ed-48fd-ab27-ac8aeef557f3 # Header Sub Nav
             instructions: null
             label: null
@@ -65,6 +77,21 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\PlainText
+  cc9422ed-3958-44e8-96eb-7b2afb18dafc: # Header URL Destination
+    columnSuffix: jvzvsjno
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: headerUrlDestination
+    instructions: 'External URL'
+    name: 'Header URL Destination'
+    searchable: false
+    settings:
+      maxLength: 255
+      types:
+        - url
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
   f11e7987-6c90-4957-ac88-6c00e72e204e: # Header Nav Destination
     columnSuffix: null
     contentColumnType: string
@@ -78,8 +105,8 @@ fields:
       branchLimit: null
       localizeRelations: false
       maintainHierarchy: false
-      maxRelations: 1
-      minRelations: 1
+      maxRelations: null
+      minRelations: null
       selectionLabel: Entry
       showSiteMenu: true
       sources: '*'
@@ -99,7 +126,7 @@ fields:
     searchable: false
     settings:
       blockTypeFields: 0
-      changedFieldIndicator: 832585030
+      changedFieldIndicator: 216139221
       columns:
         __assoc__:
           -
@@ -118,6 +145,13 @@ fields:
                   - ''
           -
             - 981f4f88-bdad-43bb-ac0f-f90a71c317e8 # Sub Smooth Scrolling
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - 0b00f8e8-a8a6-42c7-b898-c887e9dae161 # Sub Nav URL
             -
               __assoc__:
                 -
