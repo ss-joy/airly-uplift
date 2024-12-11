@@ -124,7 +124,13 @@
 							{% endif %}
 
 							{% if craft.app.session.hasFlash('wheelformSuccess') %}
-								<p class="message success" style="padding-left:30px">{{ craft.app.session.getFlash('wheelformSuccess') }}</p>
+								<div class="message success">
+									<div id="form-submission-success-overlay"></div>
+									<div id="success-popup">
+										<p>Thank you for your form submission!</p>
+										<button id="close-popup" type="button">Close</button>
+									</div>
+								</div>
 							{% endif %}
 
 							<button class="btn btn-success contactFromButton-WorkOrder temp-and-events-override-default-btn" id="submit">Submit</button>
@@ -135,4 +141,37 @@
 		</div>
 	</div>
 </div>
+
+
+<script>
+
+	{# showing a popup when the form is successfully submitted #}
+    document.addEventListener('DOMContentLoaded', () => {
+		const formSubmissionSuccess = document.querySelector('.message.success');
+        const popup = document.getElementById('success-popup');
+        const overlay = document.getElementById('form-submission-success-overlay');
+        const closeBtn = document.getElementById('close-popup');
+		console.log(formSubmissionSuccess);
+		console.log(popup);
+		console.log(overlay);
+		console.log(closeBtn);
+
+        if (formSubmissionSuccess) {
+            popup.style.display = "flex";
+            overlay.style.display = "block";
+
+
+            closeBtn.addEventListener('click', (e) => {
+                popup.style.display = "none";
+                overlay.style.display = "none";
+            });
+
+            overlay.addEventListener('click', () => {
+				overlay.style.display = "none";
+				popup.style.display = "none";
+            });
+        }
+    });
+
+</script>
 {% endblock %}
