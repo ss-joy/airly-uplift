@@ -145,11 +145,7 @@
     const filePickerText  =document.querySelector(".grafittiRemovalForm .grafittiRemovalFileUploadContainer p");
     const form  = document.querySelector(".grafittiRemovalForm form");
 
-    form.addEventListener('freeform-ajax-error', function (event) {
-        console.log("An error occurred while submitting the form.");
-        console.log(event)
-    });
-   
+
 
 
     function renderImagePreviews(files){
@@ -282,6 +278,74 @@
 
         showPopupAfterSuccessfullFormSubmission()
         
+    })
+
+
+    {# show an error popup after form submission if there is an error  #}
+    form.addEventListener('freeform-ajax-error', function (event) {
+       
+        const errorOverlay = document.createElement("div");
+		errorOverlay.id = "grafitti-removal-form-submission-error-overlay";
+        errorOverlay.style.position = 'fixed';
+        errorOverlay.style.top = '0';
+        errorOverlay.style.left = '0';
+        errorOverlay.style.width = '100%';
+        errorOverlay.style.height = '100%';
+        errorOverlay.style.backgroundColor = 'rgba(0, 0, 0, 0.5)';
+        errorOverlay.style.zIndex = '999';
+
+
+
+
+		const errorPopup = document.createElement("div");
+		errorPopup.id = "grafitti-removal-form-submission-error-popup";
+        errorPopup.style.position = 'fixed';
+        errorPopup.style.top = '50%';
+        errorPopup.style.left = '50%';
+        errorPopup.style.transform = 'translate(-50%, -50%)';
+        errorPopup.style.backgroundColor = 'white';
+        errorPopup.style.padding = '20px';
+        errorPopup.style.borderRadius = '8px';
+        errorPopup.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+        errorPopup.style.zIndex = '1000';
+        errorPopup.style.flexDirection = 'column';
+        errorPopup.style.alignItems = 'center';
+        errorPopup.style.width = '90%';
+        errorPopup.style.maxWidth = '300px';
+        errorPopup.style.display = 'flex';
+        errorPopup.style.justifyContent = 'center';
+        errorPopup.style.fontFamily = 'var(--font-family-roboto)';
+        
+
+
+		const generalErrorText = document.createElement("p");
+		generalErrorText.innerText = "Issue with form. Please check form again";
+
+		const errorCloseButton  = document.createElement("button");
+		errorCloseButton.type = "button";
+		errorCloseButton.innerText = "Close";
+        errorCloseButton.style.color = 'white';
+        errorCloseButton.style.border = '0';
+        errorCloseButton.style.backgroundColor = 'red';
+        errorCloseButton.style.padding = '8px';
+        errorCloseButton.style.borderRadius = '12px';
+        errorPopup.style.fontFamily = 'var(--font-family-roboto)';
+
+
+
+		errorPopup.appendChild(generalErrorText);
+		errorPopup.appendChild(errorCloseButton);
+
+		const body = document.querySelector('body');
+		body.appendChild(errorPopup);
+		body.appendChild(errorOverlay);
+
+
+		errorCloseButton.addEventListener('click',()=>{
+			errorOverlay.remove();
+			errorPopup.remove();
+		})
+
     })
 
 
