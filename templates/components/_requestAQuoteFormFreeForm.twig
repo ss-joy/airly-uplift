@@ -228,6 +228,46 @@
         renderImagePreviews(files);
     });
 
+
+
+    function showPopupAfterSuccessfullFormSubmission(){
+        
+       
+        const overlay = document.createElement('div');
+        overlay.id = 'grafitti-removal-form-submission-success-overlay';
+
+        const popup = document.createElement('div');
+        popup.id = 'grafitti-removal-success-popup';
+        popup.style.display = 'flex';
+
+        const successMessage = document.createElement('p');
+        successMessage.innerText = 'Thank you for your form submission!';
+
+        const closeBtn = document.createElement('button');
+        closeBtn.id = 'grafitti-removal-close-popup';
+        closeBtn.type = 'button';
+        closeBtn.innerText = 'Close';
+
+        popup.appendChild(successMessage);
+        popup.appendChild(closeBtn);
+
+        overlay.appendChild(popup)
+
+        const body = document.querySelector('body');
+        body.appendChild(overlay);
+
+        closeBtn.addEventListener('click', (e) => {
+            popup.remove();
+            overlay.remove();
+        });
+
+        overlay.addEventListener('click', () => {
+            popup.remove();
+            overlay.remove();
+        });
+									
+
+    }
     
 
     {# clearing out the image previews after form submission #}
@@ -239,6 +279,9 @@
         
         const existingPreviewImages = document.querySelectorAll(".filePreviewImageContainer");
         existingPreviewImages.forEach(image => image.remove());
+
+        showPopupAfterSuccessfullFormSubmission()
+        
     })
 
 
