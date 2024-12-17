@@ -86,14 +86,14 @@
                                             {% case 'text' %}
                                                 {% if field.handle == 'addressOfGraffitiToBeRemoved' %}
                                                     <div class="form-group tempAndEventsFieldContainer hasTrashIcon">
-                                                    <img src="{{siteUrl}}assets/logo/trash-can.png" class="trashIcon" />
-                                                    <label class="tempAndEventsFormLabels">{{ field.label }}</label>
-                                                    <input class="form-control tempAndEventsFormInputs" 
-                                                        placeholder="{{ field.placeholder }}" 
-                                                        type="{{ field.type }}" 
-                                                        name="{{ field.handle }}" 
-                                                        id="{{ field.handle }}" 
-                                                        value="{{ field.value }}">
+                                                        <img src="{{siteUrl}}assets/logo/trash-can.png" class="trashIcon" />
+                                                        <label class="tempAndEventsFormLabels">{{ field.label }}</label>
+                                                        <input class="form-control tempAndEventsFormInputs" 
+                                                            placeholder="{{ field.placeholder }}" 
+                                                            type="{{ field.type }}" 
+                                                            name="{{ field.handle }}" 
+                                                            id="{{ field.handle }}" 
+                                                            value="{{ field.value }}">
                                                     </div>
                                                 {% else %}
                                                     <div class="form-group tempAndEventsFieldContainer">
@@ -319,7 +319,7 @@
 
 
 		const generalErrorText = document.createElement("p");
-		generalErrorText.innerText = "Issue with form. Please check form again";
+		generalErrorText.innerText = "Issue with the form. Please check the form again";
 
 		const errorCloseButton  = document.createElement("button");
 		errorCloseButton.type = "button";
