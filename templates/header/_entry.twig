@@ -21,7 +21,7 @@
                             <div class="dropdown">
                                 <button class="dropbtn" id="aboutButton">
                                     {% set headerDestination = navlink.headerNavDestination.one() %}
-                                    <a href="{{headerDestination.url}}">  
+                                    <a href="{{ headerDestination ? headerDestination.url : '#' }}">  
                                         {{navlink.headerNavName}}
                                     </a>
                                     <i class="fa fa-angle-down"></i>
