@@ -26,20 +26,47 @@
                                     </a>
                                     <i class="fa fa-angle-down"></i>
                                 </button>
-                                <div class="dropdown-content">
+                               <div class="dropdown-content">
                                     {% for subLink in navlink.headerSubNav.all %}
-                                        {% set headerSubDestination = subLink.subNavDestination.one() %}
-                                        <a href="{{headerSubDestination.url }}{{subLink.subSmoothScrolling}}" class="PartnesSmoothScroll">{{subLink.subNavName}}</a>
+                                        {% set headerSubDestination = subLink.subNavDestination ? subLink.subNavDestination.one() : null %}
+                                        {% set headerSubDestinationUrl = subLink.subNavUrl is string ? subLink.subNavUrl : null %}
+
+                                        {% if headerSubDestination and headerSubDestination.url %}
+                                            <a href="{{ headerSubDestination.url }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% elseif headerSubDestinationUrl %}
+                                            <a href="{{ headerSubDestinationUrl }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% else %}
+                                            <a href="#" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% endif %}
                                     {% endfor %}
                                 </div>
                             </div>
                         {% else %}
-                            <li>
-                                {% set headerDestination = navlink.headerNavDestination.one() %}
-                                    <a href="{{headerDestination.url}}" class="singleNav">   
-                                        {{navlink.headerNavName}}
+                           <li>
+                                {% set headerDestination = navlink.headerNavDestination ? navlink.headerNavDestination.one() : null %}
+                                {% set headerUrl = navlink.headerUrlDestination is string ? navlink.headerUrlDestination : null %}
+
+                                {% if headerDestination and headerDestination.url %}
+                                    <a href="{{ headerDestination.url }}" class="singleNav">
+                                        {{ navlink.headerNavName }}
                                     </a>
+                                {% elseif headerUrl %}
+                                    <a href="{{ headerUrl }}" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% else %}
+                                    <a href="#" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% endif %}
                             </li>
+
                         {% endif %}    
                     {% endfor %}
                 </ul>
