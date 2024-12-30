@@ -332,11 +332,29 @@
 
 
 
+        {# dynamically change button background colors  #}
+         document.addEventListener("DOMContentLoaded",()=>{
+
+            {% if entry.riseApplicationStatus == 1 %}
+                
+                const buttonsToUpdateColor = document.querySelectorAll(`.boxLayout.riseIncentives .boxContainer button,
+                .boxLayout.riseTrainingStructure .boxContainer button,
+                .boxLayout.risePostGraduation .boxContainer button`);
+                buttonsToUpdateColor.forEach((singleButton)=>{
+                    singleButton.style.backgroundColor = "#FF8201";
+                })          
+            {% endif %}
+         })
+
+
+
+
         {# page title changing logic  #}
         const path = window.location.href;
         if(path.includes('rise')){
             document.title = 'RISE';
         }
+
 
 </script>
 {% endblock %}
