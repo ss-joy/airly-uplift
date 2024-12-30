@@ -7,6 +7,10 @@
   cursor: not-allowed;
 }
 
+.rise-page-application-opened-header button {
+  background-color: #ff8201;
+}
+
 .risePageContent {
   padding-left: 20px;
   padding-right: 20px;
