@@ -21,61 +21,52 @@
                             <div class="dropdown">
                                 <button class="dropbtn" id="aboutButton">
                                     {% set headerDestination = navlink.headerNavDestination.one() %}
-                                    <a href="{{headerDestination.url}}">  
+                                    <a href="{{ headerDestination ? headerDestination.url : '#' }}">  
                                         {{navlink.headerNavName}}
                                     </a>
                                     <i class="fa fa-angle-down"></i>
                                 </button>
-                                <div class="dropdown-content">
+                               <div class="dropdown-content">
                                     {% for subLink in navlink.headerSubNav.all %}
-                                        {% set headerSubDestination = subLink.subNavDestination.one() %}
-                                        {% set headerSubNavUrl = subLink.subNavUrl %}
-                                        
-                                        {% if headerSubDestination %}
-                                            {% set finalUrl = headerSubDestination.url ~ (subLink.subSmoothScrolling ?: '') %}
-                                            {% set openInNewTab = false %}
-                                        {% elseif headerSubNavUrl %}
-                                            {% set finalUrl = headerSubNavUrl ~ (subLink.subSmoothScrolling ?: '') %}
-                                            {% set openInNewTab = true %}
+                                        {% set headerSubDestination = subLink.subNavDestination ? subLink.subNavDestination.one() : null %}
+                                        {% set headerSubDestinationUrl = subLink.subNavUrl is string ? subLink.subNavUrl : null %}
+
+                                        {% if headerSubDestination and headerSubDestination.url %}
+                                            <a href="{{ headerSubDestination.url }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% elseif headerSubDestinationUrl %}
+                                            <a href="{{ headerSubDestinationUrl }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
                                         {% else %}
-                                            {% set finalUrl = '#' %}
-                                            {% set openInNewTab = false %}
+                                            <a href="#" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
                                         {% endif %}
-                                        
-                                        <a 
-                                            href="{{ finalUrl }}" 
-                                            class="PartnesSmoothScroll"
-                                            {% if openInNewTab %}target="_blank" rel="noopener noreferrer"{% endif %}
-                                        >
-                                            {{ subLink.subNavName }}
-                                        </a>
                                     {% endfor %}
                                 </div>
                             </div>
                         {% else %}
-                            <li>
-                                {% set headerDestination = navlink.headerNavDestination.one() %}
-                                {% set headerUrlDestination = navlink.headerUrlDestination %}
-                                {% if headerDestination %}
-                                        {% set finalHeaderUrl = headerDestination.url %}
-                                        {% set openInNewTab = false %}
-                                    {% elseif headerUrlDestination %}
-                                        {% set finalHeaderUrl = headerUrlDestination %}
-                                        {% set openInNewTab = true %}
-                                    {% else %}
-                                        {% set finalHeaderUrl = '#' %}
-                                        {% set openInNewTab = false %}
-                                    {% endif %}
-                                <a 
-                                    href="{{ finalHeaderUrl }}" 
-                                    {% if openInNewTab %}target="_blank" rel="noopener noreferrer"{% endif %}
-                                >
-                                    {{navlink.headerNavName}}
-                                </a>
-                                {# <a href="{{headerDestination.url}}" class="singleNav">   
-                                    {{navlink.headerNavName}}
-                                </a> #}
+                           <li>
+                                {% set headerDestination = navlink.headerNavDestination ? navlink.headerNavDestination.one() : null %}
+                                {% set headerUrl = navlink.headerUrlDestination is string ? navlink.headerUrlDestination : null %}
+
+                                {% if headerDestination and headerDestination.url %}
+                                    <a href="{{ headerDestination.url }}" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% elseif headerUrl %}
+                                    <a href="{{ headerUrl }}" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% else %}
+                                    <a href="#" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% endif %}
                             </li>
+
                         {% endif %}    
                     {% endfor %}
                 </ul>

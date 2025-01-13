@@ -151,10 +151,7 @@
         const popup = document.getElementById('success-popup');
         const overlay = document.getElementById('form-submission-success-overlay');
         const closeBtn = document.getElementById('close-popup');
-		console.log(formSubmissionSuccess);
-		console.log(popup);
-		console.log(overlay);
-		console.log(closeBtn);
+
 
         if (formSubmissionSuccess) {
             popup.style.display = "flex";
@@ -172,6 +169,40 @@
             });
         }
     });
+
+
+
+	{# show a popup if there was an error submutting the form  #}
+	const formHasErrors = document.querySelectorAll('.publicWorksFormTopContainer form ul.errors');
+	if(formHasErrors.length > 0 ){
+
+		const errorOverlay = document.createElement("div");
+		errorOverlay.id = "public-works-form-submission-error-overlay";
+
+		const errorPopup = document.createElement("div");
+		errorPopup.id = "public-works-form-submission-error-popup";
+
+		const generalErrorText = document.createElement("p");
+		generalErrorText.innerText = "Issue with the form. Please check the form again";
+
+		const errorCloseButton  = document.createElement("button");
+		errorCloseButton.type = "button";
+		errorCloseButton.innerText = "Close";
+
+		errorPopup.appendChild(generalErrorText);
+		errorPopup.appendChild(errorCloseButton);
+
+		const body = document.querySelector('body');
+		body.appendChild(errorPopup);
+		body.appendChild(errorOverlay);
+
+
+		errorCloseButton.addEventListener('click',()=>{
+			errorOverlay.remove();
+			errorPopup.remove();
+		})
+
+	}
 
 </script>
 {% endblock %}

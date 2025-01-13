@@ -1073,6 +1073,51 @@ handle form style
   display: none;
 }
 
+/* show error popup if there is an error  */
+#public-works-form-submission-error-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+#public-works-form-submission-error-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 300px;
+  font-family: var(--font-family-roboto);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#public-works-form-submission-error-popup button {
+  color: white;
+  border: 0px;
+  background-color: red;
+  padding: 8px;
+  border-radius: 12px;
+  font-family: var(--font-family-roboto);
+}
+
+#public-works-form-submission-error-popup button:hover {
+  cursor: pointer;
+}
+
 @media screen and (min-width: 768px) {
   .publicWorksFormTopContainer {
     width: 85%;

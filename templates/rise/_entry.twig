@@ -36,7 +36,7 @@
                             {{entry.riseMainDescription}}
                         </div>
                         {% if entry.riseApplicationStatus == 1 %}
-                            <a href="https://www.tfaforms.com/5151579" target="_blank" class="rise-page-application-closed-header">
+                            <a href="https://www.tfaforms.com/5151579" target="_blank" class="rise-page-application-opened-header">
                                 {% include "components/_primaryButton.twig" with {
                                     name: 'APPLY',
                                     buttonWidth: "335px"
@@ -45,7 +45,7 @@
                         {% else %}
                             <a href="#" target="_blank" class="rise-page-application-closed-header">
                                 {% include "components/_primaryButton.twig" with {
-                                    name: 'application closed',
+                                    name: 'Applications Open in February',
                                     buttonWidth: "335px"
                                 } %}
                             </a>
@@ -83,7 +83,7 @@
                         {% else %}
                                 <a href="#" target="_blank" class="rise-page-application-closed-header">
                                     {% include "components/_primaryButton.twig" with {
-                                        name: 'application closed',
+                                        name: 'Applications Open in February',
                                         buttonWidth: "335px"
                                     } %}
                             </a>
@@ -139,12 +139,12 @@
                         title: entry.riseInfoBox1Title,
                         titleSmall: "null",
                         info: entry.riseInfoBox1Description,
-                        button: "APPLICATION CLOSED",
+                        button: "Applications Open in February",
                         position: "right",
                         herf: "#",
                         hash: "",
                         makeGift: "",
-                        target: "",
+                        target: "_blank",
                         casing: "",
                         buttonWidth : ""
                     }
@@ -184,7 +184,7 @@
                         herf: "https://www.tfaforms.com/5151579",
                         hash: "",
                         makeGift: "",
-                        target: "",
+                        target: "_blank",
                         casing: "",
                         buttonWidth : ""
                     }
@@ -199,12 +199,12 @@
                         title: entry.riseInfoBox2Title,
                         titleSmall: "null",
                         info: entry.riseInfoBox2Description,
-                        button: "APPLICATION CLOSED",
+                        button: "Applications Open in February",
                         position: "right",
                         herf: "",
                         hash: "",
                         makeGift: "",
-                        target: "",
+                        target: "_blank",
                         casing: "",
                         buttonWidth : ""
                     }
@@ -251,7 +251,7 @@
                         herf: "https://www.tfaforms.com/5151579",
                         hash: "",
                         makeGift: "",
-                        target: "",
+                        target: "_blank",
                         casing: "",
                         buttonWidth : "100%"
                     }
@@ -266,12 +266,12 @@
                         title: entry.riseInfoBox3Title,
                         titleSmall: "null",
                         info: entry.riseInfoBox3Description,
-                        button: "APPLICATION CLOSED",
+                        button: "Applications Open in February",
                         position: "right",
                         herf: "",
                         hash: "",
                         makeGift: "",
-                        target: "",
+                        target: "_blank",
                         casing: "",
                         buttonWidth : "100%"
                     }
@@ -332,11 +332,29 @@
 
 
 
+        {# dynamically change button background colors  #}
+         document.addEventListener("DOMContentLoaded",()=>{
+
+            {% if entry.riseApplicationStatus == 1 %}
+                
+                const buttonsToUpdateColor = document.querySelectorAll(`.boxLayout.riseIncentives .boxContainer button,
+                .boxLayout.riseTrainingStructure .boxContainer button,
+                .boxLayout.risePostGraduation .boxContainer button`);
+                buttonsToUpdateColor.forEach((singleButton)=>{
+                    singleButton.style.backgroundColor = "#FF8201";
+                })          
+            {% endif %}
+         })
+
+
+
+
         {# page title changing logic  #}
         const path = window.location.href;
         if(path.includes('rise')){
             document.title = 'RISE';
         }
+
 
 </script>
 {% endblock %}

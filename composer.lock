@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f3484b0755dc8d9ce2a653b053464837",
+    "content-hash": "18d5ad32007fb779bd91129eba159aba",
     "packages": [
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -144,11 +144,11 @@
         },
         {
             "name": "composer/ca-bundle",
-            "version": "1.5.4",
+            "version": "1.5.5",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/ca-bundle/zipball/bc0593537a463e55cadf45fd938d23b75095b7e1",
-                "reference": "bc0593537a463e55cadf45fd938d23b75095b7e1",
+                "url": "https://api.github.com/repos/composer/ca-bundle/zipball/08c50d5ec4c6ced7d0271d2862dec8c1033283e6",
+                "reference": "08c50d5ec4c6ced7d0271d2862dec8c1033283e6",
                 "shasum": ""
             },
             "require": {
@@ -185,7 +185,7 @@
                 "ssl",
                 "tls"
             ],
-            "time": "2024-11-27T15:35:25+00:00"
+            "time": "2025-01-08T16:17:16+00:00"
         },
         {
             "name": "composer/class-map-generator",
@@ -539,11 +539,11 @@
         },
         {
             "name": "craftcms/cms",
-            "version": "4.13.6",
+            "version": "4.13.9",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms/zipball/255dbe86d5cc67250d1b43d0203b2b3ce242fedb",
-                "reference": "255dbe86d5cc67250d1b43d0203b2b3ce242fedb",
+                "url": "https://api.github.com/repos/craftcms/cms/zipball/e982ab8c3990c7f4cfec09bc6bfcc1a769450823",
+                "reference": "e982ab8c3990c7f4cfec09bc6bfcc1a769450823",
                 "shasum": ""
             },
             "require": {
@@ -631,7 +631,7 @@
                 "docs": "https://craftcms.com/docs/4.x/",
                 "rss": "https://github.com/craftcms/cms/releases.atom"
             },
-            "time": "2024-12-10T19:16:58+00:00"
+            "time": "2025-01-06T18:33:21+00:00"
         },
         {
             "name": "craftcms/html-field",
@@ -2211,11 +2211,11 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "2.72.5",
+            "version": "2.72.6",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/afd46589c216118ecd48ff2b95d77596af1e57ed",
-                "reference": "afd46589c216118ecd48ff2b95d77596af1e57ed",
+                "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/1e9d50601e7035a4c61441a208cb5bed73e108c5",
+                "reference": "1e9d50601e7035a4c61441a208cb5bed73e108c5",
                 "shasum": ""
             },
             "require": {
@@ -2235,10 +2235,6 @@
             ],
             "type": "library",
             "extra": {
-                "branch-alias": {
-                    "dev-master": "3.x-dev",
-                    "dev-2.x": "2.x-dev"
-                },
                 "laravel": {
                     "providers": [
                         "Carbon\\Laravel\\ServiceProvider"
@@ -2248,6 +2244,10 @@
                     "includes": [
                         "extension.neon"
                     ]
+                },
+                "branch-alias": {
+                    "dev-2.x": "2.x-dev",
+                    "dev-master": "3.x-dev"
                 }
             },
             "autoload": {
@@ -2276,7 +2276,7 @@
                 "datetime",
                 "time"
             ],
-            "time": "2024-06-03T19:18:41+00:00"
+            "time": "2024-12-27T09:28:11+00:00"
         },
         {
             "name": "paragonie/random_compat",
@@ -2501,11 +2501,11 @@
         },
         {
             "name": "phpoffice/phpspreadsheet",
-            "version": "2.1.5",
+            "version": "2.1.7",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/7327aa0d45e6d8f5d019564a1c13be927c5b2627",
-                "reference": "7327aa0d45e6d8f5d019564a1c13be927c5b2627",
+                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/6e5bbcd045708b867f24bea276fb5ccf38efb37f",
+                "reference": "6e5bbcd045708b867f24bea276fb5ccf38efb37f",
                 "shasum": ""
             },
             "require": {
@@ -2578,7 +2578,7 @@
                 "xls",
                 "xlsx"
             ],
-            "time": "2024-12-08T06:01:17+00:00"
+            "time": "2025-01-12T03:19:56+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -3396,11 +3396,11 @@
         },
         {
             "name": "solspace/craft-freeform",
-            "version": "5.8.2",
+            "version": "5.8.6",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/solspace/craft-freeform/zipball/1d63f5e75854c985030bb761f67b3a6ad6c6a30d",
-                "reference": "1d63f5e75854c985030bb761f67b3a6ad6c6a30d",
+                "url": "https://api.github.com/repos/solspace/craft-freeform/zipball/c95c0c29b72e41a7b830043c89105e4fa5b179fc",
+                "reference": "c95c0c29b72e41a7b830043c89105e4fa5b179fc",
                 "shasum": ""
             },
             "require": {
@@ -3449,7 +3449,7 @@
                 }
             ],
             "description": "The most reliable form builder that's ready for wherever your project takes you.",
-            "time": "2024-12-11T20:52:04+00:00"
+            "time": "2025-01-09T01:54:56+00:00"
         },
         {
             "name": "stripe/stripe-php",
@@ -5279,20 +5279,16 @@
         },
         {
             "name": "tecnickcom/tcpdf",
-            "version": "6.7.8",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/tecnickcom/TCPDF.git",
-                "reference": "7956f5e37863c6a569d5ccfae826f353a12a2493"
-            },
+            "version": "6.8.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tecnickcom/TCPDF/zipball/7956f5e37863c6a569d5ccfae826f353a12a2493",
-                "reference": "7956f5e37863c6a569d5ccfae826f353a12a2493",
+                "url": "https://api.github.com/repos/tecnickcom/TCPDF/zipball/14ffa0e308f5634aa2489568b4b90b24073b6731",
+                "reference": "14ffa0e308f5634aa2489568b4b90b24073b6731",
                 "shasum": ""
             },
             "require": {
-                "php": ">=5.5.0"
+                "ext-curl": "*",
+                "php": ">=7.1.0"
             },
             "type": "library",
             "autoload": {
@@ -5315,7 +5311,6 @@
                     "include/barcodes/qrcode.php"
                 ]
             },
-            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "LGPL-3.0-or-later"
             ],
@@ -5337,17 +5332,7 @@
                 "pdf417",
                 "qrcode"
             ],
-            "support": {
-                "issues": "https://github.com/tecnickcom/TCPDF/issues",
-                "source": "https://github.com/tecnickcom/TCPDF/tree/6.7.8"
-            },
-            "funding": [
-                {
-                    "url": "https://www.paypal.com/cgi-bin/webscr?cmd=_donations&currency_code=GBP&business=paypal@tecnick.com&item_name=donation%20for%20tcpdf%20project",
-                    "type": "custom"
-                }
-            ],
-            "time": "2024-12-13T19:31:40+00:00"
+            "time": "2024-12-23T13:34:57+00:00"
         },
         {
             "name": "theiconic/name-parser",
