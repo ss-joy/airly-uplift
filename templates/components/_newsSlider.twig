@@ -17,7 +17,7 @@
 
             {% for index,news in newsList %}
                 {% set thubmnail = news.newsImage.one()%}
-                    <a href="{{news.url}}"class="newsSliderJS">
+                    <a href="{{ news.bloglistExternalUrl ? news.bloglistExternalUrl : news.url }}" class="newsSliderJS">
                         {%
                             include "components/_boxNewsSlider.twig" with {
                                 background: "#FFF",
