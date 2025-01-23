@@ -2,6 +2,8 @@
 
 {% set homeBoxImage01 = entry.homeBoxImage01.one() %}
 {% set homeBoxImage02 = entry.homeBoxImage02.one() %}
+{% set risePageReferenceImage = entry.riseBoxImage.one() %}
+
 
 {% block content %}
     <div id="content">
@@ -124,7 +126,7 @@
         </div>
 
         <div class="boxLayout">
-            {# box03 #}
+            {# impact for box  #}
             <div class="box3MobileSwap">
                 {%
                     include "components/_box.twig" with {
@@ -161,7 +163,7 @@
         </div>
 
         <div class="boxLayout">
-            {# box04 #}
+            {# job seekers box  #}
             <div class="box3Swap">
                 {%
                     include "components/_box.twig" with {
@@ -209,6 +211,35 @@
                     title: ""
                 }
             %}
+        </div>
+
+
+                {# RISE OVERVIEW section #}
+         <div class="boxLayout riseOverviewSectionInHomePage">
+            <div class="boxContainer">
+                <img src="{{risePageReferenceImage.url}}" alt="Impact" class="image">
+            </div>
+
+            
+            {%
+                include "components/_boxWithCenteredText.twig" with {
+                    background: "#22AE49",
+                    titleColor: "#FFF",
+                    infoColor: "#FFF",
+                    title: entry.riseboxtitle,
+                    titleSmall: "null",
+                    info: entry.riseBoxDescription,
+                    button: "Learn more",
+                    position: "right",
+                    herf: "https://upliftnw.org/rise",
+                    hash: "",
+                    makeGift: "",
+                    target: "_blank",
+                    casing: "",
+                    buttonWidth : ""
+                }    
+            %}
+                
         </div>
 
         <div id="learn-more">

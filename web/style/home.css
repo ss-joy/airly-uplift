@@ -66,6 +66,238 @@
     display: none;
 }
 
+
+
+  /* box styles for rise page reference */
+  .riseOverviewSectionInHomePage.boxLayout {
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 1240px;
+  }
+  
+  .riseOverviewSectionInHomePage.boxLayout .boxContainer {
+    width: 100%;
+  }
+  
+  .riseOverviewSectionInHomePage.boxLayout .boxContainer:nth-of-type(1) img {
+    height: 620px;
+    object-fit: cover;
+  }
+  
+  .riseOverviewSectionInHomePage.boxLayout .boxContainer:nth-of-type(2) {
+    box-sizing: border-box;
+    height: 620px;
+  }
+  
+  .riseOverviewSectionInHomePage
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText {
+    gap: 20px;
+  }
+  
+  .riseOverviewSectionInHomePage
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    margin: 0;
+    margin-bottom: 20px;
+  }
+  
+  .riseOverviewSectionInHomePage
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo
+    p:nth-of-type(1) {
+    margin-bottom: 20px;
+  }
+  
+  .riseOverviewSectionInHomePage
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxTitle {
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 142.857% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  
+  .riseOverviewSectionInHomePage
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo {
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 162.5% */
+  }
+  
+  .riseOverviewSectionInHomePage
+    .boxContainer:nth-of-type(2)
+    .boxPaddingRightWithCenteredText
+    .boxInfo
+    p {
+    margin: 0;
+  }
+  
+  .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 59px;
+  }
+  
+  .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
+    font-size: 14px;
+    font-weight: 900;
+    background-color: #FF8201;
+    padding: 0px 38px;
+    width: 285px;
+    box-sizing: border-box;
+  }
+  
+  .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button:disabled {
+    cursor: not-allowed;
+  }
+  
+  @media screen and (min-width: 768px) {
+    .riseOverviewSectionInHomePage.boxLayout {
+      flex-direction: row;
+      height: 620px;
+    }
+    .riseOverviewSectionInHomePage.boxLayout > * {
+      box-sizing: border-box;
+      height: 100%;
+    }
+  
+    .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
+      max-width: 409px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText {
+      gap: 20px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText
+      .boxInfo
+      p:nth-of-type(1) {
+      margin-bottom: 28px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText
+      .boxTitle {
+    
+      font-family: var(--font-family-roboto);
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 40px; /* 117.647% */
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0;
+      margin-bottom: 20px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText
+      .boxInfo {
+     
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 26px; /* 162.5% */
+    }
+    .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
+      padding-left: 26px;
+      padding-right: 0px;
+    }
+  
+    .riseOverviewSectionInHomePage .boxContainer:nth-of-type(1) img {
+      object-fit: cover;
+    }
+    .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
+      font-size: 14px;
+      font-weight: 900;
+      background-color: #FF8201;
+      padding: 0px 77px;
+      width: 338px;
+      box-sizing: border-box;
+    }
+  }
+  
+  @media screen and (min-width: 1440px) {
+    .riseOverviewSectionInHomePage.boxLayout {
+      box-sizing: border-box;
+      flex-direction: row;
+      height: 620px;
+    }
+  
+    .riseOverviewSectionInHomePage.boxLayout
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText
+      .boxTitle {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 56px; /* 116.667% */
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0;
+      margin-bottom: 28px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText
+      .boxInfo {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 26px; /* 144.444% */
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText {
+      max-width: none;
+      width: auto;
+      box-sizing: border-box;
+      padding-left: 45px;
+      padding-right: 113px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText
+      .boxInfo
+      p:nth-of-type(1) {
+      margin-bottom: 28px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText {
+      gap: 30px;
+    }
+  
+    .riseOverviewSectionInHomePage
+      .boxContainer:nth-of-type(2)
+      .boxPaddingRightWithCenteredText {
+      padding-left: 45px;
+    }
+    .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
+      width: 335px;
+    }
+  }
+
+
 @media screen and (max-width: 1200px) {
     .topContainer {
         width: 450px;
