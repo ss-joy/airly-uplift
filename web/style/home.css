@@ -72,7 +72,7 @@
   .riseOverviewSectionInHomePage.boxLayout {
     flex-direction: column;
     box-sizing: border-box;
-    height: 1240px;
+    height: auto;
   }
   
   .riseOverviewSectionInHomePage.boxLayout .boxContainer {
@@ -86,7 +86,7 @@
   
   .riseOverviewSectionInHomePage.boxLayout .boxContainer:nth-of-type(2) {
     box-sizing: border-box;
-    height: 620px;
+    height: auto;
   }
   
   .riseOverviewSectionInHomePage
@@ -134,7 +134,7 @@
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 25.6px; /* 162.5% */
+    line-height: 25.6px;
   }
   
   .riseOverviewSectionInHomePage
@@ -146,9 +146,7 @@
   }
   
   .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
-    padding-left: 16px;
-    padding-right: 16px;
-    padding-top: 59px;
+    padding:40px 20px;
   }
   
   .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
@@ -205,6 +203,7 @@
       text-transform: uppercase;
       margin: 0;
       margin-bottom: 20px;
+      word-break: break-all;
     }
   
     .riseOverviewSectionInHomePage
@@ -217,8 +216,7 @@
       line-height: 26px; /* 162.5% */
     }
     .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
-      padding-left: 26px;
-      padding-right: 0px;
+      padding: 40px;
     }
   
     .riseOverviewSectionInHomePage .boxContainer:nth-of-type(1) img {
@@ -228,9 +226,16 @@
       font-size: 14px;
       font-weight: 900;
       background-color: #FF8201;
-      padding: 0px 77px;
-      width: 338px;
+      padding: 0px 40px;
+      width: auto;
       box-sizing: border-box;
+    }
+  }
+
+
+  @media screen and (min-width: 909px){
+    .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
+      padding: 40px 80px;
     }
   }
   
@@ -251,7 +256,7 @@
       letter-spacing: 2px;
       text-transform: uppercase;
       margin: 0;
-      margin-bottom: 28px;
+      margin-bottom: 16px;
     }
   
     .riseOverviewSectionInHomePage
@@ -269,8 +274,8 @@
       max-width: none;
       width: auto;
       box-sizing: border-box;
-      padding-left: 45px;
-      padding-right: 113px;
+      padding-left: 80px;
+      padding-right: 80px;
     }
   
     .riseOverviewSectionInHomePage
@@ -287,11 +292,7 @@
       gap: 30px;
     }
   
-    .riseOverviewSectionInHomePage
-      .boxContainer:nth-of-type(2)
-      .boxPaddingRightWithCenteredText {
-      padding-left: 45px;
-    }
+    
     .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
       width: 335px;
     }
