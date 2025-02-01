@@ -73,6 +73,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: 4d742f78-e8e1-466c-87dd-199b5ace345e # Rise Page Disabled Button Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8b00a0f8-09e6-47db-b604-481633490431
+            userCondition: null
+            warning: null
+            width: 100
         name: Hero
         uid: 89dd16fa-f70f-4e48-bfbc-814fd159bed9
         userCondition: null

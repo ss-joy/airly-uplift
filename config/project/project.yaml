@@ -1,4 +1,4 @@
-dateModified: 1733462523
+dateModified: 1738132564
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -113,6 +113,7 @@ meta:
     04ba9ce1-ad79-4826-ae9a-a9f175ad1305: 'Contact Right Box' # Contact Right Box
     4baa0dd4-7fdb-4abe-833b-35a84aaa530a: 'Service Table' # Service Table
     4c965511-7ca0-4f9c-83eb-2b8a7623f624: 'Centennial Box 02 Info' # Centennial Box 02 Info
+    4d742f78-e8e1-466c-87dd-199b5ace345e: 'Rise Page Disabled Button Text' # Rise Page Disabled Button Text
     4d8993e8-206c-48cc-80eb-9d3ca18abe21: 'Team Rec Button2 Link' # Team Rec Button2 Link
     4d415033-92b0-467c-b87d-74b1bc2e374b: 'Home Box 04 Info' # Home Box 04 Info
     5a83a74c-aee9-4a5d-8037-8cf77b5d5ddc: 'Rise Info box2 Image' # Rise Info box2 Image
@@ -152,6 +153,7 @@ meta:
     7bb2facb-17a4-437d-a365-5b53426cd1e4: 'History Rectangle Sub Title 02' # History Rectangle Sub Title 02
     7bfb0df1-9c31-49c4-a46c-57e9681a8245: 'Staff Team Title' # Staff Team Title
     7c1b8a69-f16d-403e-8b67-6f2589afd9a0: 'Member Name' # Member Name
+    7d0645e9-5984-4dc5-b984-c5a3ae635114: 'Bloglist External Url' # Bloglist External Url
     7d8df7f6-148c-4ffb-bf83-5db3d7d71c7d: 'Comments Slider' # Comments Slider
     07df8409-5874-4282-a8d1-415f419019cd: 'Leadership Team Title' # Leadership Team Title
     7df49982-0fe0-484c-ac45-fc6aeb146816: 'Member Photo' # Member Photo
@@ -222,6 +224,7 @@ meta:
     68c9648c-9e29-4f4d-a478-8ab1c584b082: 'Centennial Box 02 Button' # Centennial Box 02 Button
     68e9faa2-3c03-4572-b40b-52f8494198ee: 'Footer Copyright Text' # Footer Copyright Text
     69c2298f-e70e-4dd0-bb7f-5106831bcde6: FooterNavLink # FooterNavLink
+    76ad26c1-e17c-4680-acca-4152ea04bf5b: 'Rise Box Title' # Rise Box Title
     76b616b9-dc5f-49ee-a2e4-2ca7939af10b: 'Seekers Info Head' # Seekers Info Head
     76d4723f-a761-4a77-a4a8-69ee671c2b36: 'Trustees Team Title' # Trustees Team Title
     77d0cc57-8062-413c-9bb0-bc58bbd8577a: Rise # Rise
@@ -305,6 +308,7 @@ meta:
     34739c2f-b761-4831-85f8-618436a6dfe7: 'Partner Image Box 04' # Partner Image Box 04
     53301e92-340e-4d64-9a54-27f0fa5d3311: 'Wire Transfer Image' # Wire Transfer Image
     54182b8b-cadd-4f51-9811-2f86e96b712d: 'Home Box 02 Button' # Home Box 02 Button
+    87739d42-1518-4d57-8036-1bc8465147c3: 'Rise Box Description' # Rise Box Description
     289524cd-bd8a-4dc9-93bd-0306b0104145: 'Social Rectangle Box Button 02' # Social Rectangle Box Button 02
     306351ab-7b1d-43d4-8c69-6c1160fdd986: 'Hire Brands' # Hire Brands
     373873e6-ee68-4a10-831e-840fb827c65d: 'Comments Ref' # Comments Ref
@@ -474,6 +478,7 @@ meta:
     fc7a10a7-91d9-46ca-84f1-68f13df82034: 'Home Hero' # Home Hero
     fcd5380c-a280-4c8e-92ba-2a7644678c73: 'Footer NavLink' # Footer NavLink
     fce58561-e1df-4839-8d38-b3e5f92678b3: 'Centennial Box 01 Button Destination' # Centennial Box 01 Button Destination
+    fcf6db7f-0326-4aa8-9b89-fd96f9093cfe: 'Rise Box Image' # Rise Box Image
     fd8ea671-b13b-4e03-be04-4d5b832fda9c: 'Box 01 Button 01 Destination' # Box 01 Button 01 Destination
     feadaf77-d256-4017-bf90-55f9d9629d5e: 'Home Rectangle Box 02 Title' # Home Rectangle Box 02 Title
     ff0e94d2-22ed-48fd-ab27-ac8aeef557f3: 'Header Sub Nav' # Header Sub Nav

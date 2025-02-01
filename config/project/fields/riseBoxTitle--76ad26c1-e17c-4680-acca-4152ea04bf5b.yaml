@@ -1,0 +1,19 @@
+columnSuffix: pbcgsxyr
+contentColumnType: text
+fieldGroup: 9eec6558-84a3-4b7f-bb3c-cbf86af47042 # Home Boxes
+handle: riseBoxTitle
+instructions: 'Add the title for Rise page here'
+name: 'Rise Box Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

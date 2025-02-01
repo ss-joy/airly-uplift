@@ -382,6 +382,48 @@ fieldLayouts:
         name: 'Video slide'
         uid: d82ed3ae-1996-4d4c-b1d2-cf6e3ba7df3f
         userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 76ad26c1-e17c-4680-acca-4152ea04bf5b # Rise Box Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4e486cd0-f4b0-461e-96d0-6625cecb2ac7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 87739d42-1518-4d57-8036-1bc8465147c3 # Rise Box Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7dde65a3-de06-436d-8e70-ebfe2353a6ab
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: fcf6db7f-0326-4aa8-9b89-fd96f9093cfe # Rise Box Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3a88a5b5-cbbe-4cd6-8cd3-f11050df10ca
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Rise Page Box'
+        uid: 56c96de9-837c-4e9f-b907-d2a366170838
+        userCondition: null
 handle: home
 hasTitleField: false
 name: Home
