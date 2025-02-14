@@ -292,8 +292,31 @@
 
 
 
+        {# FAQ Section  #}
+        <div class="faq-section-container">
+            <h2>FAQs</h2>
+            <div class="accordions-container">
+                {% if entry.riseFaqSection %}
+                        {% for block in entry.riseFaqSection.all() %}
+                            {% if block.type == 'faq' %}
+                                <div class="single-accordion">
+                                    <p class="accordion-header-container">
+                                        <span class="accordion-header">{{ block.faqQuestions }}</span>
+                                        <img src="{{siteUrl}}/assets/logo/down-arrow.svg" alt="bottom arrow icon" class="accordion-arrow-icon"/>
+                                    </p>
+                                    <p class="accordion-content">
+                                        {{ block.faqAnswers }}
+                                    </p>
+                                </div>
+                            {% endif %}
+                        {% endfor %}
+                {% endif %}
+            </div>
 
-       
+        </div>
+
+
+        
          {# latest news part #}
         <div>
             {%
@@ -354,6 +377,24 @@
         if(path.includes('rise')){
             document.title = 'RISE';
         }
+
+
+
+
+        {# accordion handling code  #}
+        const accordions = document.querySelectorAll('.single-accordion');
+        accordions.forEach((accordion)=>{
+            const arrowIcon = accordion.querySelector('.accordion-arrow-icon');
+            const accordionContent = accordion.querySelector('.accordion-content');
+          
+            arrowIcon.addEventListener('click',()=>{
+                console.log('yo')
+                console.dir(accordionContent.classList)
+                console.log(accordionContent.classList.add)
+                accordionContent.classList.toggle('show-accordion-content')
+            })
+        })
+
 
 
 </script>
