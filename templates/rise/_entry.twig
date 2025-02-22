@@ -38,14 +38,14 @@
                         {% if entry.riseApplicationStatus == 1 %}
                             <a href="https://www.tfaforms.com/5151579" target="_blank" class="rise-page-application-opened-header">
                                 {% include "components/_primaryButton.twig" with {
-                                    name: 'APPLY',
+                                    name: entry.risePageButtonText,
                                     buttonWidth: "335px"
                                 } %}
                             </a>
                         {% else %}
                             <a href="#" target="_blank" class="rise-page-application-closed-header">
                                 {% include "components/_primaryButton.twig" with {
-                                    name: entry.risePageDisabledButtonText,
+                                    name: entry.risePageButtonText,
                                     buttonWidth: "335px"
                                 } %}
                             </a>
@@ -76,14 +76,14 @@
                         {% if entry.riseApplicationStatus == 1 %}
                             <a href="https://www.tfaforms.com/5151579" target="_blank">
                                 {% include "components/_primaryButton.twig" with {
-                                    name: 'APPLY',
+                                    name: entry.risePageButtonText,
                                     buttonWidth: "335px"
                                 } %}
                         </a>
                         {% else %}
                                 <a href="#" target="_blank" class="rise-page-application-closed-header">
                                     {% include "components/_primaryButton.twig" with {
-                                        name: entry.risePageDisabledButtonText,
+                                        name: entry.risePageButtonText,
                                         buttonWidth: "335px"
                                     } %}
                             </a>
@@ -139,7 +139,7 @@
                         title: entry.riseInfoBox1Title,
                         titleSmall: "null",
                         info: entry.riseInfoBox1Description,
-                        button: entry.risePageDisabledButtonText,
+                        button: entry.risePageButtonText,
                         position: "right",
                         herf: "#",
                         hash: "",
@@ -199,7 +199,7 @@
                         title: entry.riseInfoBox2Title,
                         titleSmall: "null",
                         info: entry.riseInfoBox2Description,
-                        button: entry.risePageDisabledButtonText,
+                        button: entry.risePageButtonText,
                         position: "right",
                         herf: "",
                         hash: "",
@@ -266,7 +266,7 @@
                         title: entry.riseInfoBox3Title,
                         titleSmall: "null",
                         info: entry.riseInfoBox3Description,
-                        button: entry.risePageDisabledButtonText,
+                        button: entry.risePageButtonText,
                         position: "right",
                         herf: "",
                         hash: "",
