@@ -1,4 +1,4 @@
-dateModified: 1738132564
+dateModified: 1740216938
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -113,7 +113,6 @@ meta:
     04ba9ce1-ad79-4826-ae9a-a9f175ad1305: 'Contact Right Box' # Contact Right Box
     4baa0dd4-7fdb-4abe-833b-35a84aaa530a: 'Service Table' # Service Table
     4c965511-7ca0-4f9c-83eb-2b8a7623f624: 'Centennial Box 02 Info' # Centennial Box 02 Info
-    4d742f78-e8e1-466c-87dd-199b5ace345e: 'Rise Page Disabled Button Text' # Rise Page Disabled Button Text
     4d8993e8-206c-48cc-80eb-9d3ca18abe21: 'Team Rec Button2 Link' # Team Rec Button2 Link
     4d415033-92b0-467c-b87d-74b1bc2e374b: 'Home Box 04 Info' # Home Box 04 Info
     5a83a74c-aee9-4a5d-8037-8cf77b5d5ddc: 'Rise Info box2 Image' # Rise Info box2 Image
@@ -174,6 +173,7 @@ meta:
     08e420ac-647a-4030-9faa-6c4a33d66669: 'Home Box 03 Title' # Home Box 03 Title
     8f4ce6a0-6a1e-424d-9afe-70fcdc0072a6: Centennial # Centennial
     8f21752b-5607-42a0-a9df-eaaf0c1727df: 'Grafitti Removal Service' # Grafitti Removal Service
+    8f237760-2105-4a01-b21c-774777872375: 'Rise Faq Section' # Rise Faq Section
     8faceb6a-fd2d-4057-868e-de0177b35785: 'History single Button Destination' # History single Button Destination
     08ffd6cf-30e7-479c-bf0e-c60cad0c1c5e: 'Secondary Button Destination' # Secondary Button Destination
     9a00ee99-5de4-48e5-9b4b-44defd086a59: ReportTitle # ReportTitle
@@ -272,6 +272,7 @@ meta:
     853bd307-abbb-4eac-9c46-8f3276b2e671: 'Footer Subsricbe Text' # Footer Subsricbe Text
     886b6f18-cc68-4c82-840f-de0e19bfbf9e: 'Hire Page Box03 Button' # Hire Page Box03 Button
     901f3752-1c3e-4975-9d6e-b88b6eda5a19: 'Trustee Comp' # Trustee Comp
+    923be0fc-5696-4244-bf99-994a2ea6c4d6: 'Faq Questions' # Faq Questions
     939e78c6-eeba-4dab-a1e6-15761852ede1: 'Career Opportunities' # Career Opportunities
     952b050e-0cdd-4794-9c96-03b186a50713: Partner # Partner
     981f4f88-bdad-43bb-ac0f-f90a71c317e8: 'Sub Smooth Scrolling' # Sub Smooth Scrolling
@@ -304,11 +305,13 @@ meta:
     9810f22f-e97f-4a1c-89b0-c1bb81460846: 'Show Modal' # Show Modal
     17582afd-cf80-4c0f-b5f5-14973854ce7f: 'Contact Us' # Contact Us
     030127d9-6701-440d-900a-9f197fa61427: 'Social Box' # Social Box
+    32654c0e-e23c-453f-b900-5804f4fdcd1b: Faq # Faq
     34624dbb-93bc-4807-830c-4d37753de2f8: 'Temporary And Event Staffing Grid5 Description' # Temporary And Event Staffing Grid5 Description
     34739c2f-b761-4831-85f8-618436a6dfe7: 'Partner Image Box 04' # Partner Image Box 04
     53301e92-340e-4d64-9a54-27f0fa5d3311: 'Wire Transfer Image' # Wire Transfer Image
     54182b8b-cadd-4f51-9811-2f86e96b712d: 'Home Box 02 Button' # Home Box 02 Button
     87739d42-1518-4d57-8036-1bc8465147c3: 'Rise Box Description' # Rise Box Description
+    89789e48-de2a-4dc6-8b1e-81aa9840441a: 'Faq Answers' # Faq Answers
     289524cd-bd8a-4dc9-93bd-0306b0104145: 'Social Rectangle Box Button 02' # Social Rectangle Box Button 02
     306351ab-7b1d-43d4-8c69-6c1160fdd986: 'Hire Brands' # Hire Brands
     373873e6-ee68-4a10-831e-840fb827c65d: 'Comments Ref' # Comments Ref
@@ -419,6 +422,7 @@ meta:
     d7e0e2a4-8fb9-4deb-930b-bcdb48efa054: '3rd Annual Empowerment Luncheon' # 3rd Annual Empowerment Luncheon
     d9acf1c3-6518-481f-90fa-167a0526d5a5: Donation # Donation
     d9e49ff4-17ff-4faa-bff9-e75e84543f90: 'Leadership Members' # Leadership Members
+    d57dd610-5954-4675-8657-91629ddd4136: 'Rise Page Button Text' # Rise Page Button Text
     d170e843-34ae-4689-8199-0418a60e2244: 'Partner Box01 Info' # Partner Box01 Info
     d344e85b-e4b7-4523-be45-8ca0f203a011: 'Our Partners Title' # Our Partners Title
     d568fa2a-7148-4a79-a2a4-3f4c7cb96cb5: 'History single Button Destination' # History single Button Destination
@@ -486,7 +490,7 @@ plugins:
   freeform:
     edition: express
     enabled: true
-    schemaVersion: 5.4.0
+    schemaVersion: 5.4.2
     settings:
       alertNotificationRecipients: null
       allowDashesInFieldHandles: false

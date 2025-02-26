@@ -1,0 +1,78 @@
+field: 8f237760-2105-4a01-b21c-774777872375 # Rise Faq Section
+fieldLayouts:
+  4c4f082d-1dce-427a-a94f-75a692eba100:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 923be0fc-5696-4244-bf99-994a2ea6c4d6 # Faq Questions
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 361ddea3-6d64-46b3-b9a3-87b6a801292f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 89789e48-de2a-4dc6-8b1e-81aa9840441a # Faq Answers
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d76cd907-73a9-4549-a12f-4bded24c36ab
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 144502f5-4577-4255-a58a-9de94ee93229
+        userCondition: null
+fields:
+  923be0fc-5696-4244-bf99-994a2ea6c4d6: # Faq Questions
+    columnSuffix: dsnbnlds
+    contentColumnType: text
+    fieldGroup: null
+    handle: faqQuestions
+    instructions: 'Add the Questions Here'
+    name: 'Faq Questions'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  89789e48-de2a-4dc6-8b1e-81aa9840441a: # Faq Answers
+    columnSuffix: gpdqkmkb
+    contentColumnType: text
+    fieldGroup: null
+    handle: faqAnswers
+    instructions: null
+    name: 'Faq Answers'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: faq
+name: Faq
+sortOrder: 1

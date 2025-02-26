@@ -75,13 +75,25 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 4d742f78-e8e1-466c-87dd-199b5ace345e # Rise Page Disabled Button Text
+            fieldUid: 4d742f78-e8e1-466c-87dd-199b5ace345e
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 8b00a0f8-09e6-47db-b604-481633490431
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d57dd610-5954-4675-8657-91629ddd4136 # Rise Page Button Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c6447635-bfe0-4b45-a2ae-ea275bde6021
             userCondition: null
             warning: null
             width: 100
@@ -231,6 +243,24 @@ fieldLayouts:
             width: 100
         name: 'Last Section'
         uid: d8e11d6f-dbb6-4464-baaa-f4f9041a9c1b
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8f237760-2105-4a01-b21c-774777872375 # Rise Faq Section
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 734df214-5212-4197-b0fa-207cab67b376
+            userCondition: null
+            warning: null
+            width: 100
+        name: FAQ
+        uid: 954e968a-e799-4508-87aa-2f4aa4496a0a
         userCondition: null
 handle: rise
 hasTitleField: true
