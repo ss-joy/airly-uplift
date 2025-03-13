@@ -1,0 +1,47 @@
+fieldLayouts:
+  e662d898-7348-47dc-945b-b45d38ec518c:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 20607135-0627-4c92-ac21-4447de66fd6a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: f4365a69-257e-4a01-bb37-514b6b75e69e
+        userCondition: null
+handle: upliftersGivingClub
+hasTitleField: false
+name: 'Uplifters Giving Club'
+section: 832f3722-6f73-4d07-a498-6389e3a07d60 # Uplifters Giving Club
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,4 +1,4 @@
-dateModified: 1740216938
+dateModified: 1741859832
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -267,6 +267,7 @@ meta:
     750d4973-aa95-40f3-8163-284e074e8a7f: 'Inside Table' # Inside Table
     806b0ed1-98f5-4932-8329-cd1d7d3a29cb: 'Leadership Photo' # Leadership Photo
     819c448a-fd2b-4725-8ac9-8980246df5e8: EventList # EventList
+    832f3722-6f73-4d07-a498-6389e3a07d60: 'Uplifters Giving Club' # Uplifters Giving Club
     851c5dec-c92a-4cd9-bcb2-97a0bd895821: 'Partner Box 04 Button' # Partner Box 04 Button
     0851ce6e-f55a-4791-adba-6c82c4785cf6: 'History single Image Button' # History single Image Button
     853bd307-abbb-4eac-9c46-8f3276b2e671: 'Footer Subsricbe Text' # Footer Subsricbe Text
@@ -471,6 +472,7 @@ meta:
     f246c7fa-4b98-49be-8dc0-46d10d6eab65: 'Rise Info box2 Title' # Rise Info box2 Title
     f296fc06-48c0-4d85-8360-516603f4dd81: 'Grafitti Removal Box1 Description' # Grafitti Removal Box1 Description
     f314a7e8-d5be-4674-aa14-d34b8f4ebf59: 'Public Works' # Public Works
+    f672d70b-c9cf-4e52-92ce-a6ef1b322f5f: 'Uplifters Giving Club' # Uplifters Giving Club
     f7615d69-6ce2-4dfe-943b-dd9457348c82: FooterAddress # FooterAddress
     f7681d5f-88ad-4530-8758-596eebb99a90: 'History Box 03 Info' # History Box 03 Info
     f8200fe8-ca16-4a95-b935-602eb8773a0f: 'News List Info ' # News List Info 
