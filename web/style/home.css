@@ -38,7 +38,6 @@
   position: relative;
   top: 15%;
   left: 10%;
-  max-width: 663px;
   padding-top: 12px;
   padding-left: 27px;
   padding-right: 26px;
@@ -444,7 +443,18 @@ line-height: 26px;
     }
   }
 
-
+@media screen and (min-width: 1200px) {
+  .Uplifterh2{
+    width: 554px;
+    height: auto;;
+    /* position: absolute; */
+    position: relative;
+    top: 9%;
+    left: 10%;
+    max-width: 663px;
+    overflow: hidden;
+  }
+}
 @media screen and (max-width: 1200px) {
     .topContainer {
         width: 450px;
