@@ -61,8 +61,9 @@ line-height: 26px;
 }
 .SingleBoxDescimpactnlist {
   color: #FFF;
+  margin-top: 0;
 margin-bottom: 0px;
-margin-top: 25px;
+margin-top: 0;
 text-align: center;
 font-family: Roboto;
 font-size: 18px;
@@ -504,7 +505,8 @@ line-height: 26px;
   .SingleBoxDescimpactnlist {
     color: #FFF;
   margin-bottom: 0px;
-  margin-top: 16px;
+  margin-top: 0;
+  
   text-align: center;
   font-family: Roboto;
   font-size: 16px;
@@ -666,10 +668,11 @@ width: 47%;
     .SingleBoxDescimpactnlist {
       color: #FFF;
     margin-bottom: 0px;
-    margin-top: 16px;
+    margin-top: 0px;
     text-align: center;
     font-family: Roboto;
     font-size: 16px;
+    margin-top: 0;
     font-style: normal;
     font-weight: 400;
     line-height: 26px;
