@@ -1,4 +1,4 @@
-dateModified: 1740216938
+dateModified: 1741897676
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -147,6 +147,7 @@ meta:
     7ad2d7f2-c981-4647-89bf-5a5067f85fcc: 'Primary Button Destination' # Primary Button Destination
     7b7c60a5-5f35-4538-b89c-5510825400ac: 'Event Button Title' # Event Button Title
     7b72b503-a4c0-42c7-9ac9-66f326f4750d: 'Public Works Support Three Title' # Public Works Support Three Title
+    7b19416c-0f45-4743-9490-f1044135d24f: 'Uplifters Giving Club' # Uplifters Giving Club
     7b93094d-15cd-47bc-b679-ba8dee54962e: 'Home Box 01 info' # Home Box 01 info
     7ba4cc47-b35b-4150-9391-a61617f993a5: 'Event Info' # Event Info
     7bb2facb-17a4-437d-a365-5b53426cd1e4: 'History Rectangle Sub Title 02' # History Rectangle Sub Title 02
@@ -367,6 +368,7 @@ meta:
     b5b4ab05-95f4-43eb-917b-e7f6cef2aa5a: 'Temporary And Event Staffing Grid1 Description' # Temporary And Event Staffing Grid1 Description
     b6f54746-70a7-40bd-8562-aeb8bcb859a1: 'Home Box 03 Button' # Home Box 03 Button
     b8d11bf2-896d-4371-ae36-88a0f1091e7d: 'Comments Text' # Comments Text
+    b16baa0a-b3ac-4bad-b210-4abfac1b4975: 'Uplifters Giving Club' # Uplifters Giving Club
     b32ef73a-4e09-4631-ad7b-50a8e06b2f2f: 'Comments Ref2' # Comments Ref2
     b70f5669-664a-452a-8f14-45108a70dea7: 'Stock Image' # Stock Image
     b190a03f-2447-4b6b-a0ac-b327939f3c68: 'Hire Page Table Title' # Hire Page Table Title

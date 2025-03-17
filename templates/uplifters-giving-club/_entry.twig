@@ -1,0 +1,146 @@
+{% extends "index.twig" %}
+{% set heroImage = '../../web/images/Rectangle Copy.png' %}
+
+{% block content %}
+<div id="content">
+
+    <div class="homeSLiderContainer">
+        <div class="homeSLider-uplifter">
+                <div class="leftContainer-uplifter"
+                style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                    <div class="Uplifterh2"><h2>Become an Uplifter!</h2>
+                    <h3>Join our Uplifters Monthly Giving Club</h3></div>
+                    
+                    <div class="topContainer-uplifter">
+                        <div class="topContainerTitle-Uplifter">
+                            <P>Our Uplifters Monthly Giving Club is a community of dedicated changemakers committed to uplifting lives year-round through monthly giving. Uplift  Northwest’s Uplifters help us provide individuals with job training, stable  employment opportunities, and pathways to self-sufficiency. From  empowering people to build better futures to addressing critical needs like housing and basic human services, our Uplifters are the steady foundation driving meaningful change in the Puget Sound region. Together, they ensure that hope, opportunity, and second chances are always within reach.</P>
+                        </div>
+                        <div class="buttondiv">
+                        <div class="topContainerButton">
+                        {% set primaryButtonDestination = "" %}
+                            <a 
+                                href="#" 
+                            >
+                                {%
+                                    include "components/_pb.twig" with {
+                                        name: "Become an Uplifter",
+                                        buttonWidth: ""
+                                    }
+                                %}
+                            </a>
+                            
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="leftContainer-mobile-uplifter" style="background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                ">
+                        <div class="Uplifterh2">
+                    <p>Join our Uplifters Monthly Giving Club</p></div>
+                    <div class="topContainer-mobile-uplifter" data-aos="fade-right" data-aos-duration="2000">
+                        <div class="topContainerTitle-mobile-uplifter">
+                            <P>Our Uplifters Monthly Giving Club is a community of dedicated changemakers committed to uplifting lives year-round through monthly giving. Uplift  Northwest’s Uplifters help us provide individuals with job training, stable  employment opportunities, and pathways to self-sufficiency. From  empowering people to build better futures to addressing critical needs like housing and basic human services, our Uplifters are the steady foundation driving meaningful change in the Puget Sound region. Together, they ensure that hope, opportunity, and second chances are always within reach.</P>
+                        </div>
+                        <div class="topContainerButton-mobile">
+                            <a href="#" >
+                                {%
+                                    include "components/_pb.twig" with {
+                                        name: "Become an Uplifter",
+                                        buttonWidth: ""
+                                        
+                                    }
+                                %}
+                            </a>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="rightContainer-uplifter">
+                    <img src="{{siteUrl}}assets/images/image 4.png" alt="Impact" class="image-uplifters">
+
+                </div>
+        </div>
+    </div>
+
+        <div id="Our-PandE">
+            {%
+                include "components/_titleBeltGreen.twig" with {
+                    title: "WHY GIVE MONTHLY?",
+                }
+            %}
+    </div>
+  
+    
+    
+    <div class="grid-container">
+            <div class="grid-item" style="background-color: #2F7A3E">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/users-medical.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3">
+                        CREATE COMMUNITY
+                    </p>
+                    <p class="SingleBoxDescimpactn3">
+                       When you become an Uplifter , you join a community of individuals passionate about providing second chances and access to living wage employment.
+                    </p>
+            </div>
+
+            <div class="grid-item" style="background-color: #005E2C">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/circle-info.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3">
+                        PROVIDE ONGOING SUPPORT
+                    </p>
+                    <p class="SingleBoxDescimpactn3">
+                       Your monthly gift helps us plan, budget more effectively, and provide critical funding for our programs year-round.
+                    </p>
+            </div>
+
+            <div class="grid-item" style="background-color: #4CAA49">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/hand-holding-heart.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3">
+                        ENJOY PERKS
+                    </p>
+                    <p class="SingleBoxDescimpactn3">
+                       As Uplifters, you become close partners in our work and are offered some unique opportunities to engage with us. Member perks include:
+                       <ul class="SingleBoxDescimpactnlist" >
+                        <li>Special Uplifters swag</li> <li>Invitations to exclusive events</li> <li>Recognition in our annual impact report</li>
+                        </ul>
+                    </p>
+            </div>
+            </div>
+    
+    <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+    <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+</div>
+{% endblock %}
