@@ -1,8 +1,8 @@
 {
   "require": {
-    "craftcms/cms": "4.14.10",
+    "craftcms/cms": "4.15.2",
     "craftcms/redactor": "3.1.0",
-    "solspace/craft-freeform": "5.9.16.1",
+    "solspace/craft-freeform": "5.10.10",
     "verbb/super-table": "3.0.15",
     "vlucas/phpdotenv": "^5.4.0",
     "xpertbot/craft-wheelform": "3.2.2"

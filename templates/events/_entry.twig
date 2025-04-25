@@ -67,6 +67,8 @@
                             ref: news.newsListRef,
                             info: news.newsListInfo, 
                             button: news.newsListButton,
+                            button2: news.newsListButton2,
+                            button2destination: news.newsListButton2Destination,
                             herf: news.url,
                             img: thubmnail.url,
                             buttonWidth: "240px"
@@ -87,7 +89,7 @@
                 &#8594;
             </button>
         </nav>
-
+        
         <div>
             {%
                 include "components/_newsRectangleBox.twig" with {
@@ -151,13 +153,13 @@
         let currentPage = 1;
 
         const disableButton = (button) => {
-        button.classList.add("disabled");
-        button.setAttribute("disabled", true);
-        };
+    button.classList.add("disabled");
+    button.setAttribute("disabled", true);
+};
 
         const enableButton = (button) => {
-        button.classList.remove("disabled");
-        button.removeAttribute("disabled");
+            button.classList.remove("disabled");
+            button.removeAttribute("disabled");
         };
 
         const handlePageButtonsStatus = () => {

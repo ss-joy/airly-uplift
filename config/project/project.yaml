@@ -1,4 +1,4 @@
-dateModified: 1741897676
+dateModified: 1745582797
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -115,6 +115,7 @@ meta:
     4c965511-7ca0-4f9c-83eb-2b8a7623f624: 'Centennial Box 02 Info' # Centennial Box 02 Info
     4d8993e8-206c-48cc-80eb-9d3ca18abe21: 'Team Rec Button2 Link' # Team Rec Button2 Link
     4d415033-92b0-467c-b87d-74b1bc2e374b: 'Home Box 04 Info' # Home Box 04 Info
+    04e96006-a802-4490-b141-6195a5c38907: 'News List Button2' # News List Button2
     5a83a74c-aee9-4a5d-8037-8cf77b5d5ddc: 'Rise Info box2 Image' # Rise Info box2 Image
     5a130dfa-3be0-42aa-bb25-de79fd5f82d3: 'Member Position' # Member Position
     5a718796-1959-4c09-9963-a7706bffce76: 'Centennial Box 01 Title' # Centennial Box 01 Title
@@ -206,6 +207,7 @@ meta:
     28f60481-569d-42a7-bbf3-84f0b5294037: Rise # Rise
     30fa358b-b5d4-4df2-9d90-870f23c7c62f: 'Events Image Hero' # Events Image Hero
     31acd6c7-3f2e-43d3-9967-ef43fb823ab4: 'Centennial Info' # Centennial Info
+    32bfc8bf-9efc-449c-b62a-28f04e60d389: 'News list Button2 destination' # News list Button2 destination
     32c03d41-331e-4100-8b9c-5ff8412332b3: Hire # Hire
     33ca0b91-f1a4-4ea8-81fb-52d20a3f48e4: 'Social Logo' # Social Logo
     37b78756-a808-483e-8bd6-7706d1ec7066: logo # logo
@@ -214,6 +216,7 @@ meta:
     39d824a7-2ae8-4e28-a207-2d642829fa8d: Footer # Footer
     43a14896-7af1-4848-8463-79cf19ad5e62: 'News Date' # News Date
     44ed565b-0eda-4e39-93b0-899e2d0a00ee: 'Seekers Button Enable' # Seekers Button Enable
+    47f660c7-dc20-407c-86f7-c4e5fb53e51a: our-pillars # our-pillars
     49f77e9b-a197-4225-88ad-9e8d64574722: 'Social Rectangle Box Title' # Social Rectangle Box Title
     51ca75d6-86c9-496f-b4df-c24d69847b04: 'Our Partners' # Our Partners
     61c27518-3b1e-4dce-a2d1-48d2924f6bc4: CommentsSliderPhoto # CommentsSliderPhoto
@@ -340,6 +343,7 @@ meta:
     64708998-b828-4d30-bff8-3d1e71f21d63: 'Rate Title 01' # Rate Title 01
     78428163-18d2-429c-ab72-7b737b9b8396: 'Grafitti Removal' # Grafitti Removal
     a0925602-0781-4ca9-a472-b11ab8dbc586: 'Contact Title' # Contact Title
+    a2d7055a-fba3-4544-a641-707ad14e3dda: our-pillars # our-pillars
     a5ee64c4-43de-41db-90c1-b38ef42915aa: 'Public Work Form Title' # Public Work Form Title
     a6efb5e5-c302-40b8-a9aa-002984fb1b14: 'Empowerment Luncheon' # Empowerment Luncheon
     a9f2279f-4db1-4643-b53e-a9c1f379e316: 'Footer Email PlaceHolder' # Footer Email PlaceHolder
@@ -842,7 +846,7 @@ system:
   edition: solo
   live: true
   name: uplift
-  schemaVersion: 4.5.3.0
+  schemaVersion: 4.15.0.0
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false

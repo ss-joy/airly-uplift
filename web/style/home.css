@@ -56,6 +56,54 @@ font-weight: 400;
 line-height: 26px;
 
 }
+.SingleBoxDescimpactn3ca {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3a {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3c {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3c {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
 ::marker{
   text-align: center;
 }
@@ -90,6 +138,10 @@ text-transform: uppercase;
   grid-template-columns: repeat(3, 1fr);
   display: grid;
 }
+.grid-container2 {
+  grid-template-columns: repeat(1, 1fr);
+  display: grid;
+}
 .Uplifterh2{
   width: 554px;
   height: auto;;
@@ -101,6 +153,16 @@ text-transform: uppercase;
   overflow: hidden;
 }
 .grid-item {
+  padding-left: 30px;
+  padding-top: 36px;
+  padding-right: 30px;
+  padding-bottom: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.grid-item2 {
   padding-left: 30px;
   padding-top: 36px;
   padding-right: 30px;
@@ -367,6 +429,10 @@ line-height: 26px;
       grid-template-columns: repeat(2, 1fr);
       justify-content: center;
     }
+    .grid-container2 {
+      grid-template-columns: repeat(2, 1fr);
+      justify-content: center;
+    }
     .grid-item {
       padding-left: 30px;
       padding-top: 60px;
@@ -375,6 +441,18 @@ line-height: 26px;
       display: flex;
       flex-direction: column;
       align-items: center;
+    
+    }
+    .grid-item2 {
+      padding-left: 30px;
+      padding-top: 20px;
+      padding-right: 30px;
+      padding-bottom: 20px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      min-height: 492px;
     
     }
    
@@ -415,6 +493,18 @@ line-height: 26px;
       font-weight: 400;
       line-height: 26px; /* 144.444% */
     }
+    .grid-item2 {
+      padding-left: 86px;
+      padding-top: 0px;
+      padding-right: 85px;
+      padding-bottom: 0px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      min-height: 552px;
+    
+    }
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -439,6 +529,30 @@ line-height: 26px;
       .boxPaddingRightWithCenteredText {
       gap: 30px;
     }
+    .SingleBoxDescimpactn3a {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    width: 364px;
+    }
+    .SingleBoxDescimpactn3c {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    width: 492px;
+    }
   
     
     .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
@@ -446,6 +560,10 @@ line-height: 26px;
     }
     .grid-container {
       grid-template-columns: repeat(3, 1fr);
+      display: grid;
+    }
+    .grid-container2 {
+      grid-template-columns: repeat(2, 1fr);
       display: grid;
     }
     .Uplifterh2{
@@ -499,6 +617,7 @@ line-height: 26px;
   line-height: 26px;
   
   }
+  
   ::marker{
     text-align: center;
   }
@@ -627,6 +746,11 @@ width: 47%;
       display: flex;
       flex-direction: column;
     }
+    .grid-container2 {
+      
+      display: flex;
+      flex-direction: column;
+    }
     .grid-item:nth-child(3) {
       grid-column: span 2; /* Makes the third item span both columns */
       grid-column: 1 / 3; /* Makes it span two columns */
@@ -651,6 +775,30 @@ width: 47%;
     }
     
     .SingleBoxDescimpactn3 {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    
+    }
+    .SingleBoxDescimpactn3a {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    
+    }
+    .SingleBoxDescimpactn3c {
       color: #FFF;
     margin-bottom: 0px;
     margin-top: 16px;
@@ -711,6 +859,16 @@ width: 47%;
       overflow: hidden;
     }
     .grid-item {
+      padding-left: 30px;
+      padding-top: 60px;
+      padding-right: 30px;
+      padding-bottom: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    
+    }
+    .grid-item2 {
       padding-left: 30px;
       padding-top: 60px;
       padding-right: 30px;

@@ -18,16 +18,24 @@
             </div>  
 
             <div class="newsButtons">  
-                {% if button is not empty %}  
+                {% if button is not empty %}
                     <a href="{{herf}}">  
                         {%  
                             include "components/_primaryButton.twig" with {  
-                                name: button,  
-                                buttonWidth: buttonWidth  
-                            }  
-                        %}  
-                    </a>  
-                {% endif %}  
+                            name: button,
+                            buttonWidth: buttonWidth
+                        } %}
+                    </a>
+                    {% endif %}
+                {% if button2 is not empty %}
+                <a href="{{button2destination}}" target="_blank" style="cursor: pointer;">
+                     
+                        {% include "components/_primaryButton.twig" with {
+                            name: button2,
+                            buttonWidth: buttonWidth
+                        } %}
+                    </a>
+                {% endif %} 
             </div>  
         </div>  
     </div>  

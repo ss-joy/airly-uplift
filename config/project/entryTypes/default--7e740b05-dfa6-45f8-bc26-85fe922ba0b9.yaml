@@ -117,6 +117,30 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 04e96006-a802-4490-b141-6195a5c38907 # News List Button2
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b5a88f2e-e436-4149-a235-e947a7d05e59
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 32bfc8bf-9efc-449c-b62a-28f04e60d389 # News list Button2 destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 39bc66c0-e4cd-4a04-bfbb-601a3bed6441
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 9c426ee3-b499-49b6-b873-a10afe01bc0c # newsDescription
             instructions: null
             label: null
