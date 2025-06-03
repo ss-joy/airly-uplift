@@ -1,0 +1,94 @@
+{% extends "index.twig" %}
+{% set heroImage = '../../web/images/Rectangle Copy.png' %}
+
+{% block content %}
+<div id="content">
+
+    
+
+        <div id="Our-PandE">
+            {%
+                include "components/_titleBeltimg.twig" with {
+                    title: "OUR PILLARS",
+                }
+            %}
+        </div>
+  
+    
+    
+    <div class="grid-container2">
+            <div class="grid-item2" style="background-color: #F2F2F2">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/user-plus.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3" style="color: #2F7A3E">
+                        Employment Social Enterprise (ESE)
+                    </p>
+                    <p class="SingleBoxDescimpactn3c" style="color: #2F7A3E">
+                       Our ESE initiative connects over 900 individuals with job prospects in 25 different industries through our network of over 165 employment partners. Participants benefit from on-the-job training and essential services such as transportation, and childcare, strategically designed to overcome obstacles to meaningful employment
+                    </p>
+            </div>
+
+            <div class="grid-item2" style="background-color: #4CAA49">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/book-open-reader.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3">
+                        Job Readiness
+                    </p>
+                    <p class="SingleBoxDescimpactn3ca">
+                       We provide job training, employment readiness workshops, monthly financial literacy classes, computer skills, and certifications, enabling progress toward living-wage careers. Our employment readiness program also features a new cohort model, RISE. 
+                      <br><br>
+
+                        RISE (Roadmap to Independent and Sustainable Employment): RISE provides employment preparedness training in a cohort model that fosters a sense of community and encourages peer to peer learning and support over the course of four weeks of training. Each participant receives digital skills training and employment readiness support through group instruction, as well as a personalized Individual Achievement Plan and individual career counseling.
+                    </p>
+            </div>
+            <div class="grid-item2" style="background-color: #2F7A3E">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/screwdriver-wrench.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3">
+                        Support Services
+                    </p>
+                    <p class="SingleBoxDescimpactn3a">
+                       Every individual seeking assistance through Uplift Northwest gains access to a wide array of services including assistance seeking emergency shelter and housing, eye care, meals, showers, hygiene supplies, case management, and support through our network of community partners. Our aim is to provide integrated and impactfulsupport services that foster personal growth, financial stability, and community engagement.
+                    </p>
+            </div>
+
+            <div class="grid-item2" style="background-color: #224E2A">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}assets/logo/users-gear.svg" alt="Impact" class="Logoimpact6">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn3">
+                        Workforce Empowerment Collective
+                    </p>
+                    <p class="SingleBoxDescimpactn3ca">
+                       At Uplift Northwest, we believe that empowering individuals through workforce development is essential to ending homelessness. This requires a united, cross-sector effort. As a community hub, we convene allied service providers, local businesses, government leaders, and community institutions to collaborate on innovative ideas. Together, we cultivate a cohesive service network that not only addresses immediate needs but also builds pathways to economic stability, preventing the conditions that lead to homelessness and fostering a stronger, more equitable community.
+                    </p>
+            </div>
+            </div>
+            </div>
+            
+    
+    <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+    <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+</div>
+{% endblock %}

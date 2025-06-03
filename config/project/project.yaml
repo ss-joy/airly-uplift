@@ -1,4 +1,4 @@
-dateModified: 1741859832
+dateModified: 1744696779
 email:
   fromEmail: craftmail@upliftnw.org
   fromName: 'UpliftNW Craft Email'
@@ -143,6 +143,7 @@ meta:
     6f8d511b-7e31-43ab-ab97-dad727101136: 'Temporary And Event Staffing Last Box Image' # Temporary And Event Staffing Last Box Image
     6f61b66f-f8f8-488e-8482-5c6b9613a35a: 'Rate 01' # Rate 01
     6fb5188e-8e17-440a-a6b3-b35867cd3ac5: 'Department Color' # Department Color
+    6fd8b29d-c727-45c6-8bb8-c059d0a47354: 'Our Pillars' # Our Pillars
     6fd95216-984a-4afa-b7a2-a919412c5969: 'Sub Nav Destination' # Sub Nav Destination
     7ad2d7f2-c981-4647-89bf-5a5067f85fcc: 'Primary Button Destination' # Primary Button Destination
     7b7c60a5-5f35-4538-b89c-5510825400ac: 'Event Button Title' # Event Button Title
@@ -187,6 +188,7 @@ meta:
     9c818102-bcf4-4bce-acb5-c60090aea66c: 'Centennial Box 01 Info' # Centennial Box 01 Info
     9ca55757-036c-46ce-b235-1161b078fe5c: 'Work Order' # Work Order
     9d49baae-3461-4746-8728-cdddd4c35363: 'History Box Image 01' # History Box Image 01
+    9dc7e1b3-7dbe-4ee7-af2c-0d3db0261d12: 'Our Pillars' # Our Pillars
     09ebfc6d-aa57-4ccc-91d0-1791afc608a1: 'Under Department' # Under Department
     9eec6558-84a3-4b7f-bb3c-cbf86af47042: 'Home Boxes' # Home Boxes
     9f597737-cb2f-46b1-b5e8-4fbfdcecf412: 'Partner Box03 Info' # Partner Box03 Info
@@ -335,6 +337,7 @@ meta:
     9177203b-09ba-4169-9b9e-5cca9925ebf4: Partner # Partner
     15673580-6aa9-430e-86fe-9c382df63592: 'Rise Info box2 Description' # Rise Info box2 Description
     15716787-f9fa-4ff2-ac27-f7effcf98344: 'Centennial Hero Image' # Centennial Hero Image
+    15990443-89b1-41ba-83ff-442f9f1c9a4c: impact24 # impact24
     16424705-5166-446e-bd45-7d477740b584: 'Temporary And Event Staffing Last Box Title' # Temporary And Event Staffing Last Box Title
     40484071-c6ac-4426-8ab4-348059c3d9a0: 'Public Works Support Two Title' # Public Works Support Two Title
     64708998-b828-4d30-bff8-3d1e71f21d63: 'Rate Title 01' # Rate Title 01
@@ -424,6 +427,7 @@ meta:
     d9acf1c3-6518-481f-90fa-167a0526d5a5: Donation # Donation
     d9e49ff4-17ff-4faa-bff9-e75e84543f90: 'Leadership Members' # Leadership Members
     d57dd610-5954-4675-8657-91629ddd4136: 'Rise Page Button Text' # Rise Page Button Text
+    d125ccb6-cb1e-4a7f-9750-88135e1350d4: impact24 # impact24
     d170e843-34ae-4689-8199-0418a60e2244: 'Partner Box01 Info' # Partner Box01 Info
     d344e85b-e4b7-4523-be45-8ca0f203a011: 'Our Partners Title' # Our Partners Title
     d568fa2a-7148-4a79-a2a4-3f4c7cb96cb5: 'History single Button Destination' # History single Button Destination

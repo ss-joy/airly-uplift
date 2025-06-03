@@ -28,6 +28,17 @@
     padding-bottom: 65px;
     border: 1px solid rgba(34, 174, 73, 0.21);;
 }
+.titleBeltImg {
+    width: 100%;
+    height: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+    border: 0px solid rgba(34, 174, 73, 0.21);;
+}
+
+
 .titleBeltGreen a{
     font-family: var( --font-family-roboto);
     font-style: normal;
@@ -39,6 +50,19 @@
     letter-spacing: 2px;
     text-transform: uppercase;
     color: #114F29;
+    text-decoration: none;
+}
+.titleBeltImg a{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    /* identical to box height, or 117% */
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFF;
     text-decoration: none;
 }
 
@@ -80,7 +104,24 @@
         letter-spacing: 2px;
         text-transform: uppercase;
     }
+    .titleBeltImg a{
+        font-family: var( --font-family-roboto);
+        color: #FFF;
+        font-size: 35px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 56px; /* 160% */
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
     .titleBeltGreen {
+        height: auto;
+        padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    }
+    .titleBeltImg {
         height: auto;
         padding-left: 12px;
     padding-right: 12px;
@@ -101,7 +142,26 @@
         letter-spacing: 1px;
         text-transform: uppercase;
     }
+    .titleBeltImg a{
+        font-family: var( --font-family-roboto);
+        color: #FFF;
+
+        font-family: Roboto;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 56px; /* 200% */
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
     .titleBeltGreen {
+        height: auto;
+        padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    }
+    .titleBeltImg {
         height: auto;
         padding-left: 12px;
     padding-right: 12px;
@@ -132,7 +192,24 @@
         letter-spacing: 1px;
         text-transform: uppercase;
     }
+    .titleBeltImg a {
+        font-family: var( --font-family-roboto);
+        color: #FFF;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 56px; /* 200% */
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
     .titleBeltGreen {
+        height: auto;
+        padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    }
+    .titleBeltImg {
         height: auto;
         padding-left: 12px;
     padding-right: 12px;

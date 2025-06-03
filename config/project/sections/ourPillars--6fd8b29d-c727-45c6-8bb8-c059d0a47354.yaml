@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: ourPillars
+name: 'Our Pillars'
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: 'Our pillers\_entry.twig'
+    uriFormat: our-pillars
+type: single

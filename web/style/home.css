@@ -17,13 +17,13 @@
   justify-content: space-between;
 }
 .topContainer {
-    width: 420px;
+    width: 632px;
     height: auto;
     background: #22AE49;
     /* position: absolute; */
     position: relative;
     top: 24%;
-    left: 30%;
+    left: 20%;
     padding-top: 12px;
     padding-left: 47px;
     padding-right: 34px;
@@ -45,6 +45,54 @@
   overflow: hidden;
 }
 .SingleBoxDescimpactn3 {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3ca {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3a {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3c {
+  color: #FFF;
+margin-bottom: 0px;
+margin-top: 25px;
+text-align: center;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+
+}
+.SingleBoxDescimpactn3c {
   color: #FFF;
 margin-bottom: 0px;
 margin-top: 25px;
@@ -90,6 +138,10 @@ text-transform: uppercase;
   grid-template-columns: repeat(3, 1fr);
   display: grid;
 }
+.grid-container2 {
+  grid-template-columns: repeat(1, 1fr);
+  display: grid;
+}
 .Uplifterh2{
   width: 554px;
   height: auto;;
@@ -101,6 +153,16 @@ text-transform: uppercase;
   overflow: hidden;
 }
 .grid-item {
+  padding-left: 30px;
+  padding-top: 36px;
+  padding-right: 30px;
+  padding-bottom: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.grid-item2 {
   padding-left: 30px;
   padding-top: 36px;
   padding-right: 30px;
@@ -322,6 +384,17 @@ line-height: 26px;
       p:nth-of-type(1) {
       margin-bottom: 28px;
     }
+    .topContainer {
+      width: 502px;
+      max-width: none;
+  }
+  .leftContainer{
+    width: 50%;
+  }
+  .rightContainer{
+    width: 50%;
+  }
+  
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -367,6 +440,10 @@ line-height: 26px;
       grid-template-columns: repeat(2, 1fr);
       justify-content: center;
     }
+    .grid-container2 {
+      grid-template-columns: repeat(2, 1fr);
+      justify-content: center;
+    }
     .grid-item {
       padding-left: 30px;
       padding-top: 60px;
@@ -375,6 +452,18 @@ line-height: 26px;
       display: flex;
       flex-direction: column;
       align-items: center;
+    
+    }
+    .grid-item2 {
+      padding-left: 30px;
+      padding-top: 20px;
+      padding-right: 30px;
+      padding-bottom: 20px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      min-height: 492px;
     
     }
    
@@ -406,6 +495,12 @@ line-height: 26px;
       margin: 0;
       margin-bottom: 16px;
     }
+    .leftContainer{
+      width: 30%;
+    }
+    .rightContainer{
+      width: 70%;
+    }
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -414,6 +509,18 @@ line-height: 26px;
       font-size: 18px;
       font-weight: 400;
       line-height: 26px; /* 144.444% */
+    }
+    .grid-item2 {
+      padding-left: 86px;
+      padding-top: 0px;
+      padding-right: 85px;
+      padding-bottom: 0px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      min-height: 552px;
+    
     }
   
     .riseOverviewSectionInHomePage
@@ -425,6 +532,11 @@ line-height: 26px;
       padding-left: 80px;
       padding-right: 80px;
     }
+    .topContainer {
+      width: 502px;
+      left: 30%;
+      max-width: none;
+  }
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -439,6 +551,30 @@ line-height: 26px;
       .boxPaddingRightWithCenteredText {
       gap: 30px;
     }
+    .SingleBoxDescimpactn3a {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    width: 364px;
+    }
+    .SingleBoxDescimpactn3c {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    width: 492px;
+    }
   
     
     .riseOverviewSectionInHomePage .boxContainer:nth-of-type(2) div a button {
@@ -446,6 +582,10 @@ line-height: 26px;
     }
     .grid-container {
       grid-template-columns: repeat(3, 1fr);
+      display: grid;
+    }
+    .grid-container2 {
+      grid-template-columns: repeat(2, 1fr);
       display: grid;
     }
     .Uplifterh2{
@@ -473,9 +613,7 @@ line-height: 26px;
   }
 }
 @media screen and (max-width: 1200px) {
-    .topContainer {
-        width: 450px;
-    }
+    
     .leftContainer-mobile-uplifter {
       display: block;
       display: flex;
@@ -499,6 +637,7 @@ line-height: 26px;
   line-height: 26px;
   
   }
+  
   ::marker{
     text-align: center;
   }
@@ -610,9 +749,7 @@ width: 47%;
     
 }
 @media screen and (max-width: 900px) {
-    .topContainer {
-        width: 350px;
-    }
+    
 }
 @media screen and (max-width: 767px) {
     .box3MobileSwap{
@@ -623,6 +760,11 @@ width: 47%;
         flex-direction: column-reverse;
     }
     .grid-container {
+      
+      display: flex;
+      flex-direction: column;
+    }
+    .grid-container2 {
       
       display: flex;
       flex-direction: column;
@@ -651,6 +793,30 @@ width: 47%;
     }
     
     .SingleBoxDescimpactn3 {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    
+    }
+    .SingleBoxDescimpactn3a {
+      color: #FFF;
+    margin-bottom: 0px;
+    margin-top: 16px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    
+    }
+    .SingleBoxDescimpactn3c {
       color: #FFF;
     margin-bottom: 0px;
     margin-top: 16px;
@@ -720,6 +886,16 @@ width: 47%;
       align-items: center;
     
     }
+    .grid-item2 {
+      padding-left: 30px;
+      padding-top: 60px;
+      padding-right: 30px;
+      padding-bottom: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    
+    }
     .SingleBoxTitleimpactn3 {
       color: #FFF;
     margin-bottom: 0;
@@ -743,7 +919,7 @@ width: 47%;
 @media screen and (max-width: 550px) {
     .homeSLider {
         display: flex;
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
     .leftContainer {
         display: none;

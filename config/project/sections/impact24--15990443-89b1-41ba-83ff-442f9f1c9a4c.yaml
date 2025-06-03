@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: impact24
+name: impact24
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: impact24\_entry.twig
+    uriFormat: impact-report-24
+type: single
