@@ -1,0 +1,14 @@
+columnSuffix: vfgcnojn
+contentColumnType: string(255)
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About us
+handle: box01Button01Destination
+instructions: 'History Box 01 Button 01'
+name: 'Box 01 Button 01 Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

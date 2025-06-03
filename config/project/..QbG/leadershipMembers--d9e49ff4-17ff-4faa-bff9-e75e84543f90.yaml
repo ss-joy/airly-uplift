@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 6a521f74-bc1d-4abf-a8a4-2a040bf021e5 # About -> Meet Our Team
+handle: leadershipMembers
+instructions: 'About -> Meet Our Team page -> Leadership Team Members'
+name: 'Leadership Members'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_leadershipmembers}}'
+  maxBlocks: null
+  minBlocks: 1
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

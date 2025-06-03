@@ -1,0 +1,371 @@
+fieldLayouts:
+  c752239c-e6c7-47f4-9f31-d3582941ede1:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 621f07fa-14ee-42c1-b053-540f8bb9430b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3f24c59b-254e-4bd8-ad19-78aab8c9a7b0
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c6c121e1-5592-4eb3-a65b-2b50408fdc4f # Public Works Main Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f22b428a-1413-4c7f-810b-6f60d25d165e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b8764933-a14a-4970-94e7-7b2bd50e17ff # Public Words Main Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c649e545-ed62-4f9c-a4a4-021ca451bafc
+            userCondition: null
+            warning: null
+            width: 100
+        name: Hero
+        uid: e97b537a-6ad5-48e3-b4cc-ad1b2d05105c
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 2fb5c490-3e51-48d2-93ff-6c8051056360 # Public Works Litter Service Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 197fb324-69c5-41f6-8043-cb01258ec93b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d3d42921-4b8e-4a64-998f-72d5c63be8de # Public Works Litter Service Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dc5c7eaf-d6cd-4a68-a468-bd4b0fbf3569
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 645a5534-44bc-49e4-a83b-7442c5eba1d5 # Public Works Litter Service Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7171bf01-df84-4123-985a-9eb6abac0b8d
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Litter Service'
+        uid: ec8b6058-cc22-4996-8e1e-6ad88da631cf
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c84e1ab3-d8c9-4215-851e-292748213d95 # Public Works Service One Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d0d95ebb-c10f-4bb4-a33e-a82b581563c0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5fdbcf81-b00f-4223-b77e-4b9a7402a315 # Public Works Service One Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 57e0fa70-9d32-4ccf-8c24-89b39981bba9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d9269611-9f28-461e-b0f4-691ad12c61d2 # Public Works Service Two Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 999692a2-d141-4098-8a88-b70c35561a42
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 221a9836-5146-43bd-a0a0-c68d1d79c9ee # Public Works Service Two Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4c0932da-d829-4b4c-9ed5-0539f4d13219
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0e5c7859-eb31-40cc-8cdf-1b8b1ea7abb3 # Public Works Service Three Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4bcd5b92-5302-4865-bcb8-fb367b575ed4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2e6ae43e-5d9a-4444-8231-65ae69323901 # Public Works Service Three Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3d307ccf-e136-4a1a-8421-4346b0c11ff5
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Services grid info'
+        uid: ee089ceb-8930-419c-9806-320f438d4687
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 5e218965-f885-495b-9afb-1bb9e36656d1 # Public Works Support One Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b1a56cab-a5b1-4414-bc8f-d95fcd43ba4c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: bb265bfb-5bf8-4a18-8b63-3b46f58b98a5 # Public Works Support One Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2a4a064f-9fea-4de0-ba31-f393b98dd922
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 40484071-c6ac-4426-8ab4-348059c3d9a0 # Public Works Support Two Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 870fa3ee-4c9e-4580-81a8-e4418a527f53
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e28f3f8c-df11-4e7f-ac72-0548a0fdd188 # Public Works Support Two Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2f292f7f-fdfb-411c-ac2c-4813aa58b9fc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7b72b503-a4c0-42c7-9ac9-66f326f4750d # Public Works Support Three Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 813923c2-59b7-4406-adec-6ede055fc3fe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6c7ac651-2b0f-44a2-a4a3-76a677976dec # Public Works Support Three Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 14945359-a1e1-428e-bd0c-4745342c46a8
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Supports Grid'
+        uid: 205a5173-88a9-4d76-a3e3-f7ac92148b08
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c51180b5-02d0-4887-917d-c717ff889b8f # Public Works Mobile Hygiene Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 94cabeb9-960c-465c-8ffe-328c29ec940b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: aaa08d78-443a-408f-9308-eef83db947ec # Public Works Mobile Hygiene Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 453b3e77-e54e-43c7-bee0-c6258be7baec
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c9f244c5-ad4d-4858-b2c6-b7281b27102e # Public Works Mobile Hygiene Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 086cf1d6-be13-47b9-9d33-3b6156f7f420
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Hygiene Unit'
+        uid: c9a37c92-5d83-4fd2-ab8a-9d4333f87afe
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 12ac481d-ddc0-4c19-bfe2-f14ba0aff007 # Public Works Center Large Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17cfdb97-1f30-482f-8940-51a14eec1834
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Center Image'
+        uid: 003f6016-a75e-44be-bee2-8c1d552f8d05
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: a5ee64c4-43de-41db-90c1-b38ef42915aa # Public Work Form Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 514b15d4-53a0-4523-bbf5-db2615e63bb9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Form
+        uid: 26b2e590-80bb-4f2b-b448-6036c1a63bdd
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8ada25cd-a9db-4c71-b5d8-f8f97cdeb2d6 # Public Works Image Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8f72ed01-d67f-4759-b95b-9b4635658581
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Image Slider'
+        uid: 53ad97dd-0f5b-40d3-9411-5948575228e3
+        userCondition: null
+handle: publicWorks
+hasTitleField: true
+name: 'Public Works'
+section: 6e65dcf9-7d94-4e29-b476-9e4ef69500e4 # Public Works
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,0 +1,19 @@
+columnSuffix: oppsrvlw
+contentColumnType: text
+fieldGroup: 2f825bac-85fa-47f3-9b38-03e64e2a9599 # Rise
+handle: risePageButtonText
+instructions: 'Add the text to be displayed on the rise page buttons'
+name: 'Rise Page Button Text'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

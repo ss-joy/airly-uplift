@@ -1,0 +1,27 @@
+columnSuffix: gkuvbdem
+contentColumnType: text
+fieldGroup: 6a521f74-bc1d-4abf-a8a4-2a040bf021e5 # About -> Meet Our Team
+handle: teamRecInfo
+instructions: 'Meet our team page -> REtangle box info'
+name: 'Team Rec Info'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

@@ -1,0 +1,19 @@
+columnSuffix: wtqrjnre
+contentColumnType: text
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About us
+handle: historyRectangleSubTitle01
+instructions: 'History -> Rectangle Box -> Sub Title 01'
+name: 'History Rectangle Sub Title 01'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

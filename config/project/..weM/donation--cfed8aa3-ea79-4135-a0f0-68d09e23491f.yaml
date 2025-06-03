@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: donation
+name: Donation
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: donation/_entry.twig
+    uriFormat: donation
+type: single

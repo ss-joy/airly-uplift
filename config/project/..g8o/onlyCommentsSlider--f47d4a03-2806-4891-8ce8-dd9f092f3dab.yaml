@@ -1,0 +1,24 @@
+fieldLayouts:
+  9da50985-16d3-47ef-a543-3057c7b4db4a:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 1d842401-63e5-4a7a-8952-65c99c65debf # Only Comments Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e7ac0681-c2a6-47ea-a19b-b202a37690c9
+            userCondition: null
+            warning: null
+            width: 100
+        name: slider
+        uid: 3cff91cd-bda0-44ad-8532-9eb20f61c5eb
+        userCondition: null
+handle: onlyCommentsSlider
+name: 'Only Comments slider'
+sortOrder: 7

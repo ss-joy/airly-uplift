@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: events
+name: Events
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: events\_entry.twig
+    uriFormat: events
+type: single

@@ -1,0 +1,129 @@
+field: bfdef1a6-3401-475d-9662-4c1648be29ca # Staff Members
+fieldLayouts:
+  1b58a1fa-cbab-475f-b80d-f3853fc08edc:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: b0095f96-f629-40d0-a026-a200fba76a1a # Staff Photo
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: af6e9a2e-ba72-4ef5-a740-e6064c3e5fa4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d2d32490-9812-427d-a19b-e2b2cc752e74 # Staff Name
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e107b34b-dda3-4af3-b495-edffe3f68f5d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b2515767-b10a-49ba-aef9-62ae3c1716bc # Staff Position
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0a562f64-bb45-4e2b-9ca4-586e93717752
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: dfd401c9-1d2f-44b2-aa37-f7d6c58e05ca
+        userCondition: null
+fields:
+  b0095f96-f629-40d0-a026-a200fba76a1a: # Staff Photo
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: staffPhoto
+    instructions: 'Staff Photo'
+    name: 'Staff Photo'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:aec96b4e-7e90-4502-8841-49b3168414f8' # team
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: false
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:aec96b4e-7e90-4502-8841-49b3168414f8' # team
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  b2515767-b10a-49ba-aef9-62ae3c1716bc: # Staff Position
+    columnSuffix: zhcjsxnx
+    contentColumnType: text
+    fieldGroup: null
+    handle: staffPosition
+    instructions: 'Staff Position'
+    name: 'Staff Position'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  d2d32490-9812-427d-a19b-e2b2cc752e74: # Staff Name
+    columnSuffix: zjjvfunn
+    contentColumnType: text
+    fieldGroup: null
+    handle: staffName
+    instructions: 'Staff Name'
+    name: 'Staff Name'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: staffMember
+name: 'Staff Member'
+sortOrder: 1

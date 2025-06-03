@@ -1,0 +1,14 @@
+columnSuffix: pnmlfacp
+contentColumnType: string(255)
+fieldGroup: 0db42896-73e5-4781-8726-c731712c3e81 # Job seeker
+handle: seekersButtonLink
+instructions: 'Seekers -> Button destination'
+name: 'Seekers Button Link'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

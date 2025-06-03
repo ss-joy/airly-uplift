@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 9eec6558-84a3-4b7f-bb3c-cbf86af47042 # Home Boxes
+handle: homeCommentsSlider
+instructions: 'Home page -> Commenst slider'
+name: 'Home Comments Slider'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_homecommentsslider}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

@@ -1,0 +1,27 @@
+columnSuffix: nnnmkocr
+contentColumnType: text
+fieldGroup: f99732b5-6621-46d9-883b-691222da7c05 # About -> centennial
+handle: centennialInfo
+instructions: 'About -> Centennial -> Info'
+name: 'Centennial Info'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

@@ -1,0 +1,27 @@
+columnSuffix: tpxjqymq
+contentColumnType: text
+fieldGroup: c4b347bb-2ca5-4d85-9b5f-b3a433db3698 # About us
+handle: historyBox01Info
+instructions: 'History -> Box 01 -> Info'
+name: 'History Box 01 Info'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

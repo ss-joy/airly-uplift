@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: bloglist
+name: BlogList
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: blogList\_entry.twig
+    uriFormat: 'bloglist/{slug}'
+type: channel

@@ -1,0 +1,14 @@
+columnSuffix: mqukqxti
+contentColumnType: string(255)
+fieldGroup: 952b050e-0cdd-4794-9c96-03b186a50713 # Partner
+handle: partnerBox02ButtonDestination
+instructions: 'Button destination'
+name: 'partner Box02 Button Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

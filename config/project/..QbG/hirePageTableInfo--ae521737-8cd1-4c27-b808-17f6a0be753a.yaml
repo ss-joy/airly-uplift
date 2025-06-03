@@ -1,0 +1,19 @@
+columnSuffix: gbrghbib
+contentColumnType: text
+fieldGroup: 698ff88e-c47a-4f27-bbcc-818ad839b699 # Hire Page Table
+handle: hirePageTableInfo
+instructions: 'Hire Page Table Info'
+name: 'Hire Page Table Info'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

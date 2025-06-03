@@ -1,0 +1,31 @@
+columnSuffix: vfpvrzca
+contentColumnType: text
+fieldGroup: 9eec6558-84a3-4b7f-bb3c-cbf86af47042 # Home Boxes
+handle: riseBoxDescription
+instructions: 'Add the description for the rise box here'
+name: 'Rise Box Description'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes:
+    - aec96b4e-7e90-4502-8841-49b3168414f8 # team
+    - 8657a27e-96f1-4acc-ba52-8e092eaa3722 # partner
+    - e77f1a07-109b-47ea-abc2-ff7fc0505a16 # newspost
+    - 37b78756-a808-483e-8bd6-7706d1ec7066 # logo
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

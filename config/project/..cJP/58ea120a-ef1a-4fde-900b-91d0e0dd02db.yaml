@@ -1,0 +1,253 @@
+changedFieldIndicator: 514836668
+field: 09ebfc6d-aa57-4ccc-91d0-1791afc608a1 # Under Department
+fieldLayouts:
+  a45f324a-8a52-4724-84b6-e5c670de33fa:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7df49982-0fe0-484c-ac45-fc6aeb146816 # Member Photo
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 95b31256-2d04-4b0a-afe9-b5c5f4db4bdd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3fb85d3f-0f62-41f3-994f-d6216f2b798a # Member Name
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f25f5c9a-917f-4b1b-bd2b-fed1f0af3ec8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5a130dfa-3be0-42aa-bb25-de79fd5f82d3 # Member Position
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 95a6bdb3-ee6b-4ffc-8ebd-ef9e8e3f6ca5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3c4c3cf3-8bfc-4b50-8fd7-0a88c2de97e8 # Member Comp
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 85cce25e-42c0-47bd-b7a6-81d58cb9641e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f6c11210-eeba-4a2f-8e0e-911d9edc5e3f # Member Mail
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8d8e65b6-8326-4d2d-a52c-22296697c3dc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5f3c6320-6e96-43cd-9406-fe8143be5509 # Member LinkedIn
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ca112663-7a74-4a33-bd4f-809c0c1ed2ab
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: a72c376f-33aa-43a1-84bb-2ca18536e812 # Member Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 02ed4cd5-6b4f-4792-9c95-aa6d3163f7b1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3f7df208-a5f2-4aa8-923d-9d787426a4e1
+        userCondition: null
+fields:
+  3c4c3cf3-8bfc-4b50-8fd7-0a88c2de97e8: # Member Comp
+    columnSuffix: jvxuzzhz
+    contentColumnType: text
+    fieldGroup: null
+    handle: memberComp
+    instructions: 'Comp of the member'
+    name: 'Member Comp'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  3fb85d3f-0f62-41f3-994f-d6216f2b798a: # Member Name
+    columnSuffix: ibsekwvc
+    contentColumnType: text
+    fieldGroup: null
+    handle: memberName
+    instructions: 'Name of the member'
+    name: 'Member Name'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  5a130dfa-3be0-42aa-bb25-de79fd5f82d3: # Member Position
+    columnSuffix: yleaxatv
+    contentColumnType: text
+    fieldGroup: null
+    handle: memberPosition
+    instructions: "Position of the member\r\n"
+    name: 'Member Position'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  5f3c6320-6e96-43cd-9406-fe8143be5509: # Member LinkedIn
+    columnSuffix: orrxycrv
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: memberLinkedin
+    instructions: 'LinkedIn of the member'
+    name: 'Member LinkedIn'
+    searchable: false
+    settings:
+      maxLength: 255
+      types:
+        - url
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
+  7df49982-0fe0-484c-ac45-fc6aeb146816: # Member Photo
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: memberPhoto
+    instructions: 'Photo of the member'
+    name: 'Member Photo'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:aec96b4e-7e90-4502-8841-49b3168414f8' # team
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:aec96b4e-7e90-4502-8841-49b3168414f8' # team
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  a72c376f-33aa-43a1-84bb-2ca18536e812: # Member Description
+    columnSuffix: zwkiqtdd
+    contentColumnType: text
+    fieldGroup: null
+    handle: memberDescription
+    instructions: 'Description of the member'
+    name: 'Member Description'
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes:
+        - bb4cfb66-1f7e-4de0-8d20-8c1398276184 # image
+        - aec96b4e-7e90-4502-8841-49b3168414f8 # team
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  f6c11210-eeba-4a2f-8e0e-911d9edc5e3f: # Member Mail
+    columnSuffix: axvtvdwh
+    contentColumnType: string
+    fieldGroup: null
+    handle: memberMail
+    instructions: 'Email of the member'
+    name: 'Member Mail'
+    searchable: false
+    settings:
+      placeholder: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Email

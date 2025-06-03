@@ -1,0 +1,108 @@
+changedFieldIndicator: null
+field: 750d4973-aa95-40f3-8163-284e074e8a7f # Inside Table
+fieldLayouts:
+  6a7582a9-df42-42fd-b3fc-eb7d7b095619:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 4baa0dd4-7fdb-4abe-833b-35a84aaa530a # Service Table
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1f6a750a-c4ce-492a-aca1-fbe380ae4262
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6f61b66f-f8f8-488e-8482-5c6b9613a35a # Rate 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 375a780e-c9f3-47f0-9c56-b83c8aa6e125
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1e2f96b4-dc67-488c-ae97-b83191ef1294 # Rate 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1514e7b2-a9e6-460f-91ad-1649b95ea428
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 2fd33880-c629-4ff7-b35d-93f7aeaca94b
+        userCondition: null
+fields:
+  1e2f96b4-dc67-488c-ae97-b83191ef1294: # Rate 02
+    columnSuffix: qlxenzet
+    contentColumnType: text
+    fieldGroup: null
+    handle: rate02
+    instructions: 'Inside Table -> Rate 02'
+    name: 'Rate 02'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  4baa0dd4-7fdb-4abe-833b-35a84aaa530a: # Service Table
+    columnSuffix: cfvnmxia
+    contentColumnType: text
+    fieldGroup: null
+    handle: serviceTable
+    instructions: 'Service Title'
+    name: 'Service Table'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  6f61b66f-f8f8-488e-8482-5c6b9613a35a: # Rate 01
+    columnSuffix: nqoxzsiv
+    contentColumnType: text
+    fieldGroup: null
+    handle: rate01
+    instructions: 'Inside Table -> Rate 01'
+    name: 'Rate 01'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText

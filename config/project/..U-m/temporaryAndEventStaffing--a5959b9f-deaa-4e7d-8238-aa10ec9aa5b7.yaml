@@ -1,0 +1,305 @@
+fieldLayouts:
+  ba18bfc3-c471-4a09-a345-0ed43bfcc7c9:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: b0739eed-ea8c-4646-a076-731c7ad9589e
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 5019529c-4ba8-4905-89e1-966e96f9dfed
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 286cdf59-a45c-4e06-b491-fa8c6cd1b0a8 # Temporary And Event Staffing Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9f2912df-471e-4abb-857c-0e1dd76a2020
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8a201009-6649-40e0-881a-c33c16443daf # Temporary And Event Staffing Hero Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 27fa1b53-2947-482f-9cc3-207c1a89181f
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Hero Section'
+        uid: e5808d4d-b1a9-45f7-ab26-bf25b8e5125e
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: bc8798e2-4dd3-441b-8617-1c910892dd3c # Temporary And Event Staffing Grid1 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 07915152-2bd7-4026-a672-b2ed23786e2e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b5b4ab05-95f4-43eb-917b-e7f6cef2aa5a # Temporary And Event Staffing Grid1 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4d992c90-6108-4fd9-99d8-1d439486006f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 19d56966-81e7-4134-80a0-57fada23e83e # Temporary And Event Staffing Grid2 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f6d6cee6-a353-4f96-a427-3d2aca48b4a5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1c278f1a-8bf7-49d3-ba46-66adf7686e23 # Temporary And Event Staffing Grid2 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f75d7571-4fd4-4ed0-9160-3d6f51cbd956
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6ad63aec-7af0-4bb0-906d-2e123ee4c9b4 # Temporary And Event Staffing Grid3 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: de31b82e-e13e-4fed-a87a-609af8f46ba4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d3cc2e79-cd43-4c3d-94a7-8e670802d2d9 # Temporary And Event Staffing Grid3 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cfe3afdc-50c0-40c7-968f-1db2e311005e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d514935f-1437-4d59-a3ca-7468c3dbf3b5 # Temporary And Event Staffing Grid4 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 086d5132-248a-4021-b3dd-968454c9427e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 744e7ac3-28ef-4578-8191-aec79b891002 # Temporary And Event Staffing Grid4 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 74b07590-a399-4deb-9f8d-3301ccea2a38
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: dd6fff39-a5bf-4efa-bcf3-d56cfb5a1049 # Temporary And Event Staffing Grid5 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ec5da3bc-b565-4fff-bf24-a7851bd8674f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 34624dbb-93bc-4807-830c-4d37753de2f8 # Temporary And Event Staffing Grid5 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2d8e524c-ef1c-4a17-9f18-971120343db7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5db45918-9c8b-413c-865a-f7b3a76f82c3 # Temporary And Event Staffing Grid6 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5e4453f1-7405-4a2f-8c3f-ffb21ecb2a46
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: cf71a542-a572-477f-a361-0ebaa0728158 # Temporary And Event Staffing Grid6 Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a48f0ae8-6abc-4d42-b3c3-51685012772c
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Grid Info'
+        uid: e35cef7a-95b6-4ea2-976d-735c2c5ced36
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 16424705-5166-446e-bd45-7d477740b584 # Temporary And Event Staffing Last Box Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4001a108-2b29-4d39-85b4-ee959ada5cc2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9c94d58a-b8bd-4fd0-a518-6fdf8ab15d84 # Temporary And Event Staffing Last Box Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 09498e7b-3d54-48ad-85ec-fcfabeff0bed
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6f8d511b-7e31-43ab-ab97-dad727101136 # Temporary And Event Staffing Last Box Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8573bab5-bd13-46c9-87fc-69b9a8bdf196
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Last Section'
+        uid: 4c6259c9-4455-4c65-8137-907790afa262
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: fb5fae2a-be23-44ac-b1cb-a6636a05c858 # Temporary And Event Staffing Brands Image Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d139b16e-81d8-4096-a17f-f1c6e75b68f5
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Image Slider'
+        uid: 9ad72856-5424-4642-9f14-e9c742ba83db
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 87b40e9c-585d-4668-811d-94f0a0694c9a # Temporary And Event Staffing Form Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f9a6f08d-a687-4fc7-91a0-0b52e249e940
+            userCondition: null
+            warning: null
+            width: 100
+        name: Form
+        uid: 9a97e638-4048-437c-83f9-360ce73b60e6
+        userCondition: null
+handle: temporaryAndEventStaffing
+hasTitleField: true
+name: 'STUFFING SOLUTIONS'
+section: 11ed0193-f50e-4792-b950-84a740b0e419 # STUFFING SOLUTIONS
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

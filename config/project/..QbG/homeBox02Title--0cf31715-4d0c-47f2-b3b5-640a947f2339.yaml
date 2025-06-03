@@ -1,0 +1,19 @@
+columnSuffix: zubhcniu
+contentColumnType: text
+fieldGroup: 9eec6558-84a3-4b7f-bb3c-cbf86af47042 # Home Boxes
+handle: homeBox02Title
+instructions: 'Home -> Box -> 2nd box (Our why) -> Title'
+name: 'Home Box 02 Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

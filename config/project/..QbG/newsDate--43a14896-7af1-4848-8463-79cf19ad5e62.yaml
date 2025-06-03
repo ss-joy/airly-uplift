@@ -1,0 +1,19 @@
+columnSuffix: gesjdtvp
+contentColumnType:
+  - 'date:datetime'
+  - 'tz:string'
+fieldGroup: 24c38f3a-56be-4079-aede-0dbc418d3f1c # BlogList
+handle: newsDate
+instructions: 'Events date '
+name: 'News Date'
+searchable: false
+settings:
+  max: null
+  min: null
+  minuteIncrement: 30
+  showDate: true
+  showTime: true
+  showTimeZone: true
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Date

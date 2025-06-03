@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 6a521f74-bc1d-4abf-a8a4-2a040bf021e5 # About -> Meet Our Team
+handle: teamDepartments
+instructions: 'Team Departments'
+name: 'Team Departments'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_teamdepartments}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

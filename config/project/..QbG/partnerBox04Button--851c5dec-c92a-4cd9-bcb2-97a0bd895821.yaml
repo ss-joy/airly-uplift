@@ -1,0 +1,19 @@
+columnSuffix: bnakccuh
+contentColumnType: text
+fieldGroup: 952b050e-0cdd-4794-9c96-03b186a50713 # Partner
+handle: partnerBox04Button
+instructions: 'Partner -> Box 04 -> Button'
+name: 'Partner Box 04 Button'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

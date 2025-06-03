@@ -1,0 +1,437 @@
+fieldLayouts:
+  d883b029-2a96-42a5-b9c8-6c1217e135c4:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: b11f70a9-fef8-4d4c-8858-db121bb72408
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 1c9d7f74-2fce-41db-be48-9167e67b6f20
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: ed20c9a4-d545-4ed3-8423-e139d11d0278 # Home Slider info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 86e82453-7071-4a57-b850-3093ef4cdac2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ec96fe78-3ede-49cb-9e5a-3817facff1fb # Home Slider Primary Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 31d01771-3c46-4a93-a366-23bd55778029
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7ad2d7f2-c981-4647-89bf-5a5067f85fcc # Primary Button Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 542d510c-1cd0-41c9-8081-141981df0799
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1550e0fd-e925-40c8-ab03-7ff8eb121a3d # Home Slider SecondaryButton
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5c7235b7-fad0-49df-b36b-6a6ffd88b91e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3b6f8320-bfc3-45b5-9a2b-133a67161715 # Secondary Button Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4b95d347-4956-4548-8cfb-042ed15daec7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3e0e0007-fdf4-4229-a9ef-a714a57a0e5e # Hero Image Slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8c06c6d3-ffeb-495e-910b-e13b460ebe30
+            userCondition: null
+            warning: null
+            width: 100
+        name: Hero
+        uid: f597bd44-5959-4fa6-b139-fb1fbf35b686
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: e80bdcfc-4f11-4302-838f-8ba44de11a13 # Home Box 01 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 131d350f-43a8-4718-a9e3-c92cca3f1a05
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7b93094d-15cd-47bc-b679-ba8dee54962e # Home Box 01 info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9a0d2943-5b35-42b2-812e-cd9237ff9cf5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8369623c-d653-4600-8a48-58541446b54c # Home Box 01 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 33ab7541-059f-406d-95fb-78d0c182f059
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0cf31715-4d0c-47f2-b3b5-640a947f2339 # Home Box 02 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4c7d1bfd-03d2-4f1a-bc57-00c31937cdd9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3aff6c04-105e-49dc-b5c2-4ae4fb898504 # Home Box 02 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6bd58982-2cb3-450e-8ea5-4b1eecf7d493
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 54182b8b-cadd-4f51-9811-2f86e96b712d # Home Box 02 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 42af6e8d-dc05-4223-b498-b1b6bcc28952
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 08e420ac-647a-4030-9faa-6c4a33d66669 # Home Box 03 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 495844e6-760f-4cab-8942-be49d7e22795
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 24f7ece1-969e-4284-85f0-a42cd785dc9b # Home Box 03 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6606683f-d19c-4a98-a72b-15f60873dc06
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b6f54746-70a7-40bd-8562-aeb8bcb859a1 # Home Box 03 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f2bebd93-b5c9-4dca-a14c-27c93cb6b140
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0dcf13dd-e67e-4c06-8b09-303b5276d01e # Home Box 03 Button Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c45bc12f-e650-45f3-863c-f1b983e5ba30
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2f90bef3-5f9b-4fc5-8ba2-a8fcfefc227b # Home Box Image 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 33503841-3633-40f1-ac7c-87d016987676
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Boxes 1'
+        uid: 3ed9f382-f99c-4c77-a6b4-2fbcf33d92b2
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 6333fdc5-f1d7-4bfe-b462-93d56f0cc110 # Home Rectangle Box 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6d4cc6b2-0075-44b2-8207-fcee24fe33ba
+            userCondition: null
+            warning: null
+            width: 100
+        name: ReactangleBox01
+        uid: 5daf797c-da98-4039-b056-c4f8bf8bf89c
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 3257c178-bf23-416c-82aa-805ef08ac126 # Home Box Image 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b6bd1677-42d8-415e-ac1b-4632d9cecb42
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 357cbb68-4456-49ce-8cfe-33e1b4360a31 # Home Box 04 Tite
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ae7ce7fa-bcf3-4622-99b3-24fb9e813623
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4d415033-92b0-467c-b87d-74b1bc2e374b # Home Box 04 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: eba8d541-d706-43ca-a1f4-bf22448269ff
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 82aa6592-613a-45df-ae96-e52a16921905 # Home Box 04 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 14966202-37af-4ab7-a91b-d7b4b620c306
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Boxes 2'
+        uid: 4d6d5890-d816-4d24-bfd3-0bd0a320dc8b
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: feadaf77-d256-4017-bf90-55f9d9629d5e # Home Rectangle Box 02 Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a6b9aba4-9241-4290-8552-4af71f5d5664
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6b133af9-13c1-48d6-8d3d-8fa10b4dffc0 # Home Rectangle Box 02 Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8ed4d8ec-242a-481c-85b5-d0665bc00cb3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f66756d5-c9e0-450f-b37e-98928c628904 # Home Rectangle Box 02 Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 926c0248-88f1-452b-a376-843621b1c5ff
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Rectangle Boxes'
+        uid: 506dc79c-a098-46e4-927a-ffde62abf352
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c551044a-f388-4440-992c-f199489e9157 # Home video slider
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 884c9ada-a57c-4fcd-bcc0-876c490fe2db
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Video slide'
+        uid: d82ed3ae-1996-4d4c-b1d2-cf6e3ba7df3f
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 76ad26c1-e17c-4680-acca-4152ea04bf5b # Rise Box Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4e486cd0-f4b0-461e-96d0-6625cecb2ac7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 87739d42-1518-4d57-8036-1bc8465147c3 # Rise Box Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7dde65a3-de06-436d-8e70-ebfe2353a6ab
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: fcf6db7f-0326-4aa8-9b89-fd96f9093cfe # Rise Box Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3a88a5b5-cbbe-4cd6-8cd3-f11050df10ca
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Rise Page Box'
+        uid: 56c96de9-837c-4e9f-b907-d2a366170838
+        userCondition: null
+handle: home
+hasTitleField: false
+name: Home
+section: 455f75af-81fb-433b-b379-3f65e1204c3b # Home
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

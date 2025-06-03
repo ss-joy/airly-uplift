@@ -1,0 +1,65 @@
+field: 306351ab-7b1d-43d4-8c69-6c1160fdd986 # Hire Brands
+fieldLayouts:
+  f0add6b6-fd19-4bf5-9e3f-02e867f9e5f7:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 2eb2c4b7-9dda-4338-b86b-233718164264 # Brand Photo
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 887adc21-75a2-49ac-a9e5-1d028b1f82f7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 32abef69-bb59-4418-8c20-118b6c9c7640
+        userCondition: null
+fields:
+  2eb2c4b7-9dda-4338-b86b-233718164264: # Brand Photo
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: brandPhoto
+    instructions: 'Brand Slider Photo'
+    name: 'Brand Photo'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:8657a27e-96f1-4acc-ba52-8e092eaa3722' # partner
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: false
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:8657a27e-96f1-4acc-ba52-8e092eaa3722' # partner
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: hireBrand
+name: 'Hire Brand'
+sortOrder: 1

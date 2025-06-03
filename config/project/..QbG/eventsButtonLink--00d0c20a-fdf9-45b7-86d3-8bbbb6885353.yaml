@@ -1,0 +1,15 @@
+columnSuffix: oebnpeqt
+contentColumnType: string(255)
+fieldGroup: e4431576-7ac1-44ba-b605-6b5e64ed1908 # Events
+handle: eventsButtonLink
+instructions: 'Events Button Destination'
+name: 'Events Button Link'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+    - email
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

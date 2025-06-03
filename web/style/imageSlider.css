@@ -81,7 +81,7 @@
 }
 @media screen and (max-width: 550px) {
     .imageSliderBox{
-        width: 100%;
+        width: 95%;
     }
     .imageSliderContainer {
         flex-direction: column-reverse;
@@ -93,5 +93,15 @@
     .imageNext {
         padding: 25px 26px;
         font-size: 20px;
+    }
+}
+@media screen and (min-width: 768px) {
+    .imageSliderBox{
+        width: 47.5%;
+    }
+}
+@media screen and (min-width: 1440px) {
+    .imageSliderBox{
+        width: 66.5%;
     }
 }

@@ -1,0 +1,19 @@
+columnSuffix: gcjsfehs
+contentColumnType: text
+fieldGroup: 597999f0-a80f-4cf1-b000-0aba05a0c7f6 # Hire page
+handle: hirePageBox01Title
+instructions: 'Hire Page -> Box 01 -> Title'
+name: 'Hire Page Box01 Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

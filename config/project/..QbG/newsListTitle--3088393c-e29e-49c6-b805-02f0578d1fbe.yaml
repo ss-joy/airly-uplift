@@ -1,0 +1,19 @@
+columnSuffix: hjnrletj
+contentColumnType: text
+fieldGroup: 24c38f3a-56be-4079-aede-0dbc418d3f1c # BlogList
+handle: newsListTitle
+instructions: 'News List -> Title'
+name: 'News List Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

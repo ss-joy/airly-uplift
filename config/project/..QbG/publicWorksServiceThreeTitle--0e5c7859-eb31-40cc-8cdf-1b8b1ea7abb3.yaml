@@ -1,0 +1,19 @@
+columnSuffix: qopwowro
+contentColumnType: text
+fieldGroup: 2941f452-1fb1-4f23-a59a-8a8392a1d8da # Public Works
+handle: publicWorksServiceThreeTitle
+instructions: 'Add Public Works Service Three Title'
+name: 'Public Works Service Three Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: 'Service Three Title'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

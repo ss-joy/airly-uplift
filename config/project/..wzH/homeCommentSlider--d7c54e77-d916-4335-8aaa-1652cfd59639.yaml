@@ -1,0 +1,129 @@
+field: b89189e0-9de4-463a-8ed2-df91b55a4ee1 # Home Comments Slider
+fieldLayouts:
+  38171102-737e-4c2d-9ceb-da935dee345f:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 0d1d5563-a12d-4a02-8f0a-3e73b060874d # CommentsSliderText
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bcd0f8f6-758c-4984-b3fb-3163eaf119ff
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 01a1aac6-937f-44fb-bc40-4986801cf598 # CommentsSliderRef
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fe0c649f-23a3-43c3-9118-403dac7b6094
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 61c27518-3b1e-4dce-a2d1-48d2924f6bc4 # CommentsSliderPhoto
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 393a8467-e0e6-4948-a9f5-a7ed66c78d83
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: eaf5bb4a-4abf-43b4-b976-0552e389c85a
+        userCondition: null
+fields:
+  0d1d5563-a12d-4a02-8f0a-3e73b060874d: # CommentsSliderText
+    columnSuffix: gbhudhsz
+    contentColumnType: text
+    fieldGroup: null
+    handle: commentsslidertext
+    instructions: 'Text for home comments slider...'
+    name: CommentsSliderText
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: Comments
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  01a1aac6-937f-44fb-bc40-4986801cf598: # CommentsSliderRef
+    columnSuffix: prempyox
+    contentColumnType: text
+    fieldGroup: null
+    handle: commentssliderref
+    instructions: 'Reference name for comments slider'
+    name: CommentsSliderRef
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: Name
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  61c27518-3b1e-4dce-a2d1-48d2924f6bc4: # CommentsSliderPhoto
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: commentssliderphoto
+    instructions: 'Photo for comments slider'
+    name: CommentsSliderPhoto
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: 1
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: false
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources:
+        - 'volume:bb4cfb66-1f7e-4de0-8d20-8c1398276184' # image
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: homeCommentSlider
+name: 'Home Comment Slider'
+sortOrder: 1

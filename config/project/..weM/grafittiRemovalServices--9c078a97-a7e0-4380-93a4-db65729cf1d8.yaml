@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: grafittiRemovalServices
+name: 'Grafitti Removal'
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: grafittiRemovalServices/_entry.twig
+    uriFormat: graffiti-removal-services
+type: single

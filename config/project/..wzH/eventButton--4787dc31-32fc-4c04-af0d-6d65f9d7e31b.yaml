@@ -1,0 +1,74 @@
+field: 997364be-a0e8-4ec6-850e-5a22a1012549 # Event Buttons
+fieldLayouts:
+  cd04ffde-c8b1-4029-8db5-a8b1ab431f35:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7b7c60a5-5f35-4538-b89c-5510825400ac # Event Button Title
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 08e69937-31cf-49d1-aa11-036bfc024b56
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 92b27ec5-088c-461c-94cf-70e27c0847dc # Event Button Link
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5443771c-71bc-42ee-91af-51b9fd8954af
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 4c8b1921-cab4-4ad6-8a6f-6693ef896cda
+        userCondition: null
+fields:
+  7b7c60a5-5f35-4538-b89c-5510825400ac: # Event Button Title
+    columnSuffix: lwxeitre
+    contentColumnType: text
+    fieldGroup: null
+    handle: eventButtonTitle
+    instructions: 'Events -> Button title'
+    name: 'Event Button Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  92b27ec5-088c-461c-94cf-70e27c0847dc: # Event Button Link
+    columnSuffix: ovgeunme
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: eventButtonLink
+    instructions: 'Events -> Button Link'
+    name: 'Event Button Link'
+    searchable: false
+    settings:
+      maxLength: 255
+      types:
+        - url
+        - email
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
+handle: eventButton
+name: 'Event Button'
+sortOrder: 1

@@ -1,0 +1,167 @@
+field: 0f24f410-d156-49dd-8563-bbc7e11be7f9 # Hire Tables
+fieldLayouts:
+  3dd79450-d45e-4e6b-afbe-1557876881dd:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 81a2f1ff-74c9-470d-b3ad-fb741f1b7694 # Table Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 18cf42ab-3b93-4acd-97ba-5565e4d92a1d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 64708998-b828-4d30-bff8-3d1e71f21d63 # Rate Title 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6414d83a-fd08-4b46-97a7-e58fdbe0f359
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 470a819a-62d7-4074-b67a-77d2c1ed8ff4 # Rate Title 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f8ba4749-91c3-40e8-b547-f5eb98f4651a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 750d4973-aa95-40f3-8163-284e074e8a7f # Inside Table
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6cdcb7fd-3d34-4139-9bb6-60a1f7857b2d
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 8e29a056-1257-44ec-ada0-7b1709c83410
+        userCondition: null
+fields:
+  81a2f1ff-74c9-470d-b3ad-fb741f1b7694: # Table Title
+    columnSuffix: wwokpald
+    contentColumnType: text
+    fieldGroup: null
+    handle: tableTitle
+    instructions: 'Inside Table Title'
+    name: 'Table Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  470a819a-62d7-4074-b67a-77d2c1ed8ff4: # Rate Title 02
+    columnSuffix: qjojlsrc
+    contentColumnType: text
+    fieldGroup: null
+    handle: rateTitle02
+    instructions: 'Inside Rate Title 02'
+    name: 'Rate Title 02'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  750d4973-aa95-40f3-8163-284e074e8a7f: # Inside Table
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: insideTable
+    instructions: 'Inside Table Data'
+    name: 'Inside Table'
+    searchable: false
+    settings:
+      blockTypeFields: 0
+      changedFieldIndicator: 1085986627
+      columns:
+        __assoc__:
+          -
+            - 4baa0dd4-7fdb-4abe-833b-35a84aaa530a # Service Table
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - 6f61b66f-f8f8-488e-8482-5c6b9613a35a # Rate 01
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - 1e2f96b4-dc67-488c-ae97-b83191ef1294 # Rate 02
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+      contentTable: '{{%stc_8_insidetable}}'
+      fieldLayout: matrix
+      maxRows: null
+      minRows: null
+      propagationKeyFormat: null
+      propagationMethod: all
+      selectionLabel: null
+      staticField: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: verbb\supertable\fields\SuperTableField
+  64708998-b828-4d30-bff8-3d1e71f21d63: # Rate Title 01
+    columnSuffix: hhbypkou
+    contentColumnType: text
+    fieldGroup: null
+    handle: rateTitle01
+    instructions: 'Inside Rate Title 01'
+    name: 'Rate Title 01'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: hireTable
+name: 'Hire Table'
+sortOrder: 1

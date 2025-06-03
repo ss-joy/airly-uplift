@@ -1,0 +1,19 @@
+columnSuffix: cquafogc
+contentColumnType: text
+fieldGroup: 2941f452-1fb1-4f23-a59a-8a8392a1d8da # Public Works
+handle: publicWorksSupportOneTitle
+instructions: 'Add Public Works Support One Title'
+name: 'Public Works Support One Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

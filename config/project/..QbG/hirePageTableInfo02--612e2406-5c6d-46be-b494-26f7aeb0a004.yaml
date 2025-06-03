@@ -1,0 +1,27 @@
+columnSuffix: cbliubla
+contentColumnType: text
+fieldGroup: 698ff88e-c47a-4f27-bbcc-818ad839b699 # Hire Page Table
+handle: hirePageTableInfo02
+instructions: 'Hire Page Table Info 02'
+name: 'Hire Page Table Info02'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

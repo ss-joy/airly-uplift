@@ -1,0 +1,54 @@
+field: 242b7e14-d29c-4034-aa1f-baa79310c074 # History Box 02 list
+fieldLayouts:
+  80eda599-4a1b-4b6b-870f-464f420ce370:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 9c0931e6-ea21-495f-81de-e7ea7519ec20 # checkItem
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bd432b62-a8b6-45be-8620-376b03639b3f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d77f78d8-7a75-4033-a959-76c2966d0d59
+        userCondition: null
+fields:
+  9c0931e6-ea21-495f-81de-e7ea7519ec20: # checkItem
+    columnSuffix: jclhmtkx
+    contentColumnType: text
+    fieldGroup: null
+    handle: checkitem
+    instructions: 'Inside box -> check item'
+    name: checkItem
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+handle: checklist
+name: checkList
+sortOrder: 1

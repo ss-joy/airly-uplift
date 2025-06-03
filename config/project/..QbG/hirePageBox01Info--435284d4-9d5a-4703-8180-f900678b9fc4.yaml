@@ -1,0 +1,27 @@
+columnSuffix: mwdyumeu
+contentColumnType: text
+fieldGroup: 597999f0-a80f-4cf1-b000-0aba05a0c7f6 # Hire page
+handle: hirePageBox01Info
+instructions: 'Hire Page -> Box 01 -> Info'
+name: 'Hire Page Box01 Info'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

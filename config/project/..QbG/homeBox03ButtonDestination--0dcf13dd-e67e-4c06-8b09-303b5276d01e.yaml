@@ -1,0 +1,14 @@
+columnSuffix: eoybuzwi
+contentColumnType: string(255)
+fieldGroup: 9eec6558-84a3-4b7f-bb3c-cbf86af47042 # Home Boxes
+handle: homeBox03ButtonDestination
+instructions: null
+name: 'Home Box 03 Button Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

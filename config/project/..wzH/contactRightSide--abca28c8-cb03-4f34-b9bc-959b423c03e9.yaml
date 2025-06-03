@@ -1,0 +1,318 @@
+field: 04ba9ce1-ad79-4826-ae9a-a9f175ad1305 # Contact Right Box
+fieldLayouts:
+  77fb0171-78cf-4a39-9c16-12aa19aaec2e:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: ab25481a-a6de-43b2-ac60-c138ed7629ce # LeftTitle
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 421ee2a8-1bf2-4876-97b4-c4b9e885fa12
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b9422099-b18f-4766-b88f-5b6c55228f21 # LeftName
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 88098796-ad0e-4800-a377-e836ff0f2275
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5b1e4371-233e-43ec-a1ca-42d68b33ae60 # SiteName
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 12fcddff-e9dd-45ed-a603-b4afb1a4ebaf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 220d710c-344d-4076-bc17-14e0069d72e8 # Phone
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: eee66cc8-9128-4e50-a266-a986fbed5000
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5424e857-08c3-4c74-8d74-88c43790800a # Right Title
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d118aaab-26e6-468d-bc93-6a1e444e1372
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e2e753e8-3e98-407b-aca9-7982e2a355cf # Address
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 70c68c4f-ac30-493b-82a5-d88097c6d703
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d5de0707-3c80-4e93-b469-b69e3036eecd # Email
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 01820823-f7d4-4160-ab03-b8e965b9fd73
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2a91634b-1134-4454-957d-bb1bc3782c4f # Info
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 85d855fc-8029-4337-afd6-289df209117d
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3feb49b1-09d1-4538-921a-9069ab5900f9
+        userCondition: null
+fields:
+  2a91634b-1134-4454-957d-bb1bc3782c4f: # Info
+    columnSuffix: ajsrnkdy
+    contentColumnType: text
+    fieldGroup: null
+    handle: info
+    instructions: 'Hero -> Right Box -> Info'
+    name: Info
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  5b1e4371-233e-43ec-a1ca-42d68b33ae60: # SiteName
+    columnSuffix: uxzoppaf
+    contentColumnType: text
+    fieldGroup: null
+    handle: sitename
+    instructions: 'Hero -> Right Box -> Site'
+    name: SiteName
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  220d710c-344d-4076-bc17-14e0069d72e8: # Phone
+    columnSuffix: ymkzzgla
+    contentColumnType: text
+    fieldGroup: null
+    handle: phone
+    instructions: 'Hero -> Right Box -> Phone'
+    name: Phone
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  5424e857-08c3-4c74-8d74-88c43790800a: # Right Title
+    columnSuffix: vuhickbg
+    contentColumnType: text
+    fieldGroup: null
+    handle: rightTitle
+    instructions: 'Hero -> Right Box -> Right Title'
+    name: 'Right Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  ab25481a-a6de-43b2-ac60-c138ed7629ce: # LeftTitle
+    columnSuffix: kxgcyehl
+    contentColumnType: text
+    fieldGroup: null
+    handle: lefttitle
+    instructions: 'Hero -> Right Box -> Title'
+    name: LeftTitle
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  b9422099-b18f-4766-b88f-5b6c55228f21: # LeftName
+    columnSuffix: uzirtohi
+    contentColumnType: text
+    fieldGroup: null
+    handle: leftname
+    instructions: 'Hero -> Right Box ->  Name'
+    name: LeftName
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  d5de0707-3c80-4e93-b469-b69e3036eecd: # Email
+    columnSuffix: efqyrfry
+    contentColumnType: text
+    fieldGroup: null
+    handle: email
+    instructions: 'Hero -> Right Box -> mail'
+    name: Email
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  e2e753e8-3e98-407b-aca9-7982e2a355cf: # Address
+    columnSuffix: vlugnjkn
+    contentColumnType: text
+    fieldGroup: null
+    handle: address
+    instructions: 'Hero -> Right Box -> Address'
+    name: Address
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: false
+      removeInlineStyles: false
+      removeNbsp: false
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+handle: contactRightSide
+name: 'Contact Right Side'
+sortOrder: 1

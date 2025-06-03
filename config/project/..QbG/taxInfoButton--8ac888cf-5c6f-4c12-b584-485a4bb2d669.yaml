@@ -1,0 +1,19 @@
+columnSuffix: xblmnqwi
+contentColumnType: text
+fieldGroup: b2412e58-72a8-425e-8e13-0195564bf73b # Donation
+handle: taxInfoButton
+instructions: 'Tax Info Button Name'
+name: 'Tax Info Button'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

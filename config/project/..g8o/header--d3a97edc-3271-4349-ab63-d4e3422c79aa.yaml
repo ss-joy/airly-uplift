@@ -1,0 +1,234 @@
+fieldLayouts:
+  aa2712bd-6b3c-49bc-8d1e-4d4130dc922f:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 1044e65d-7c92-441b-b37c-f10f4dbb9807 # Head Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6f216f00-4205-4847-aad9-c9e7cc558911
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e5046308-9bee-472e-bb11-75bee242633b # Header Logo
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 37e5fc03-f1f6-46d2-9411-0af4486024a6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1b7f48e5-8cf0-45a8-8df0-6d5fbdbee524 # Favicon
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a5660e69-e5d4-425c-84f8-528a4e6d7eda
+            userCondition: null
+            warning: null
+            width: 100
+        name: Logo
+        uid: eae35e96-2e50-4ae6-b39e-9def04db039f
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 1ebc43e6-b56e-41c6-937c-7eae55082731
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 676c91fc-7aa9-4b57-bee5-7b2150e3a33d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 93a3f275-e0e3-4ac5-8f51-2ca9aa1f86a8
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 80aa94ce-0f8c-4d93-865f-2528cd2eb088
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c1921940-2b7d-4a21-a112-200869e357be
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3ed88898-10e7-4bcb-ae2d-a1fb415f8cb7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2bf6cbc9-0f7a-480f-a957-4ddb83c43fd5
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4a609556-66d7-4b1b-9aae-a6ad0c08dab4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5b1b18d1-adbd-47ea-adc9-7ec08bf931d2
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 84e10730-3e18-453d-8d9d-b27744890dfd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ee6930be-5312-4585-852d-2ecc678f4b80
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7ae40c6f-7e56-42ef-a530-766bade93fbe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 30e65107-59d3-481d-8953-09a146ad825d
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 31f9e81b-9912-4e75-b33a-dc1579474d53
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: a24c7684-e1f2-4daf-8c31-d72d7f7b7f78
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9d052a06-3df8-4e8d-aae1-59f52f81cce9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ef6d3af2-1108-422a-b3ab-566f8cf9a974
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fb17cff3-55b3-4ca8-afff-17c01ae78018
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 92c614d4-917c-4be0-88c5-0a2776a77c82
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8d758dbc-5ecc-4edd-810d-67c535eb7eb5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f044cc8b-3615-4f8d-9d84-8296e9b684bf
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 58e4e1d6-27d2-4c24-9eaf-3afa830b7824
+            userCondition: null
+            warning: null
+            width: 100
+        name: Header
+        uid: de966ad2-680a-4108-a247-d85d04666afa
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8b75e1f7-014a-4d5a-a67f-cf65a40ad934 # Header Button 01
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0983b032-8526-4fdd-b10f-0374e66cf4ca
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d937a0e0-c9f9-407d-af0f-4e2710da666f # Header Buttons 02
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4f6d460f-ce0f-4adc-ae41-8166017a65d3
+            userCondition: null
+            warning: null
+            width: 100
+        name: Buttons
+        uid: 91323afb-31af-4a91-8948-0d26f308ca6e
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: e0c6030e-7e24-478e-851c-fc44ec1a1f8d # Header NavLink
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ae885374-fa71-423f-9c67-7f540bf816be
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Nav link'
+        uid: ceb2662a-e526-4531-9516-e26e67854224
+        userCondition: null
+handle: header
+name: Header
+sortOrder: 1

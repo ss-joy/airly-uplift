@@ -1,0 +1,14 @@
+columnSuffix: gnwgcgub
+contentColumnType: string(255)
+fieldGroup: fc7a10a7-91d9-46ca-84f1-68f13df82034 # Home Hero
+handle: secondaryButtonDestination
+instructions: null
+name: 'Secondary Button Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

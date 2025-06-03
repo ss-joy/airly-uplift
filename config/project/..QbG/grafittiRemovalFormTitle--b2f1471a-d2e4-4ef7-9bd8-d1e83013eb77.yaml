@@ -1,0 +1,19 @@
+columnSuffix: dakbollp
+contentColumnType: text
+fieldGroup: 8f21752b-5607-42a0-a9df-eaaf0c1727df # Grafitti Removal Service
+handle: grafittiRemovalFormTitle
+instructions: 'Add Grafitti Removal Form Title'
+name: 'Grafitti Removal Form Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: 'Form Title'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

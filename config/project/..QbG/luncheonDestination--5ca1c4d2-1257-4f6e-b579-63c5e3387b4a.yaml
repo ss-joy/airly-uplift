@@ -1,0 +1,14 @@
+columnSuffix: rjekltnr
+contentColumnType: string(255)
+fieldGroup: e4431576-7ac1-44ba-b605-6b5e64ed1908 # Events
+handle: luncheonDestination
+instructions: null
+name: 'Luncheon Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

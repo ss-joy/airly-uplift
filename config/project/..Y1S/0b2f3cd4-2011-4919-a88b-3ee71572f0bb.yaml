@@ -1,0 +1,6 @@
+siteUid: null
+sortOrder: 1
+template: story\_entry.twig
+uriParts:
+  - story/
+uriPattern: story/

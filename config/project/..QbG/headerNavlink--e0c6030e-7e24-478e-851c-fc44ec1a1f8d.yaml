@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: db51f544-25ee-455d-acb7-46064f4f5007 # Header
+handle: headerNavlink
+instructions: 'Header Navigation'
+name: 'Header NavLink'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_headernavlink}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

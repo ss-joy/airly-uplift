@@ -17,13 +17,13 @@
   justify-content: space-between;
 }
 .topContainer {
-    width: 420px;
+    width: 632px;
     height: auto;
     background: #22AE49;
     /* position: absolute; */
     position: relative;
     top: 24%;
-    left: 30%;
+    left: 20%;
     padding-top: 12px;
     padding-left: 47px;
     padding-right: 34px;
@@ -384,6 +384,17 @@ line-height: 26px;
       p:nth-of-type(1) {
       margin-bottom: 28px;
     }
+    .topContainer {
+      width: 502px;
+      max-width: none;
+  }
+  .leftContainer{
+    width: 50%;
+  }
+  .rightContainer{
+    width: 50%;
+  }
+  
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -484,6 +495,12 @@ line-height: 26px;
       margin: 0;
       margin-bottom: 16px;
     }
+    .leftContainer{
+      width: 30%;
+    }
+    .rightContainer{
+      width: 70%;
+    }
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -515,6 +532,11 @@ line-height: 26px;
       padding-left: 80px;
       padding-right: 80px;
     }
+    .topContainer {
+      width: 502px;
+      left: 30%;
+      max-width: none;
+  }
   
     .riseOverviewSectionInHomePage
       .boxContainer:nth-of-type(2)
@@ -591,9 +613,7 @@ line-height: 26px;
   }
 }
 @media screen and (max-width: 1200px) {
-    .topContainer {
-        width: 450px;
-    }
+    
     .leftContainer-mobile-uplifter {
       display: block;
       display: flex;
@@ -729,9 +749,7 @@ width: 47%;
     
 }
 @media screen and (max-width: 900px) {
-    .topContainer {
-        width: 350px;
-    }
+    
 }
 @media screen and (max-width: 767px) {
     .box3MobileSwap{
@@ -901,7 +919,7 @@ width: 47%;
 @media screen and (max-width: 550px) {
     .homeSLider {
         display: flex;
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
     .leftContainer {
         display: none;

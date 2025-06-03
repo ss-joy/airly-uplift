@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 2f825bac-85fa-47f3-9b38-03e64e2a9599 # Rise
+handle: riseFaqSection
+instructions: 'Add Faq questions and answers here'
+name: 'Rise Faq Section'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_risefaqsection}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

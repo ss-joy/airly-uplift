@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: e4431576-7ac1-44ba-b605-6b5e64ed1908 # Events
+handle: eventButtons
+instructions: 'Event page -> Buttons'
+name: 'Event Buttons'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_eventbuttons}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 698ff88e-c47a-4f27-bbcc-818ad839b699 # Hire Page Table
+handle: hireTables
+instructions: 'Hire Tables'
+name: 'Hire Tables'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_hiretables}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

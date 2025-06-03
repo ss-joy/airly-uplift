@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 6dd41d63-913a-4031-93c7-2f02c0c42b74 # Staffing Solutions
+handle: temporaryAndEventStaffingBrandsImageSlider
+instructions: 'Temporary And Event Staffing -> Image Slider'
+name: 'Temporary And Event Staffing Brands Image Slider'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_temporaryandeventstaffingbrandsimageslider}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

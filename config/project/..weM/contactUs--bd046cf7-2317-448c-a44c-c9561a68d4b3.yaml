@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: contactUs
+name: 'Contact Us'
+propagationMethod: all
+siteSettings:
+  ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift
+    enabledByDefault: true
+    hasUrls: true
+    template: contact\_entry.twig
+    uriFormat: contact-us
+type: single

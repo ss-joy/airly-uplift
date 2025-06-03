@@ -1,0 +1,27 @@
+columnSuffix: hbntcngn
+contentColumnType: text
+fieldGroup: 2f825bac-85fa-47f3-9b38-03e64e2a9599 # Rise
+handle: riseInfoBox3Description
+instructions: 'Add Rise Info Box3 Description'
+name: 'Rise Info Box3 Description'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: '*'
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: null
+  removeEmptyTags: false
+  removeInlineStyles: false
+  removeNbsp: false
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

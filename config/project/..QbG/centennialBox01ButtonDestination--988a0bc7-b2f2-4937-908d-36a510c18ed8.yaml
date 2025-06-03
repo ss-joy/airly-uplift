@@ -1,0 +1,14 @@
+columnSuffix: oqwjvfsa
+contentColumnType: string(255)
+fieldGroup: f99732b5-6621-46d9-883b-691222da7c05 # About -> centennial
+handle: centennialBox01ButtonDestination
+instructions: 'Centennial Box 01 Button Destination'
+name: 'Centennial Box 01 Button Destination'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

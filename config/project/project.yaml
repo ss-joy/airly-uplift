@@ -1,16 +1,13 @@
-dateModified: 1745582797
+dateModified: 1748879354
 email:
-  fromEmail: craftmail@upliftnw.org
+  fromEmail: rony120114@gmail.com
   fromName: 'UpliftNW Craft Email'
   replyToEmail: null
   template: null
   transportSettings:
-    host: $EMAIL_HOSTNAME
-    password: $EMAIL_PASSWORD
-    port: $EMAIL_PORT
-    useAuthentication: '1'
-    username: $EMAIL_USERNAME
-  transportType: craft\mail\transportadapters\Smtp
+    password: dtqvhyoivdggqrbi
+    username: rony120114@gmail.com
+  transportType: craft\mail\transportadapters\Gmail
 fs:
   images:
     hasUrls: true
@@ -62,6 +59,7 @@ meta:
     0cf31715-4d0c-47f2-b3b5-640a947f2339: 'Home Box 02 Title' # Home Box 02 Title
     00d0c20a-fdf9-45b7-86d3-8bbbb6885353: 'Events Button Link' # Events Button Link
     0d1d5563-a12d-4a02-8f0a-3e73b060874d: CommentsSliderText # CommentsSliderText
+    0d4c21d5-2c7e-4dac-8745-9b5e49351bdd: 'Home Slider Rise Button' # Home Slider Rise Button
     0d579f3d-781f-4e1c-81ba-8abffd368e66: 'ACH Transfer Title' # ACH Transfer Title
     0db6675e-d165-4454-97f6-3c5f6b61365c: 'Public Schema' # Public Schema
     0db42896-73e5-4781-8726-c731712c3e81: 'Job seeker' # Job seeker
@@ -72,6 +70,7 @@ meta:
     0f24f410-d156-49dd-8563-bbc7e11be7f9: 'Hire Tables' # Hire Tables
     0fc549d6-175e-4d33-bcbc-10db74d6e737: 'Partner Box02 Button' # Partner Box02 Button
     01a1aac6-937f-44fb-bc40-4986801cf598: CommentsSliderRef # CommentsSliderRef
+    1a6c833a-8b85-4666-a248-8f181b2b09df: 'Secondary Button Destination2' # Secondary Button Destination2
     1b02c713-b950-48da-9ea9-e8ea7adda560: pdf # pdf
     1b7f48e5-8cf0-45a8-8df0-6d5fbdbee524: Favicon # Favicon
     1b1122e5-1392-44a0-aa62-d9e6512eca08: 'Team Rec Title' # Team Rec Title
@@ -136,6 +135,7 @@ meta:
     6b91557a-fe52-4f24-9d9e-0020d7add649: 'Meet Our Team' # Meet Our Team
     6bad5664-0e0d-45dd-b3a0-f6e6be06b999: 'Empowerment Luncheon' # Empowerment Luncheon
     6c7ac651-2b0f-44a2-a4a3-76a677976dec: 'Public Works Support Three Description' # Public Works Support Three Description
+    6cd39867-eddc-4b62-b68f-f17be7f79407: Risebutton # Risebutton
     6d5823ca-8427-4229-b885-dd8f8833a8a8: 'Box 02 Button 01 Destination' # Box 02 Button 01 Destination
     6dc14d77-e0f3-4334-b45a-9ce23d1e963e: 'Hire Hero Image' # Hire Hero Image
     6dd41d63-913a-4031-93c7-2f02c0c42b74: 'Staffing Solutions' # Staffing Solutions

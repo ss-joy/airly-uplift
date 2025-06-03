@@ -1,0 +1,19 @@
+columnSuffix: sdgmevdj
+contentColumnType: text
+fieldGroup: 24c38f3a-56be-4079-aede-0dbc418d3f1c # BlogList
+handle: newsListInfo
+instructions: 'News List -> Short description'
+name: 'News List Info '
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

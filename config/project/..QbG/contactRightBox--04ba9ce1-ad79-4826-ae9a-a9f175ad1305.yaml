@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: a56ed381-875a-416c-acc2-8dd71edcc8c1 # Contact US
+handle: contactRightBox
+instructions: 'Hero -> Right Box'
+name: 'Contact Right Box'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_contactrightbox}}'
+  maxBlocks: 1
+  minBlocks: 1
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

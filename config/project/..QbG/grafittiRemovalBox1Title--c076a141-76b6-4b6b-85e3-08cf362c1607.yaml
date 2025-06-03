@@ -1,0 +1,19 @@
+columnSuffix: yrkhxnid
+contentColumnType: text
+fieldGroup: 8f21752b-5607-42a0-a9df-eaaf0c1727df # Grafitti Removal Service
+handle: grafittiRemovalBox1Title
+instructions: 'Grafitti Removal Box1 Title'
+name: 'Grafitti Removal Box1 Title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: 'Grafitti Removal Box1 Title'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

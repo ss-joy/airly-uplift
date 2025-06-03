@@ -1,0 +1,54 @@
+fieldLayouts:
+  50e69c8a-63bf-42db-b8c6-68b266b0c3c0:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 5caa7e1e-0a6a-4866-8b41-741a8eac8aa8 # Impact Report URL
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bcc0a862-cd79-414b-ba0e-bbc6bc4c940a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 662b1da9-573b-4936-a1a7-a207071623d7 # Empowerment Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4ee81eb0-a152-44d9-a25f-474f7d433dc6
+            userCondition: null
+            warning: null
+            width: 100
+        name: URL
+        uid: d48ec27e-ac29-49ec-aa73-24ad93224514
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7144cb25-e3f2-43a7-a2fa-e6731df171cb # Social Links
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b07fc5bf-7d76-4fbe-a3e5-f353179ee62e
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Social link'
+        uid: 1cce127f-bb24-497a-ba3e-6f991afb5668
+        userCondition: null
+handle: common
+name: Common
+sortOrder: 5
