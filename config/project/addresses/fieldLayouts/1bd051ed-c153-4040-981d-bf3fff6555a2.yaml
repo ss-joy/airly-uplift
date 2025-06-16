@@ -25,7 +25,7 @@ tabs:
         tip: null
         title: null
         type: craft\fieldlayoutelements\addresses\LabelField
-        uid: 0898b26c-dc29-4632-9fbc-f79d765dd31d
+        uid: b2ae6eaf-649e-4968-bd32-c6831887d794
         userCondition: null
         warning: null
         width: 100
@@ -39,7 +39,7 @@ tabs:
         requirable: false
         tip: null
         type: craft\fieldlayoutelements\addresses\CountryCodeField
-        uid: 3ec99969-826d-43c9-908d-d086291d326d
+        uid: 5e0207e3-67c6-4701-813e-6e491be611a9
         userCondition: null
         warning: null
         width: 100
@@ -50,9 +50,9 @@ tabs:
         required: false
         tip: null
         type: craft\fieldlayoutelements\addresses\AddressField
-        uid: 1ce53396-7f88-4a17-a01f-52e7f784fc7a
+        uid: 8deccdda-1bbd-4d3e-90df-f064509dc1ff
         userCondition: null
         warning: null
     name: Content
-    uid: de667bfe-709a-47b2-84f4-14c42022fc8c
+    uid: 7f743c64-dd5b-4622-a57a-a615d603e987
     userCondition: null
