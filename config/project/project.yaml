@@ -1,4 +1,4 @@
-dateModified: 1748929294
+dateModified: 1750320085
 email:
   fromEmail: rony120114@gmail.com
   fromName: 'UpliftNW Craft Email'
@@ -56,6 +56,7 @@ meta:
     00ae3258-798b-4afc-b690-207f0a6f9078: 'Partner Image Box 02' # Partner Image Box 02
     0b00f8e8-a8a6-42c7-b898-c887e9dae161: 'Sub Nav URL' # Sub Nav URL
     0bf700ef-1759-4b15-ab6e-d790a0a6255a: 'Leadership Name' # Leadership Name
+    0c2a5279-e945-4e7c-a9c5-225ede9f4251: 'partner Header Button Destination' # partner Header Button Destination
     0cf31715-4d0c-47f2-b3b5-640a947f2339: 'Home Box 02 Title' # Home Box 02 Title
     00d0c20a-fdf9-45b7-86d3-8bbbb6885353: 'Events Button Link' # Events Button Link
     0d1d5563-a12d-4a02-8f0a-3e73b060874d: CommentsSliderText # CommentsSliderText
@@ -83,6 +84,7 @@ meta:
     1ebb3615-0c51-4ba2-81c2-7aea150aea1a: 'Partner Box01 Title' # Partner Box01 Title
     1f32ec09-90d2-4793-a3d0-78449272fd88: 'Hire Page Box03 ButtonLink' # Hire Page Box03 ButtonLink
     2a14bfca-1663-49fd-be10-ef76762dece6: 'News List Button' # News List Button
+    2a70177e-80c2-45a3-88c7-8dce4cb1f7dc: 'Partner Header Button' # Partner Header Button
     2a91634b-1134-4454-957d-bb1bc3782c4f: Info # Info
     2c308388-4b28-44ae-8586-6f5f5e03ff5a: 'Rise Application Status' # Rise Application Status
     2ceecfa4-35dc-4541-8d64-fcff5c9420db: 'Social Link' # Social Link
@@ -271,6 +273,7 @@ meta:
     750d4973-aa95-40f3-8163-284e074e8a7f: 'Inside Table' # Inside Table
     806b0ed1-98f5-4932-8329-cd1d7d3a29cb: 'Leadership Photo' # Leadership Photo
     819c448a-fd2b-4725-8ac9-8980246df5e8: EventList # EventList
+    832a0a48-df3b-4c0d-a29e-f2d024890f9e: 'partner Header Button Destination 2' # partner Header Button Destination 2
     851c5dec-c92a-4cd9-bcb2-97a0bd895821: 'Partner Box 04 Button' # Partner Box 04 Button
     0851ce6e-f55a-4791-adba-6c82c4785cf6: 'History single Image Button' # History single Image Button
     853bd307-abbb-4eac-9c46-8f3276b2e671: 'Footer Subsricbe Text' # Footer Subsricbe Text
@@ -779,6 +782,7 @@ plugins:
       displayFeed: true
       emailTemplateDefault: database
       emailTemplateDirectory: _freeform/notifications
+      emailTemplateMethod: global
       emailTemplateStorageType: files
       exportHandlesAsNames: false
       exportLabels: false

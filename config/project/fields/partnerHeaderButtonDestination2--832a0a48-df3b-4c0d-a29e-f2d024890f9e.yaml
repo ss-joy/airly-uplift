@@ -1,0 +1,19 @@
+columnSuffix: jbrsdbfp
+contentColumnType: text
+fieldGroup: 952b050e-0cdd-4794-9c96-03b186a50713 # Partner
+handle: partnerHeaderButtonDestination2
+instructions: null
+name: 'partner Header Button Destination 2'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  columnType: null
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

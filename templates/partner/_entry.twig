@@ -28,6 +28,21 @@
                         <div class="topContainerTitle-cent" style="color: #fff">
                             {{entry.partnerheroinfo}}
                         </div>
+                        {% if entry.partnerHeaderButton == 1 %}
+                            <a href="https://www.tfaforms.com/5151579" target="_blank" class="boxButton">
+                                {% include "components/_primaryButton.twig" with {
+                                    name: 'ting',
+                                    buttonWidth: "375px"
+                                } %}
+                            </a>
+                        {% else %}
+                            <a href="https://upliftnw.org/upload/pdfs/Volunteer-with-Uplift-Northwest.pdf" target="_blank">
+                                {% include "components/_primaryButton.twig" with {
+                                    name: entry.partnerHeaderButton,
+                                    buttonWidth: "375px"
+                                } %}
+                            </a>
+                        {% endif %}
                     </div>
                 </div>
 
@@ -57,6 +72,21 @@
                         <div class="topContainerTitle-centMobile" style="color: #fff">
                             {{entry.partnerheroinfo}}
                         </div>
+                        {% if entry.partnerHeaderButton == 1 %}
+                            <a href="https://www.tfaforms.com/5151579" target="_blank">
+                                {% include "components/_primaryButton.twig" with {
+                                    name: 'ting',
+                                    buttonWidth: "335px"
+                                } %}
+                        </a>
+                        {% else %}
+                                <a href="https://upliftnw.org/upload/pdfs/Volunteer-with-Uplift-Northwest.pdf" target="_blank">
+                                    {% include "components/_primaryButton.twig" with {
+                                        name: entry.partnerHeaderButton,
+                                        buttonWidth: "335px"
+                                    } %}
+                            </a>
+                        {% endif %}
                     </div>
                 </div>
 
@@ -68,7 +98,7 @@
 
         {# boxes ........... #}
 
-        <div class="boxLayout" id="Volunteers" style="height: 550px">
+        <div class="boxLayout" id="Volunteers" style="height: auto">
             {# box01 #}
             {# boxImage01 #}
             <div class="boxContainer">
@@ -95,7 +125,7 @@
 
         </div>
 
-        <div class="boxLayout" id="Corporate" style="height: 550px">
+        <div class="boxLayout" id="Corporate" style="height: auto">
             <div class="box2MobileSwap-partner">
                 {# box02 #}
                 {# boxImage02 #}
@@ -122,7 +152,7 @@
             </div>
         </div>
 
-        <div class="boxLayout" id="SupportService" style="height: 550px">
+        <div class="boxLayout" id="SupportService" style="height: auto">
             {# box03 #}
             {# boxImage03 #}
             <div class="boxContainer">

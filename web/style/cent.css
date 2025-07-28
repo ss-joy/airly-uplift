@@ -42,7 +42,7 @@
     padding-bottom: 20px;
     overflow: hidden; */
 
-    width: 650px;
+    width: 662px;
     height: auto;
     background: #22AE49;
     /* position: absolute; */
@@ -50,6 +50,7 @@
     top: 17%;
     left: 8%;
     padding: 10px 27px;
+    padding-bottom: 50px;
     overflow: hidden;
 }
 
@@ -125,6 +126,7 @@
     .topContainer-centMobile {
         padding-left: 20px;
         padding-right: 20px;
+        padding-bottom: 20px;
         margin-bottom: 40px;
         width: 80%;
         height: auto;

@@ -63,6 +63,30 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 2a70177e-80c2-45a3-88c7-8dce4cb1f7dc # Partner Header Button
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8149a7e2-0c7d-44c3-a562-b9c89f6f561c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0c2a5279-e945-4e7c-a9c5-225ede9f4251 # partner Header Button Destination
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7299d27b-1fca-413f-be8e-1503b6c26212
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: c02b2bea-7b6f-4050-a89e-72314f1c5d6c # Partner Hero Image
             instructions: null
             label: null
