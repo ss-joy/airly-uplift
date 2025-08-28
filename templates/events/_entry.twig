@@ -39,10 +39,10 @@
         <div class="eventType">
             <p class="eventTypePara">Event Type </p>
             <div class="topContainerButton">
-                <button class="transfromButtonOrange active" data-filter="all">
+                <button class="transfromButtonOrange " data-filter="all">
                     All Events
                 </button>
-                <button class="transfromButtonOrange" data-filter="upcoming">
+                <button class="transfromButtonOrange active" data-filter="upcoming">
                     Upcoming Events
                 </button>
                 <button class="transfromButtonOrange" data-filter="past">
@@ -112,32 +112,36 @@
     <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
     
     <script>
-        $(document).ready(function () {
-            const filterButtons = $('.transfromButtonOrange');
-            const filterButtonsColor = $('.transfromButtonOrange');
-            const eventItems = $('.event-item');
+       $(document).ready(function () {
+    const filterButtons = $('.transfromButtonOrange');
+    const filterButtonsColor = $('.transfromButtonOrange');
+    const eventItems = $('.event-item');
 
-            filterButtons.on('click', function (e) {
-                e.preventDefault();
+    filterButtons.on('click', function (e) {
+        e.preventDefault();
 
-                const filter = $(this).data('filter');
+        const filter = $(this).data('filter');
 
-                eventItems.hide();
+        eventItems.hide();
 
-                if (filter === 'upcoming') {
-                    $('.event-item[data-date="upcoming"]').show();
-                } else if (filter === 'past') {
-                    $('.event-item[data-date="past"]').show();
-                }else {
-                    $('.event-item[data-date="past"]').show();
-                    $('.event-item[data-date="upcoming"]').show();
-                }
+        if (filter === 'upcoming') {
+            $('.event-item[data-date="upcoming"]').show();
+        } else if (filter === 'past') {
+            $('.event-item[data-date="past"]').show();
+        } else {
+            $('.event-item[data-date="past"]').show();
+            $('.event-item[data-date="upcoming"]').show();
+        }
 
-                filterButtonsColor.removeClass('active');
+        filterButtonsColor.removeClass('active');
 
-                $(this).addClass('active');
-            });
-        });
+        $(this).addClass('active');
+    });
+
+    // Trigger Upcoming Events click on load
+    $('.transfromButtonOrange[data-filter="upcoming"]').trigger('click');
+});
+
     </script>
 
 

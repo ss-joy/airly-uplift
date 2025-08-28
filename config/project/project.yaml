@@ -1,13 +1,16 @@
-dateModified: 1750320085
+dateModified: 1756360849
 email:
   fromEmail: rony120114@gmail.com
   fromName: 'UpliftNW Craft Email'
   replyToEmail: null
   template: null
   transportSettings:
-    password: dtqvhyoivdggqrbi
-    username: rony120114@gmail.com
-  transportType: craft\mail\transportadapters\Gmail
+    host: EMAIL_HOSTNAME
+    password: $EMAIL_PASSWORD
+    port: $EMAIL_PORT
+    useAuthentication: '1'
+    username: $EMAIL_USERNAME
+  transportType: craft\mail\transportadapters\Smtp
 fs:
   images:
     hasUrls: true
